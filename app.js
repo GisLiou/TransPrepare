@@ -24,7 +24,21 @@ const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('
 const shuffle = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(x => x[1]);
 const pick = a => a[Math.floor(Math.random() * a.length)];
 
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { });
+const VERSION = 'v3';   // 和 sw.js 的 CACHE 版本號一起提高，顯示在 Me 頁
+// 自動更新：每次回到 App 都檢查 sw.js 有沒有新版；新版接手後重新載入一次（關卡進行中先不重載，避免中斷）
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloadPending = false;
+  navigator.serviceWorker.register('sw.js').then(reg => {
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => { }); });
+  }).catch(() => { });
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController) return;   // 第一次安裝不用重載
+    if (L) { reloadPending = true; return; }
+    location.reload();
+  });
+  window.addEventListener('lesson-closed', () => { if (reloadPending) location.reload(); });
+}
 
 // ---------- 音效與震動 ----------
 let ac = null;
@@ -382,7 +396,8 @@ function me() {
   </div>
   <p class="sect">TEST TOOLS · 測試用</p>
   <div class="card"><div class="set"><span>Skip ahead 1 day<span class="zh">時間快轉一天，測試連續天數與複習（目前 +${S.shift} 天）</span></span><button class="btn2" id="mF">+1 day</button></div>
-   <div class="set"><span>Reset progress<span class="zh">清除所有進度（保留金鑰）</span></span><button class="btn2" id="mR" style="color:var(--bad)">Reset</button></div></div>`;
+   <div class="set"><span>Reset progress<span class="zh">清除所有進度（保留金鑰）</span></span><button class="btn2" id="mR" style="color:var(--bad)">Reset</button></div></div>
+  <p class="zh" style="text-align:center;margin-top:16px">App version ${VERSION}</p>`;
   $('#mTh').value = S.theme;
   $('#mT').onchange = e => { S.target = e.target.value; save(); };
   $('#mTh').onchange = e => { S.theme = e.target.value; save(); applyTheme(); };
@@ -449,7 +464,7 @@ async function start(meta, lesson, pre = []) {
   history.pushState({ lesson: 1 }, '');
   render();
 }
-function closeLesson() { runCleanups(); stopTTS(); L.el.remove(); L = null; history.back(); go(tab); }
+function closeLesson() { runCleanups(); stopTTS(); L.el.remove(); L = null; history.back(); go(tab); window.dispatchEvent(new Event('lesson-closed')); }
 function quit() { sheet({ cls: 'neu', title: 'Quit this lesson?', msg: 'Your progress in this lesson will be lost.<span class="zh">現在離開，這一關的進度不會保存。</span>', btn: 'Keep learning · 繼續', alt: 'Quit · 離開', onAlt: closeLesson, host: L.el }); }
 const stage = () => $('.stage', L.el), mainBtn = () => $('.foot .main', L.el);
 function ready(on, label) { const b = mainBtn(); b.disabled = !on; if (label) b.textContent = label; }

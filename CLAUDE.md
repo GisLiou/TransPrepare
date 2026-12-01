@@ -17,7 +17,7 @@
 - **每日排程**：每天自動新增一個單元並直接推送到 `main`（使用者要求）。作業規則在 `tools/DAILY.md`，只動 `units/`。
 - 其他程式修改：Agent 寫好並說明後再推送；使用者也可能自己用 PowerShell 操作 git，推送前先 pull。
 - 不要在對話裡要求或貼出 API 金鑰。Gemini 金鑰由使用者在 App 的 Me 頁輸入，只存在手機瀏覽器的 localStorage。
-- 發佈前：任何會改變行為的修改都要提高 `sw.js` 的 `CACHE` 版本號（目前 `ielts-climb-v2`）。
+- 發佈前：任何會改變行為的修改都要同時提高 `sw.js` 的 `CACHE` 與 `app.js` 的 `VERSION`（目前 `ielts-climb-v3`／`v3`）。已安裝的 App 回到前景時會檢查 sw.js，新版接手後自動重新載入；Me 頁最下方顯示版本號。
 
 ## 3. 檔案結構
 
@@ -26,7 +26,7 @@
 | `index.html` | 外框：底部分頁列、吉祥物範本，載入 `style.css`、`app.js` |
 | `app.js` | 整個 App（不用框架的 SPA）：讀單元資料、畫面、題型、語音、Gemini |
 | `style.css` | 樣式；深色／淺色用 `light-dark()`，`data-theme` 強制指定 |
-| `sw.js` | 離線快取，只處理同網域 GET；`units/` 先走網路（每天有新單元），其他檔案先用快取；外部請求（Gemini）直接走網路 |
+| `sw.js` | 離線快取，只處理同網域 GET；所有檔案先走網路、離線才用快取；外部請求（Gemini）直接走網路 |
 | `units/index.json` | 所有單元的清單（n、date、week、theme、title、zh、band、file）；日期到了 App 才顯示 |
 | `units/unit-XXXX.json` | 單元內容（格式見 `tools/DAILY.md`）；單元 1 是範例 |
 | `tools/validate.js` | 單元資料檢查；`--next` 算出下一個單元的編號、日期、主題、難度 |
