@@ -1,0 +1,403 @@
+{
+ "n": 2,
+ "date": "2026-12-02",
+ "week": 1,
+ "band": 5,
+ "theme": {
+  "en": "Education",
+  "zh": "教育"
+ },
+ "title": "Learning Outside the Classroom",
+ "zh": "走出教室學習",
+ "words": [
+  [
+   "curriculum",
+   "課程（學校教授的科目內容）",
+   "the subjects that are taught at a school or college",
+   "the school curriculum",
+   "Many schools have added coding to the curriculum.",
+   "syllabus"
+  ],
+  [
+   "tuition",
+   "學費；教學",
+   "money paid for being taught, especially at a college or university",
+   "tuition fees",
+   "Tuition fees have risen sharply in recent years.",
+   "course fees"
+  ],
+  [
+   "assess",
+   "評估",
+   "to judge the quality or ability of someone or something",
+   "assess students' progress",
+   "Teachers assess students' progress through regular tests.",
+   "evaluate"
+  ],
+  [
+   "motivate",
+   "激勵；使有動力",
+   "to make someone want to do something",
+   "motivate students to learn",
+   "Good teachers motivate students to learn on their own.",
+   "encourage"
+  ],
+  [
+   "qualification",
+   "資格；學歷證書",
+   "an official record showing that you have finished a course or passed an exam",
+   "gain a qualification",
+   "She left school without any formal qualifications.",
+   "certificate"
+  ],
+  [
+   "attend",
+   "出席；就讀",
+   "to go regularly to a school, class or event",
+   "attend classes",
+   "Students who attend classes regularly usually get better grades.",
+   "go to"
+  ],
+  [
+   "distract",
+   "使分心",
+   "to take someone's attention away from what they are doing",
+   "distract students from their work",
+   "Mobile phones can easily distract students from their work.",
+   "sidetrack"
+  ],
+  [
+   "literacy",
+   "讀寫能力",
+   "the ability to read and write",
+   "improve literacy",
+   "The programme aims to improve literacy among young children.",
+   "reading and writing skills"
+  ]
+ ],
+ "pron": [
+  "curriculum",
+  "qualification"
+ ],
+ "pronTips": {
+  "curriculum": "重音在第二音節：cu-RRIC-u-lum，最後的 lum 輕輕帶過",
+  "qualification": "重音在第四音節：qual-i-fi-CA-tion，開頭是 kwol 不是 kwal"
+ },
+ "reading": {
+  "title": "Learning Outside the Classroom",
+  "paras": [
+   [
+    "A",
+    "In many countries, children spend most of the school day sitting at desks. However, a growing number of schools are now taking lessons outside. These outdoor classrooms can be as simple as a school garden or as ambitious as a weekly trip to a forest. The idea is not new: forest schools first became popular in Denmark in the 1950s. Today, the approach is spreading to schools in Britain, Australia and parts of Asia."
+   ],
+   [
+    "B",
+    "Supporters say that outdoor learning has clear benefits. Children who learn outside are more physically active, and many teachers report that pupils are calmer and pay more attention after time outdoors. Some subjects also become easier to understand. For example, it is easier to learn about plants by growing them than by reading about them in a textbook. Being outside also gives children the chance to work in small groups and solve real problems together, such as building a shelter or measuring a tree."
+   ],
+   [
+    "C",
+    "However, outdoor lessons are not always easy to organise. Bad weather can cancel activities, and schools in cities may not have green space nearby. Some schools also find it difficult to pay for transport to parks or nature reserves. Teachers also need extra training to plan lessons that work outside, and some parents worry about safety. As a result, many schools only offer outdoor lessons once a month."
+   ],
+   [
+    "D",
+    "Despite these problems, interest is growing. In one recent survey, most teachers said they would like to teach outside more often if they had more support. Experts suggest that even short activities, such as a ten-minute reading session in the playground, can make a difference. Others recommend that schools work with local parks and community groups to share the costs."
+   ]
+  ],
+  "tfng": [
+   {
+    "stmt": "Forest schools first became popular in Denmark.",
+    "a": "TRUE",
+    "why": "A 段最後一句：forest schools first became popular in Denmark in the 1950s。"
+   },
+   {
+    "stmt": "An outdoor classroom always involves a trip to a forest.",
+    "a": "FALSE",
+    "why": "A 段說戶外教室可以簡單到只是 a school garden，所以不一定要去森林。"
+   },
+   {
+    "stmt": "Many teachers say pupils concentrate better after spending time outside.",
+    "a": "TRUE",
+    "why": "B 段：pupils … pay more attention after time outdoors；pay more attention ＝ concentrate better（同義替換）。"
+   },
+   {
+    "stmt": "Outdoor learning improves children's exam results.",
+    "a": "NOT GIVEN",
+    "why": "文章提到更活躍、更專心、更容易理解，但完全沒有提到考試成績。"
+   },
+   {
+    "stmt": "Schools in cities usually have plenty of green space nearby.",
+    "a": "FALSE",
+    "why": "C 段：schools in cities may not have green space nearby，和題目相反。"
+   },
+   {
+    "stmt": "The survey mentioned in the passage was carried out by the government.",
+    "a": "NOT GIVEN",
+    "why": "D 段只說 one recent survey，沒有說是誰做的調查。"
+   }
+  ],
+  "match": [
+   {
+    "stmt": "Which paragraph describes the difficulties schools face?",
+    "a": "C",
+    "why": "C 段列出天氣、缺少綠地、教師訓練、家長擔心安全等困難。"
+   },
+   {
+    "stmt": "Which paragraph explains where the idea came from?",
+    "a": "A",
+    "why": "A 段最後提到森林學校 1950 年代在丹麥興起。"
+   }
+  ]
+ },
+ "listening": {
+  "title": "Signing up for an evening course",
+  "zh": "報名社區夜間課程",
+  "roles": [
+   "Receptionist",
+   "Caller"
+  ],
+  "script": [
+   [
+    0,
+    "Good afternoon, Riverside Adult Education Centre. How can I help you?"
+   ],
+   [
+    1,
+    "Hello. I'd like to sign up for an evening course, please."
+   ],
+   [
+    0,
+    "Of course. Which course are you interested in?"
+   ],
+   [
+    1,
+    "The beginners' photography course."
+   ],
+   [
+    0,
+    "Lovely. Can I have your full name?"
+   ],
+   [
+    1,
+    "Yes, it's Daniel Whitford. That's W, H, I, T, F, O, R, D."
+   ],
+   [
+    0,
+    "Thank you. And a contact phone number?"
+   ],
+   [
+    1,
+    "It's 0 7 7 0 0, 9 4 3 1 5 8."
+   ],
+   [
+    0,
+    "Thanks. The course runs on Wednesday evenings, from seven until nine."
+   ],
+   [
+    1,
+    "Wednesday is perfect. When does it start?"
+   ],
+   [
+    0,
+    "The first class is on the ninth of January."
+   ],
+   [
+    1,
+    "And how much does it cost?"
+   ],
+   [
+    0,
+    "The full price is eighty-five pounds, but students and people over sixty pay sixty pounds."
+   ],
+   [
+    1,
+    "I'm not a student, so I'll pay the full price."
+   ],
+   [
+    0,
+    "No problem. Please bring your own camera to the first lesson. A phone camera is fine."
+   ],
+   [
+    1,
+    "Great. And where exactly is the classroom?"
+   ],
+   [
+    0,
+    "It's in Room 14, next to the library on the ground floor."
+   ],
+   [
+    1,
+    "Thank you very much."
+   ]
+  ],
+  "form": {
+   "title": "Course registration form",
+   "fields": [
+    [
+     "Course",
+     "Photography",
+     [
+      "photography",
+      "beginners photography",
+      "beginners' photography"
+     ]
+    ],
+    [
+     "Surname",
+     "Whitford",
+     [
+      "whitford"
+     ]
+    ],
+    [
+     "Phone",
+     "07700 943158",
+     [
+      "07700 943158",
+      "07700943158"
+     ]
+    ],
+    [
+     "Day",
+     "Wednesday",
+     [
+      "wednesday",
+      "wednesdays"
+     ]
+    ],
+    [
+     "Start date",
+     "9 January",
+     [
+      "9 january",
+      "9th january",
+      "january 9",
+      "january 9th",
+      "9th of january",
+      "ninth of january",
+      "the ninth of january"
+     ]
+    ],
+    [
+     "Fee",
+     "£85",
+     [
+      "£85",
+      "85",
+      "85 pounds",
+      "eighty-five pounds",
+      "eighty five pounds",
+      "£85.00",
+      "85.00"
+     ]
+    ],
+    [
+     "Room",
+     "14",
+     [
+      "14",
+      "room 14",
+      "fourteen"
+     ]
+    ]
+   ]
+  },
+  "mcq": {
+   "prompt": "What does the caller need to bring to the first lesson?",
+   "opts": [
+    "A camera",
+    "A photo ID",
+    "A notebook",
+    "A laptop"
+   ],
+   "a": "A camera",
+   "why": "Receptionist：Please bring your own camera to the first lesson（手機相機也可以）。"
+  }
+ },
+ "writing": {
+  "task": "Some people think that children should start school at a very young age, while others believe they should not go to school until they are older. Discuss both views and give your own opinion.",
+  "rewrite": [
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>motivate</b>.",
+    "quote": "Good marks make students want to study harder.",
+    "must": [
+     "motivat"
+    ],
+    "model": "Good marks motivate students to study harder.",
+    "tip": "motivate someone to do something：比 make someone want to 更精簡，也更學術。"
+   },
+   {
+    "kind": "Combine · 句子合併",
+    "prompt": "Join the two sentences with <b>although</b>.",
+    "quote": "Online classes are convenient. Many students find it hard to concentrate at home.",
+    "must": [
+     "although"
+    ],
+    "model": "Although online classes are convenient, many students find it hard to concentrate at home.",
+    "tip": "although 子句放句首時後面接逗號，主要子句不要再加 but。"
+   }
+  ],
+  "thesis": {
+   "opts": [
+    "Children start school at different ages in different countries.",
+    "Although starting school early can help children develop social skills, I believe most children benefit more from staying at home until the age of six.",
+    "This essay will discuss when children should go to school.",
+    "Education is very important for every child."
+   ],
+   "a": "Although starting school early can help children develop social skills, I believe most children benefit more from staying at home until the age of six.",
+   "why": "同時提到另一方的優點（social skills）並清楚表達自己的立場，最能回應 Discuss both views and give your own opinion。"
+  },
+  "intro": "People have different opinions about the best age for children to begin formal education. While some argue that an early start helps children learn faster, I believe that most children gain more from spending their early years playing and learning at home."
+ },
+ "speaking": {
+  "p1mcq": {
+   "prompt": "Examiner: “Did you enjoy studying at school?” Which answer would score higher?",
+   "opts": [
+    "Yes.",
+    "Yes, school is good and I enjoy it.",
+    "On the whole, yes. I especially loved science, although I found maths quite stressful.",
+    "I enjoyed studying at school because studying at school was enjoyable."
+   ],
+   "a": "On the whole, yes. I especially loved science, although I found maths quite stressful.",
+   "why": "直接回答，加上具體例子（science、maths）和一點轉折（although），時態也正確用過去式。"
+  },
+  "p1": [
+   "What was your favourite subject at school? Why?",
+   "Do you prefer studying alone or with other people?"
+  ],
+  "phrase": {
+   "prompt": "Complete: “One thing I really ___ about my old school was the library.”",
+   "opts": [
+    "appreciated",
+    "appreciate it",
+    "was appreciating",
+    "appreciation"
+   ],
+   "a": "appreciated",
+   "why": "談過去的經驗用過去式；One thing I really appreciated about … 是描述喜歡某事的好用句型。"
+  },
+  "cue": {
+   "title": "Describe a teacher who has influenced you.",
+   "points": [
+    "who this teacher was",
+    "what subject he or she taught",
+    "what was special about this teacher"
+   ],
+   "end": "and explain how this teacher influenced you."
+  },
+  "p3": [
+   [
+    "What qualities make a good teacher?",
+    "Patience, clear explanations and the ability to motivate students; treating students as individuals."
+   ],
+   [
+    "Do you think technology will replace teachers in the future?",
+    "Unlikely to replace them fully: technology can deliver content, but teachers give feedback, motivation and support."
+   ],
+   [
+    "Should university education be free for everyone?",
+    "Pro: equal opportunity. Con: high cost to taxpayers. Middle ground: grants for low-income students."
+   ]
+  ]
+ }
+}

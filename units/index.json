@@ -1,0 +1,28 @@
+[
+ {
+  "n": 1,
+  "date": "2026-12-01",
+  "week": 0,
+  "theme": {
+   "en": "Cities & Climate",
+   "zh": "都市與氣候"
+  },
+  "title": "The Heat in Our Cities",
+  "zh": "城市熱島",
+  "band": 6,
+  "file": "unit-0001.json"
+ },
+ {
+  "n": 2,
+  "date": "2026-12-02",
+  "week": 1,
+  "theme": {
+   "en": "Education",
+   "zh": "教育"
+  },
+  "title": "Learning Outside the Classroom",
+  "zh": "走出教室學習",
+  "band": 5,
+  "file": "unit-0002.json"
+ }
+]

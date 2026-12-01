@@ -35,13 +35,30 @@ h1{font-size:30px;line-height:1.05;margin:4px 0 2px}h2{font-size:20px;margin:0 0
 .sect{font-size:13px;font-weight:800;color:var(--muted);margin:22px 0 0}
 /* path */
 .unit{border-radius:20px;padding:16px;background:var(--deep);color:#eef7f4;margin-top:6px}.unit .zh{color:#a9c7c0}
-.path{display:flex;flex-direction:column;align-items:center;gap:18px;padding:22px 0 10px}
-.node{display:grid;justify-items:center;gap:6px;border:0;background:none;font-weight:700;font-size:14px}
+.node{display:grid;justify-items:center;gap:6px;border:0;background:none;font-weight:700;font-size:14px;padding:0}
 .node .dot{width:74px;height:74px;border-radius:50%;display:grid;place-items:center;background:var(--acc);color:var(--accInk);box-shadow:0 6px 0 #c24b0e;font-size:26px;font-weight:800}
 .node.done .dot{background:var(--ok);box-shadow:0 6px 0 light-dark(#0a5e3e,#2a8d63);color:#fff}
 .node.lock .dot{background:var(--soft);box-shadow:0 6px 0 var(--line);color:var(--muted)}
 .node.lock{color:var(--muted)}
-.node:nth-child(4n+2){transform:translateX(56px)}.node:nth-child(4n){transform:translateX(-56px)}
+.mini{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:12px}
+.mini .node{font-size:11px;gap:4px}.mini .dot{width:46px;height:46px;font-size:16px;box-shadow:0 4px 0 #c24b0e}
+.mini .node.done .dot{box-shadow:0 4px 0 light-dark(#0a5e3e,#2a8d63)}.mini .node.lock .dot{box-shadow:0 4px 0 var(--line)}
+/* 課程地圖 */
+.search{margin-top:16px;padding:12px 14px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--soft);border-radius:14px;padding:4px;margin-top:10px}
+.seg button{border:0;background:none;min-height:40px;border-radius:10px;font-weight:700;font-size:13px;color:var(--muted)}
+.seg [aria-selected=true]{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+.wk{background:var(--card);border:1px solid var(--line);border-radius:18px;margin-top:12px;overflow:hidden}
+.wk>summary{display:grid;gap:8px;padding:14px 16px;cursor:pointer;list-style:none;background:var(--deep);color:#eef7f4}
+.wk>summary .zh{color:#a9c7c0}.wk>summary::-webkit-details-marker,.urow>summary::-webkit-details-marker{display:none}
+.wkt{display:block}.wk:not([open])>summary{background:var(--card);color:var(--ink)}.wk:not([open])>summary .zh{color:var(--muted)}
+.prog{display:block;height:6px;border-radius:4px;background:#ffffff26;overflow:hidden}.wk:not([open]) .prog{background:var(--soft)}.prog b{display:block;height:100%;background:var(--acc)}
+.urow{border-top:1px solid var(--line)}.urow:first-of-type{border-top:0}
+.urow>summary{display:flex;align-items:center;gap:12px;padding:12px 16px;min-height:60px;cursor:pointer;list-style:none}
+.un{flex:none;width:34px;height:34px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:14px}
+.ut{flex:1}.ut b{display:block;font-size:15px;line-height:1.3}
+.pips{display:flex;gap:3px;flex:none}.pips i{width:8px;height:8px;border-radius:50%;background:var(--line)}.pips i.on{background:var(--ok)}
+.urow .mini{padding:0 12px 14px}
 /* lesson */
 .lesson{position:absolute;inset:0;background:var(--bg);display:flex;flex-direction:column;z-index:5}
 .lt{display:flex;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top)) 14px 10px}

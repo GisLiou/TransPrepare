@@ -1,16 +1,18 @@
 /* IELTS Climb：雅思學習 PWA（不用框架的 SPA，包在一個區塊裡）
    畫面：Today／Path／Review／Me 四個分頁；關卡以全螢幕覆蓋，一題一畫面。
-   資料：localStorage 'ielts-climb-v2'（進度、間隔複習、XP、設定、Gemini 金鑰）。
+   課程：units/index.json 列出每天的單元，日期到了才顯示；單元內容在 units/unit-XXXX.json。
+   資料：localStorage 'ielts-climb-v2'（進度、間隔複習、XP、作文草稿、設定、Gemini 金鑰）。
    語音：播放用裝置內建語音；回答錄音時，有 Gemini 金鑰就錄音送 Gemini 評分，沒有金鑰就用 Web Speech API 轉文字。 */
 {
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const app = $('#app'), scr = $('#scr');
 const KEY = 'ielts-climb-v2';
-const DEFAULTS = { done: {}, srs: {}, xpDay: {}, xp: 0, streak: 0, last: '', shift: 0, target: '6.5', theme: 'auto', sound: true, vib: true, essay: '', key: '', model: 'gemini-3.5-flash' };
+const DEFAULTS = { done: {}, srs: {}, xpDay: {}, xp: 0, streak: 0, last: '', shift: 0, target: '6.5', theme: 'auto', sound: true, vib: true, essays: {}, key: '', model: 'gemini-3.5-flash' };
 let S = {};
 try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { }
 S = Object.assign({}, DEFAULTS, S);
+if (S.essay) { S.essays[1] = S.essays[1] || S.essay; delete S.essay; }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } };
 const DAY = 864e5, now = () => Date.now() + S.shift * DAY;
 const dkey = t => { const d = new Date(t); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
@@ -206,78 +208,74 @@ function micWidget(host, { task, maxSec = 60, onDone }) {
   btn.onclick = () => { if (state === 'rec') end(); else if (state !== 'busy') begin(); };
 }
 
-// ---------- 課程內容：單元 1 ----------
-// [單字, 中文, 英文解釋, 搭配詞, 例句, 同義替換]
-const W = [
-  ['mitigate', '減輕（負面影響）', 'to make something bad less severe', 'mitigate the effects of', 'Planting trees can help mitigate the effects of rising temperatures.', 'reduce'],
-  ['density', '密度', 'the number of people or things in an area', 'population density', 'High population density puts pressure on public services.', 'concentration'],
-  ['infrastructure', '基礎建設', 'the basic systems a city needs, such as roads and water', 'invest in infrastructure', 'The government plans to invest heavily in infrastructure.', 'public facilities'],
-  ['sustainable', '永續的', 'able to continue without damaging the environment', 'sustainable development', 'Cycling is a more sustainable way to commute.', 'environmentally friendly'],
-  ['exacerbate', '使惡化', 'to make a problem worse', 'exacerbate the problem', 'Dark roofs exacerbate the problem by absorbing heat.', 'aggravate'],
-  ['implement', '實施', 'to put a plan or decision into action', 'implement a policy', 'Several cities have implemented congestion charges.', 'carry out'],
-  ['substantial', '大量的；可觀的', 'large in amount or importance', 'a substantial increase', 'There has been a substantial increase in car ownership.', 'considerable'],
-  ['vulnerable', '易受傷害的', 'easily harmed or affected', 'vulnerable groups', 'Elderly residents are particularly vulnerable to heatwaves.', 'at risk']];
-const others = (i, k) => shuffle(W.filter((_, j) => j !== i)).slice(0, 3).map(x => x[k]);
-const spellQ = (x, kind) => ({ t: 'spell', kind, prompt: x[2], zh: x[1], a: x[0], hint: x[0][0] + ' _'.repeat(x[0].length - 1), why: esc(x[4]), word: x[0] });
-function vocabQs() {
-  const q = [{ t: 'cards' }, { t: 'pron', word: 'infrastructure' }, { t: 'pron', word: 'vulnerable' }];
+// ---------- 課程資料：units/index.json 列出所有單元，單元內容在 units/unit-XXXX.json（格式見 tools/DAILY.md） ----------
+let INDEX = [];
+const UNITS = {};
+const todayIso = () => { const d = new Date(now()); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+// 已上架＝日期不晚於今天，新的在前
+const available = () => INDEX.filter(u => u.date <= todayIso()).sort((a, b) => b.n - a.n);
+async function loadIndex() { const r = await fetch('units/index.json', { cache: 'no-store' }); if (!r.ok) throw new Error('HTTP ' + r.status); INDEX = await r.json(); }
+async function loadUnit(n) {
+  if (UNITS[n]) return UNITS[n];
+  const meta = INDEX.find(u => u.n === n);
+  const r = await fetch('units/' + meta.file); if (!r.ok) throw new Error('HTTP ' + r.status);
+  return (UNITS[n] = await r.json());
+}
+const others = (W, i, k) => shuffle(W.filter((_, j) => j !== i)).slice(0, 3).map(x => x[k]);
+const spellQ = (x, kind) => ({ t: 'spell', kind, prompt: esc(x[2]), zh: esc(x[1]), a: x[0], hint: x[0][0] + ' _'.repeat(x[0].length - 1), why: esc(x[4]), word: x[0], info: x });
+function vocabQs(U) {
+  const W = U.words, q = [{ t: 'cards' }, ...U.pron.map(w => ({ t: 'pron', word: w, info: W.find(x => x[0] === w) }))];
   W.forEach((w, i) => {
-    if (i % 3 === 0) q.push({ t: 'mcq', kind: 'Paraphrase · 同義替換', prompt: 'Which phrase could replace the word in bold?', quote: esc(w[4]).replace(new RegExp(w[0] + '\\w*', 'i'), m => '<b>' + m + '</b>'), opts: shuffle([w[5], ...others(i, 5)]), a: w[5], why: `<b>${w[0]}</b> ≈ ${w[5]}。雅思閱讀和聽力常把原文換成同義說法。`, word: w[0] });
-    else if (i % 3 === 1) q.push({ t: 'mcq', kind: 'Collocation · 搭配詞', prompt: 'Complete the natural collocation.', quote: w[3].replace(w[0], '_____'), opts: shuffle([w[0], ...others(i, 0)]), a: w[0], why: `常見搭配：<b>${w[3]}</b>`, word: w[0] });
+    if (i % 3 === 0) q.push({ t: 'mcq', kind: 'Paraphrase · 同義替換', prompt: 'Which phrase could replace the word in bold?', quote: esc(w[4]).replace(new RegExp(w[0].slice(0, -1) + '\\w*', 'i'), m => '<b>' + m + '</b>'), opts: shuffle([w[5], ...others(W, i, 5)]), a: w[5], why: `<b>${esc(w[0])}</b> ≈ ${esc(w[5])}。雅思閱讀和聽力常把原文換成同義說法。`, word: w[0], info: w });
+    else if (i % 3 === 1) q.push({ t: 'mcq', kind: 'Collocation · 搭配詞', prompt: 'Complete the natural collocation.', quote: esc(w[3].replace(w[0], '_____')), opts: shuffle([w[0], ...others(W, i, 0)]), a: w[0], why: `常見搭配：<b>${esc(w[3])}</b>`, word: w[0], info: w });
     else q.push(spellQ(w, 'Spelling · 拼字'));
   });
   return q;
 }
-const PASS = [
-  ['A', 'On a summer afternoon, the centre of a large city can be several degrees warmer than the surrounding countryside. This phenomenon, known as the urban heat island effect, was first documented in London in the early nineteenth century by the amateur scientist Luke Howard, who compared temperature records taken inside and outside the capital.'],
-  ['B', 'The causes are well understood. Asphalt, concrete and dark roofing materials absorb solar radiation during the day and release it slowly at night, which is why the difference between urban and rural temperatures is often greatest after sunset. Tall buildings also trap heat and reduce wind speed, while air conditioners, vehicles and factories add waste heat of their own.'],
-  ['C', 'The consequences extend far beyond discomfort. Higher temperatures increase demand for electricity, which in turn raises emissions if that power comes from fossil fuels. More seriously, extreme heat is linked to rising hospital admissions, with older people and those living alone facing the greatest risk.'],
-  ['D', 'Cities have responded in a variety of ways. Some have introduced “cool roof” programmes, coating rooftops in reflective paint; others have expanded parks and planted street trees, which provide shade and cool the air through evaporation. Critics point out, however, that green spaces require long-term maintenance budgets, and that new parks can push up nearby property prices, displacing the low-income residents who most need relief from the heat.']];
-const TF = ['TRUE', 'FALSE', 'NOT GIVEN'];
-const readingQs = () => [
-  { t: 'tfng', stmt: 'The urban heat island effect was first recorded in London.', a: 'TRUE', why: 'A 段：first documented in London。' },
-  { t: 'tfng', stmt: 'Luke Howard was employed as a professional meteorologist.', a: 'FALSE', why: 'A 段說他是 amateur（業餘）scientist，和 professional 矛盾。' },
-  { t: 'tfng', stmt: 'The temperature gap between city and countryside is usually largest at midday.', a: 'FALSE', why: 'B 段：often greatest after sunset。' },
-  { t: 'tfng', stmt: 'Air pollution makes the heat island effect stronger.', a: 'NOT GIVEN', why: '文中只提到 waste heat（廢熱），沒有提到空氣污染的影響。' },
-  { t: 'tfng', stmt: 'Cool roof programmes have been more effective than tree planting.', a: 'NOT GIVEN', why: 'D 段只列出兩種做法，沒有比較成效。' },
-  { t: 'tfng', stmt: 'New parks may cause some poorer residents to move away.', a: 'TRUE', why: 'D 段：displacing the low-income residents。' },
-  { t: 'para', stmt: 'Which paragraph describes the effects on health and energy use?', a: 'C', why: 'C 段：electricity demand 與 hospital admissions。' },
-  { t: 'para', stmt: 'Which paragraph explains why cities heat up?', a: 'B', why: 'B 段開頭：The causes are well understood。' }];
-// [說話者 0＝館員 1＝學生, 台詞]
-const SCRIPT = [[0, 'Good morning, Central Library, how can I help?'], [1, 'Hi, I would like to book a group study room for next week, please.'], [0, 'Certainly. Can I take your name?'], [1, 'Yes, it is Harriet Coleman. That is C, O, L, E, M, A, N.'], [0, 'Thank you. And your student number?'], [1, 'It is 4 7 2 9 1 6.'], [0, 'Lovely. Which day were you thinking of?'], [1, 'Is Thursday possible? The fourteenth of March.'], [0, 'Let me check. Thursday is fully booked in the morning, but I can offer you the afternoon, from two o\'clock.'], [1, 'That is fine. There will be six of us.'], [0, 'Then I will put you in Room B12, on the second floor. It has a large screen you can connect a laptop to.'], [1, 'Perfect. Do we need to bring anything?'], [0, 'Just your student card. And please note the room must be cancelled at least twenty-four hours in advance, otherwise you will be charged a fee of five pounds.'], [1, 'Got it. Thanks very much.']];
-// [欄位, 標準答案, 可接受的寫法（小寫）]
-const FORM = [['Surname', 'Coleman', ['coleman']], ['Student no.', '472916', ['472916']], ['Date', '14 March', ['14 march', '14th march', 'march 14', 'march 14th', '14th of march', 'fourteenth of march', 'the fourteenth of march']], ['Start time', '2 pm', ['2', '2pm', '2 pm', '2:00', '2.00', 'two', 'two o\'clock', '2 o\'clock', '14:00', '2:00 pm', '2:00pm']], ['Group size', '6', ['6', 'six']], ['Room', 'B12', ['b12']], ['Late fee', '£5', ['£5', '5', 'five pounds', '5 pounds', '£5.00', '5.00', '5 pound']]];
-const listeningQs = () => [{ t: 'form', label: 'Library booking form' },
-  { t: 'mcq', kind: 'Detail · 細節', prompt: 'Why can’t the student have the room on Thursday morning?', opts: ['It is fully booked', 'The library is closed', 'The screen is broken', 'It is too small for six people'], a: 'It is fully booked', why: 'Librarian：Thursday is fully booked in the morning。' }];
-const PROMPT = 'Some people believe that the best way to reduce traffic congestion in cities is to make public transport free. Others think this would not solve the problem. Discuss both views and give your own opinion.';
-const writingQs = () => [
-  { t: 'rewrite', kind: 'Rewrite · 句子改寫', prompt: 'Rewrite the sentence using <b>exacerbate</b>.', quote: 'Cars make air pollution in cities worse.', must: [/exacerbat/], model: 'Cars exacerbate air pollution in cities.', tip: '用學術動詞取代 make … worse，是拉高 Lexical Resource 最快的方法。' },
-  { t: 'rewrite', kind: 'Combine · 句子合併', prompt: 'Join the two sentences with <b>whereas</b>.', quote: 'Some people drive to work. Others prefer public transport.', must: [/whereas/], model: 'Some people drive to work, whereas others prefer public transport.', tip: 'whereas 表對比，前面通常加逗號。' },
-  { t: 'mcq', kind: 'Thesis · 主題句', prompt: 'Which is the strongest thesis statement for this Task 2 question?', quote: PROMPT, opts: ['Public transport is very good and many people like it.', 'While free public transport could ease congestion, I believe it must be combined with road pricing to have a lasting effect.', 'In this essay I will talk about public transport.', 'Traffic is a big problem in the world today.'], a: 'While free public transport could ease congestion, I believe it must be combined with road pricing to have a lasting effect.', why: '好的主題句同時回應兩方觀點，並清楚表達自己的立場（Task Response）。' },
-  { t: 'thesis', kind: 'Your turn · 換你寫', prompt: 'Write your own introduction (2 sentences): paraphrase the question, then give your position.', quote: PROMPT, min: 25, model: 'It is often argued that abolishing public transport fares would be the most effective way to relieve urban gridlock. Although this policy could attract some drivers, I would contend that it is unlikely to succeed unless it is accompanied by measures that discourage car use.' },
+const readingQs = U => [...U.reading.tfng.map(x => ({ t: 'tfng', ...x })), ...U.reading.match.map(x => ({ t: 'para', ...x }))];
+const listeningQs = U => [{ t: 'form', label: U.listening.form.title }, { t: 'mcq', kind: 'Detail · 細節', ...U.listening.mcq, prompt: esc(U.listening.mcq.prompt), why: esc(U.listening.mcq.why) }];
+const writingQs = U => [
+  ...U.writing.rewrite.map(x => ({ t: 'rewrite', ...x, quote: esc(x.quote), must: x.must.map(m => new RegExp(m, 'i')) })),
+  { t: 'mcq', kind: 'Thesis · 主題句', prompt: 'Which is the strongest thesis statement for this Task 2 question?', quote: esc(U.writing.task), opts: U.writing.thesis.opts, a: U.writing.thesis.a, why: esc(U.writing.thesis.why) },
+  { t: 'thesis', kind: 'Your turn · 換你寫', prompt: 'Write your own introduction (2 sentences): paraphrase the question, then give your position.', quote: esc(U.writing.task), min: 25, model: U.writing.intro },
   { t: 'essay' }];
-const CUE = 'Describe a place in your city that you think should be improved. You should say: where it is, what it is like now, what changes you would make, and explain why these changes would be beneficial.';
-const P3 = [['Who should be responsible for improving public spaces — the government or local residents?', 'Both: government funds & plans; residents give feedback and maintain community spaces.'], ['Do you think cities in the future will have more green space or less?', 'More, because of heatwaves — but land prices make it hard in dense areas.'], ['Why do some urban development projects fail to benefit ordinary people?', 'Rising property prices can push out low-income residents (gentrification).']];
-const speakingQs = () => [
-  { t: 'mcq', kind: 'Part 1 · 自然回答', prompt: 'Examiner: “Do you like the city you live in?” Which answer would score higher?', opts: ['Yes.', 'Yes, I like it. It is good.', 'Mostly, yes. It’s incredibly convenient, although it can get unbearably humid in summer.', 'I like my city because my city is a city that I like.'], a: 'Mostly, yes. It’s incredibly convenient, although it can get unbearably humid in summer.', why: '直接回答＋理由＋一點轉折（although），自然又不冗長。' },
-  { t: 'say', kind: 'Part 1 · Your answer', q: 'Do you like the city you live in? Why or why not?' },
-  { t: 'mcq', kind: 'Useful language · 實用句型', prompt: 'Complete: “If it were up to me, I___ add far more trees.”', opts: ['’d', '’ll', 'am', 'was'], a: '’d', why: 'If it were … , I would（I’d）…：假設語氣，Part 2 說「我會怎麼改」很好用。' },
-  { t: 'say', kind: 'Part 1 · Your answer', q: 'How do you usually get around your city?' },
+const speakingQs = U => [
+  { t: 'mcq', kind: 'Part 1 · 自然回答', ...U.speaking.p1mcq, prompt: esc(U.speaking.p1mcq.prompt), why: esc(U.speaking.p1mcq.why) },
+  { t: 'say', kind: 'Part 1 · Your answer', q: U.speaking.p1[0] },
+  { t: 'mcq', kind: 'Useful language · 實用句型', ...U.speaking.phrase, prompt: esc(U.speaking.phrase.prompt), why: esc(U.speaking.phrase.why) },
+  { t: 'say', kind: 'Part 1 · Your answer', q: U.speaking.p1[1] },
   { t: 'cue' }, { t: 'self' }, { t: 'p3' }];
 const LESSONS = [
-  { id: 'v', name: 'Vocabulary', zh: '學術字彙＋發音', ic: 'Aa', min: 6, qs: vocabQs },
-  { id: 'r', name: 'Reading', zh: '閱讀 T/F/NG', ic: 'R', min: 8, qs: readingQs },
-  { id: 'l', name: 'Listening', zh: '聽力 Section 1', ic: 'L', min: 6, qs: listeningQs },
-  { id: 'w', name: 'Writing', zh: '微寫作＋Task 2', ic: 'W', min: 10, qs: writingQs },
-  { id: 's', name: 'Speaking', zh: '口說 Part 1–3', ic: 'S', min: 10, qs: speakingQs }];
-const unlocked = i => i === 0 || !!S.done[LESSONS[i - 1].id];
-const nextLesson = () => LESSONS.find((l, i) => unlocked(i) && !S.done[l.id]) || null;
+  { id: 'v', name: 'Vocabulary', short: 'Vocab', zh: '學術字彙＋發音', ic: 'Aa', min: 8, qs: vocabQs },
+  { id: 'r', name: 'Reading', short: 'Read', zh: '閱讀 T/F/NG', ic: 'R', min: 10, qs: readingQs },
+  { id: 'l', name: 'Listening', short: 'Listen', zh: '聽力 Section 1', ic: 'L', min: 7, qs: listeningQs },
+  { id: 'w', name: 'Writing', short: 'Write', zh: '微寫作＋Task 2', ic: 'W', min: 10, qs: writingQs },
+  { id: 's', name: 'Speaking', short: 'Speak', zh: '口說 Part 1–3', ic: 'S', min: 10, qs: speakingQs }];
+// 進度鍵：單元編號＋關卡代號，例如 '12r'。舊版只有單元 1 時存成 'v'、'r'…，載入時轉成 '1v'…
+['v', 'r', 'l', 'w', 's'].forEach(id => { if (S.done[id]) { S.done['1' + id] = true; delete S.done[id]; } });
+const isDone = (u, i) => !!S.done[u.n + LESSONS[i].id];
+const unlocked = (u, i) => i === 0 || isDone(u, i - 1);
+const unitDone = u => LESSONS.every((_, i) => isDone(u, i));
+// 今日課：今天（最新）單元的下一關；今天的做完了，就從最舊的未完成單元補做
+function nextLesson() {
+  const av = available();
+  const pickIn = u => { const i = LESSONS.findIndex((_, k) => !isDone(u, k)); return i < 0 ? null : { u, i }; };
+  if (!av.length) return null;
+  return pickIn(av[0]) || [...av].reverse().map(pickIn).find(Boolean) || null;
+}
 
 // ---------- 間隔複習：答對升一級（1→3→7→14→30 天），答錯回到第一級 ----------
+// 每個字存一份 info（[單字, 中文, 解釋, 搭配, 例句, 同義]），複習時不用載入原本的單元
 const BOX = [1, 3, 7, 14, 30];
-function srsMark(w, ok) { const c = S.srs[w] || { box: -1, due: 0 }; c.box = ok ? Math.min(c.box + 1, BOX.length - 1) : 0; c.due = now() + BOX[c.box] * DAY; S.srs[w] = c; }
-const dueWords = () => Object.keys(S.srs).filter(w => S.srs[w].due <= now());
-const reviewQs = list => list.map((w, n) => { const i = W.findIndex(x => x[0] === w), x = W[i]; return n % 2 ? spellQ(x, 'Review · 複習拼字') : { t: 'mcq', kind: 'Review · 複習', prompt: `Which word means “${x[2]}”?`, opts: shuffle([x[0], ...others(i, 0)]), a: x[0], why: esc(x[4]), word: x[0] }; });
+function srsMark(w, ok, info) { const c = S.srs[w] || { box: -1, due: 0 }; c.box = ok ? Math.min(c.box + 1, BOX.length - 1) : 0; c.due = now() + BOX[c.box] * DAY; if (info) c.info = info; S.srs[w] = c; }
+const dueWords = () => Object.keys(S.srs).filter(w => S.srs[w].due <= now() && S.srs[w].info);
+function reviewQs(list) {
+  const pool = Object.values(S.srs).map(c => c.info).filter(Boolean);
+  return list.map((w, n) => {
+    const x = S.srs[w].info, wrong = shuffle(pool.filter(y => y[0] !== w)).slice(0, 3).map(y => y[0]);
+    return n % 2 || wrong.length < 3 ? spellQ(x, 'Review · 複習拼字') : { t: 'mcq', kind: 'Review · 複習', prompt: `Which word means “${esc(x[2])}”?`, opts: shuffle([x[0], ...wrong]), a: x[0], why: esc(x[4]), word: x[0], info: x };
+  });
+}
 
 // ---------- XP 與連續天數 ----------
 const GOAL = 50;
@@ -301,31 +299,66 @@ function ring(v) {
 }
 function today() {
   const xp = S.xpDay[dkey(now())] || 0, nx = nextLesson(), due = dueWords().length, st = streakNow(), h = new Date(now()).getHours();
-  const msg = xp >= GOAL ? ['Goal smashed! Keep the streak going.', '今天目標達成！'] : due ? [`${due} words are waiting for review.`, '有字該複習了，先熱身一下。'] : ['Ready for today’s climb?', '準備好今天的進度了嗎？'];
-  scr.innerHTML = `<h1>Good ${h < 12 ? 'morning' : h < 18 ? 'afternoon' : 'evening'}</h1><span class="zh">目標 Band ${esc(S.target)} · 每天約 15 分鐘</span>
+  const cur = available()[0];
+  const msg = !cur ? ['No lesson yet — check back tomorrow.', '還沒有課程，明天再來看看。'] : xp >= GOAL ? ['Goal smashed! Keep the streak going.', '今天目標達成！'] : due ? [`${due} words are waiting for review.`, '有字該複習了，先熱身一下。'] : ['A new unit is waiting for you.', '今天的新單元已經上架了。'];
+  const catchUp = nx && cur && nx.u.n !== cur.n;
+  scr.innerHTML = `<h1>Good ${h < 12 ? 'morning' : h < 18 ? 'afternoon' : 'evening'}</h1><span class="zh">目標 Band ${esc(S.target)}${cur ? ` · 今天：Unit ${cur.n} · Band ${cur.band.toFixed(1)} 難度` : ''}</span>
   <div class="hero">${mascot()}<div class="bubble">${msg[0]}<span class="zh">${msg[1]}</span></div></div>
   <div class="chips"><div class="chip"><b>🔥 ${st}</b><small>day streak · 連續天數</small></div><div class="chip"><b>${S.xp}</b><small>total XP · 總經驗</small></div></div>
   <div class="card" style="display:flex;gap:14px;align-items:center">${ring(xp)}<div><h2>Daily goal</h2><span class="zh">今日目標 ${xp} / ${GOAL} XP</span></div></div>
-  <p class="sect">TODAY’S LESSON · 今日混合課</p>
-  <button class="big" id="dGo"><span class="ic">▶</span><span><b>${nx ? 'Start today’s lesson' : 'Unit 1 complete!'}</b><span class="zh">${nx ? (due ? `熱身複習 ${Math.min(due, 4)} 題 → ` : '') + nx.name + ' · ' + nx.zh + ' · 約 ' + (nx.min + (due ? 2 : 0)) + ' 分鐘' : '單元 1 全部完成，可以去複習或重練任一關'}</span></span></button>
-  <p class="sect">PRACTISE BY SKILL · 自選練習</p>
-  ${LESSONS.map((l, i) => `<button class="big alt" data-l="${i}" ${unlocked(i) ? '' : 'aria-disabled="true"'}><span class="ic">${unlocked(i) ? l.ic : '🔒'}</span><span><b>${l.name}</b><span class="zh">${l.zh}${S.done[l.id] ? ' · ✓ 完成' : ''}</span></span></button>`).join('')}`;
-  $('#dGo').onclick = () => { if (!nx) { go('review'); return; } start(nx, reviewQs(dueWords().slice(0, 4))); };
-  $$('[data-l]').forEach(b => b.onclick = () => { const i = +b.dataset.l; if (!unlocked(i)) { toast('Finish the previous lesson first · 先完成上一關'); sfx.bad(); return; } start(LESSONS[i]); });
+  ${cur ? `<p class="sect">TODAY · UNIT ${cur.n} · ${esc(cur.theme.en.toUpperCase())}</p>
+  <button class="big" id="dGo"><span class="ic">▶</span><span><b>${nx ? (catchUp ? `Catch up: Unit ${nx.u.n}` : 'Continue today’s unit') : 'All units complete!'}</b><span class="zh">${nx ? (due ? `熱身複習 ${Math.min(due, 4)} 題 → ` : '') + `Unit ${nx.u.n} · ${LESSONS[nx.i].name} · ${LESSONS[nx.i].zh}${catchUp ? '（今天的單元已完成，補做舊單元）' : ''}` : '目前上架的單元都完成了，可以去複習'}</span></span></button>
+  <p class="sect">${esc(cur.title)} · ${esc(cur.zh)}</p>
+  ${LESSONS.map((l, i) => `<button class="big alt" data-l="${i}"><span class="ic">${isDone(cur, i) ? '✓' : unlocked(cur, i) ? l.ic : '🔒'}</span><span><b>${l.name}</b><span class="zh">${l.zh} · 約 ${l.min} 分鐘${isDone(cur, i) ? ' · 完成' : ''}</span></span></button>`).join('')}` : ''}`;
+  if (!cur) return;
+  $('#dGo').onclick = () => { if (!nx) { go('review'); return; } start(nx.u, LESSONS[nx.i], reviewQs(dueWords().slice(0, 4))); };
+  $$('[data-l]').forEach(b => b.onclick = () => { const i = +b.dataset.l; if (!unlocked(cur, i)) { toast('Finish the previous lesson first · 先完成上一關'); sfx.bad(); return; } start(cur, LESSONS[i]); });
 }
+// 課程地圖：上方「繼續上課」＋整體進度；搜尋（單元編號、標題、主題、日期）與篩選（全部／未完成／已完成）；
+// 依週收合，只展開本週；每個單元一列，點開才顯示 5 個關卡
+const PS = { q: '', filter: 'all', open: {} };
 function path() {
-  scr.innerHTML = `<div class="unit"><span class="zh">UNIT 1 · 單元 1</span><h2>Cities &amp; Climate</h2><span class="zh">都市與氣候 · ${LESSONS.filter(l => S.done[l.id]).length}/5 完成</span></div>
-  <div class="path">${LESSONS.map((l, i) => `<button class="node ${S.done[l.id] ? 'done' : unlocked(i) ? '' : 'lock'}" data-n="${i}"><span class="dot">${S.done[l.id] ? '✓' : unlocked(i) ? l.ic : '🔒'}</span>${l.name}<span class="zh">${l.zh}</span></button>`).join('')}</div>
-  <div class="unit" style="background:var(--soft);color:var(--muted)"><span class="zh">UNIT 2 · 單元 2</span><h2>Education &amp; Work</h2><span class="zh">教育與工作 · 製作中</span></div>`;
-  $$('[data-n]').forEach(b => b.onclick = () => { const i = +b.dataset.n; if (!unlocked(i)) { toast('Locked · 先完成上一關'); sfx.bad(); return; } start(LESSONS[i]); });
+  const av = available(), nx = nextLesson(), done = av.filter(unitDone).length, behind = av.slice(1).filter(u => !unitDone(u)).length;
+  scr.innerHTML = `<h1>Path</h1><span class="zh">每天一個新單元，每週一個主題</span>
+  ${nx ? `<button class="big" id="pGo"><span class="ic">▶</span><span><b>Continue · Unit ${nx.u.n}</b><span class="zh">${LESSONS[nx.i].name} · ${esc(nx.u.title)}</span></span></button>` : ''}
+  <div class="chips"><div class="chip"><b>${done}/${av.length}</b><small>units done · 完成單元</small></div><div class="chip"><b>${behind}</b><small>to catch up · 待補做</small></div></div>
+  <input class="f search" id="pQ" type="search" enterkeyhint="search" autocomplete="off" placeholder="Search unit, topic, date · 搜尋" value="${esc(PS.q)}">
+  <div class="seg" role="tablist">${[['all', 'All 全部'], ['todo', 'To do 未完成'], ['done', 'Done 已完成']].map(([k, t]) => `<button data-f="${k}" aria-selected="${PS.filter === k}">${t}</button>`).join('')}</div>
+  <div id="pList"></div>`;
+  if (nx) $('#pGo').onclick = () => start(nx.u, LESSONS[nx.i]);
+  $('#pQ').oninput = e => { PS.q = e.target.value; pathList(); };
+  $$('.seg button').forEach(b => b.onclick = () => { sfx.tap(); PS.filter = b.dataset.f; $$('.seg button').forEach(x => x.setAttribute('aria-selected', x === b)); pathList(); });
+  pathList();
+}
+function pathList() {
+  const av = available(), cur = av[0], q = PS.q.trim().toLowerCase();
+  const match = u => (PS.filter === 'all' || (PS.filter === 'done') === unitDone(u)) &&
+    (!q || [`unit ${u.n}`, String(u.n), u.title, u.zh, u.theme.en, u.theme.zh, u.date, `week ${u.week}`].some(s => String(s).toLowerCase().includes(q)));
+  const weeks = [];
+  av.forEach(u => { let w = weeks.find(x => x.week === u.week); if (!w) weeks.push(w = { week: u.week, theme: u.theme, band: u.band, all: [], units: [] }); w.all.push(u); if (match(u)) w.units.push(u); });
+  const shown = weeks.filter(w => w.units.length);
+  // 搜尋或篩選時全部展開；平常只展開本週（或使用者自己點開的週）
+  const isOpen = w => q || PS.filter !== 'all' ? true : PS.open[w.week] ?? (cur && w.week === cur.week);
+  $('#pList').innerHTML = shown.length ? shown.map(w => {
+    const d = w.all.filter(unitDone).length;
+    return `<details class="wk" data-w="${w.week}" ${isOpen(w) ? 'open' : ''}><summary>
+      <span class="wkt"><b>${w.week ? 'Week ' + w.week : 'Sample'} · ${esc(w.theme.en)}</b><span class="zh">${esc(w.theme.zh)} · Band ${w.band.toFixed(1)} · ${d}/${w.all.length} 完成</span></span>
+      <i class="prog"><b style="width:${w.all.length ? d / w.all.length * 100 : 0}%"></b></i></summary>
+      ${w.units.map(u => `<details class="urow" data-u="${u.n}" ${PS.open['u' + u.n] ? 'open' : ''}><summary>
+        <span class="un">${u.n}</span><span class="ut"><b>${esc(u.title)}</b><span class="zh">${esc(u.zh)} · ${u.date.slice(5).replace('-', '/')}${u === cur ? ' · 今天' : ''}</span></span>
+        <span class="pips">${LESSONS.map((_, i) => `<i class="${isDone(u, i) ? 'on' : ''}"></i>`).join('')}</span></summary>
+        <div class="mini">${LESSONS.map((l, i) => `<button class="node ${isDone(u, i) ? 'done' : unlocked(u, i) ? '' : 'lock'}" data-n="${u.n}" data-i="${i}" aria-label="${l.name}"><span class="dot">${isDone(u, i) ? '✓' : unlocked(u, i) ? l.ic : '🔒'}</span>${l.short}</button>`).join('')}</div></details>`).join('')}</details>`;
+  }).join('') : `<p class="zh" style="text-align:center;margin-top:24px">${q ? '找不到符合的單元' : PS.filter === 'done' ? '還沒有完成的單元' : '全部完成了！'}</p>`;
+  $$('#pList details').forEach(d => d.ontoggle = () => { PS.open[d.dataset.w != null ? d.dataset.w : 'u' + d.dataset.u] = d.open; });
+  $$('#pList [data-n]').forEach(b => b.onclick = () => { const u = INDEX.find(x => x.n === +b.dataset.n), i = +b.dataset.i; if (!unlocked(u, i)) { toast('Locked · 先完成上一關'); sfx.bad(); return; } start(u, LESSONS[i]); });
 }
 function review() {
-  const d = dueWords(), all = Object.keys(S.srs);
+  const d = dueWords(), all = Object.keys(S.srs).filter(w => S.srs[w].info).sort((a, b) => S.srs[a].due - S.srs[b].due);
   scr.innerHTML = `<h1>Review</h1><span class="zh">間隔複習：答對隔 1→3→7→14→30 天再出現，答錯隔天就回來</span>
-  <button class="big" id="rv" ${d.length ? '' : 'disabled'}><span class="ic">↻</span><span><b>${d.length ? `Review ${d.length} word${d.length > 1 ? 's' : ''}` : 'Nothing due today'}</b><span class="zh">${d.length ? '今天到期的單字' : '今天沒有到期的單字'}</span></span></button>
+  <button class="big" id="rv" ${d.length ? '' : 'disabled'}><span class="ic">↻</span><span><b>${d.length ? `Review ${Math.min(d.length, 20)} word${d.length > 1 ? 's' : ''}` : 'Nothing due today'}</b><span class="zh">${d.length ? `今天到期 ${d.length} 個字${d.length > 20 ? '，一次複習 20 個' : ''}` : '今天沒有到期的單字'}</span></span></button>
   <p class="sect">MY WORDS · 我的單字 (${all.length})</p>
-  <div class="card">${all.length ? all.map(w => { const c = S.srs[w], days = Math.max(0, Math.ceil((c.due - now()) / DAY)), x = W.find(y => y[0] === w); return `<div class="set"><span><b>${esc(w)}</b><span class="zh">${x ? x[1] : ''}</span></span><span class="zh" style="text-align:right">Level ${c.box + 1}<br>${days ? days + ' 天後' : '今天'}</span></div>`; }).join('') : '<span class="zh">完成 Vocabulary 關卡後，單字會加進來。</span>'}</div>`;
-  if (d.length) $('#rv').onclick = () => start({ id: 'rev', name: 'Review', zh: '複習', review: true }, reviewQs(d));
+  <div class="card">${all.length ? all.map(w => { const c = S.srs[w], days = Math.max(0, Math.ceil((c.due - now()) / DAY)); return `<div class="set"><span><b>${esc(w)}</b><span class="zh">${esc(c.info[1])}</span></span><span class="zh" style="text-align:right">Level ${c.box + 1}<br>${days ? days + ' 天後' : '今天'}</span></div>`; }).join('') : '<span class="zh">完成 Vocabulary 關卡後，單字會加進來。</span>'}</div>`;
+  if (d.length) $('#rv').onclick = () => start(null, { id: 'rev', name: 'Review', zh: '複習', review: true }, reviewQs(shuffle(d).slice(0, 20)));
 }
 function me() {
   const mode = voiceMode();
@@ -401,10 +434,14 @@ let L = null;
 const runCleanups = () => { if (L) { L.cleanups.forEach(f => { try { f(); } catch (e) { } }); L.cleanups = []; } };
 // 手機返回鍵：關卡中按返回 → 詢問是否離開，而不是直接關掉 App
 window.addEventListener('popstate', () => { if (L) { history.pushState({ lesson: 1 }, ''); quit(); } });
-function start(lesson, pre = []) {
+// meta＝index.json 的單元資料（複習時為 null）；單元內容第一次用到時才下載
+async function start(meta, lesson, pre = []) {
   stopTTS();
-  const qs = [...pre, ...(lesson.qs ? lesson.qs() : [])];
-  L = { lesson, qs, i: 0, ok: 0, graded: 0, miss: [], t0: Date.now(), played: false, cleanups: [] };
+  let U = null;
+  if (meta) { try { U = await loadUnit(meta.n); } catch (e) { toast('Could not load the unit · 單元下載失敗，請檢查網路'); return; } }
+  const qs = [...pre, ...(U ? lesson.qs(U) : [])];
+  if (!qs.length) return;
+  L = { U, lesson, qs, i: 0, ok: 0, graded: 0, miss: [], t0: Date.now(), played: false, cleanups: [] };
   const el = document.createElement('div'); el.className = 'lesson';
   el.innerHTML = `<div class="lt"><button class="x" aria-label="Quit">✕</button><div class="bar"><i></i></div></div><div class="stage"></div><div class="foot"><button class="main" disabled>Check</button></div>`;
   app.append(el); L.el = el;
@@ -429,18 +466,18 @@ async function submit(q) {
   let r = T[q.t].grade ? T[q.t].grade(q) : { neutral: true };
   if (r && r.then) { b.textContent = 'Analysing… 分析中'; r = await r.catch(e => ({ neutral: true, title: 'AI feedback failed', msg: `<p class="err">${esc(e.message)}</p>` })); }
   if (r.skipSheet) { next(); return; }
-  if (!r.neutral) { L.graded++; if (r.ok) { L.ok++; sfx.ok(); } else { sfx.bad(); L.miss.push(q); } if (q.word) srsMark(q.word, r.ok); }
+  if (!r.neutral) { L.graded++; if (r.ok) { L.ok++; sfx.ok(); } else { sfx.bad(); L.miss.push(q); } if (q.word) srsMark(q.word, r.ok, q.info); }
   sheet({ cls: r.neutral ? 'neu' : r.ok ? 'ok' : 'bad', title: r.neutral ? (r.title || 'Compare with a model') : r.ok ? pick(['Nice!', 'Spot on!', 'Exactly!', 'Great!']) : 'Not quite', msg: r.msg || '', btn: 'Continue · 繼續', onBtn: next, host: L.el });
 }
 function next() { L.i++; if (L.i >= L.qs.length) finish(); else render(); }
 function finish() {
   runCleanups(); stopTTS();
   const l = L.lesson, acc = L.graded ? Math.round(L.ok / L.graded * 100) : 100, sec = Math.round((Date.now() - L.t0) / 1000), xp = 10 + L.ok * 5;
-  if (l.id === 'v') W.forEach(w => { if (!S.srs[w[0]]) srsMark(w[0], true); });
-  if (!l.review) S.done[l.id] = true;
+  if (l.id === 'v') L.U.words.forEach(w => { if (!S.srs[w[0]]) srsMark(w[0], true, w); });
+  if (!l.review) S.done[L.U.n + l.id] = true;
   addXp(xp); sfx.win();
   $('.bar i', L.el).style.width = '100%';
-  stage().innerHTML = `<div style="margin:auto 0;text-align:center"><div style="display:grid;place-items:center">${mascot()}</div><h1>${acc >= 80 ? 'Lesson complete!' : 'Done — keep at it!'}</h1><span class="zh">${l.name} · ${l.zh} 完成</span>
+  stage().innerHTML = `<div style="margin:auto 0;text-align:center"><div style="display:grid;place-items:center">${mascot()}</div><h1>${acc >= 80 ? 'Lesson complete!' : 'Done — keep at it!'}</h1><span class="zh">${L.U ? 'Unit ' + L.U.n + ' · ' : ''}${l.name} · ${l.zh} 完成</span>
   <div class="stats"><div><b>${acc}%</b>accuracy<span class="zh">正確率</span></div><div><b>${fmt(sec)}</b>time<span class="zh">用時</span></div><div><b style="color:var(--acc)">+${xp}</b>XP</div></div>
   ${L.miss.length ? `<div class="card" style="text-align:left"><b>Review these</b><span class="zh">答錯的題目${L.miss.some(q => q.word) ? '（單字已排進明天的複習）' : ''}</span>${L.miss.map(q => `<div class="hint">• ${esc(q.word || q.stmt || q.label || q.a || q.model)}</div>`).join('')}</div>` : ''}</div>`;
   ready(true, 'Continue · 繼續');
@@ -448,6 +485,7 @@ function finish() {
 }
 
 // ---------- 題型 ----------
+const draft = () => S.essays[L.U.n] || '';
 const head = q => `${q.kind ? `<div class="kind">${q.kind}</div>` : ''}<p class="prompt">${q.prompt}${q.zh ? `<span class="zh">${q.zh}</span>` : ''}</p>${q.quote ? `<div class="quote">${q.quote}</div>` : ''}`;
 function optsUI(host, opts, cls = '') {
   host.insertAdjacentHTML('beforeend', `<div class="opts ${cls}">${opts.map(o => `<button class="opt">${esc(o)}</button>`).join('')}</div>`);
@@ -457,7 +495,7 @@ function markOpts(host, a) { $$('.opt', host).forEach(b => { b.disabled = true; 
 // 閱讀：上方文章、下方題目，中間的拖把可調整高度（記住高度與捲動位置）；點句子可反白
 function passageUI(st) {
   const sp = document.createElement('div'); sp.className = 'split';
-  sp.innerHTML = `<div class="pane" style="height:${S.paneH || 42}dvh"><h2 style="font-family:Manrope;margin-top:4px">The Heat in Our Cities</h2>${PASS.map(p => `<p><span class="pl">${p[0]}</span>${p[1].split(/(?<=[.;])\s+/).map(s => `<s>${esc(s)}</s>`).join(' ')}</p>`).join('')}</div><div class="handle" aria-label="Drag to resize"><i></i></div><div class="qa"></div>`;
+  sp.innerHTML = `<div class="pane" style="height:${S.paneH || 42}dvh"><h2 style="font-family:Manrope;margin-top:4px">${esc(L.U.reading.title)}</h2>${L.U.reading.paras.map(p => `<p><span class="pl">${esc(p[0])}</span>${p[1].split(/(?<=[.;])\s+/).map(s => `<s>${esc(s)}</s>`).join(' ')}</p>`).join('')}</div><div class="handle" aria-label="Drag to resize"><i></i></div><div class="qa"></div>`;
   st.append(sp);
   const pane = $('.pane', sp), h = $('.handle', sp);
   $$('s', pane).forEach((s, i) => { if (L.hl && L.hl.has(i)) s.classList.add('hl'); s.onclick = () => { L.hl = L.hl || new Set(); s.classList.toggle('hl') ? L.hl.add(i) : L.hl.delete(i); }; });
@@ -474,8 +512,9 @@ function passageUI(st) {
 const T = {
   cards: {
     render(q, st) {
-      st.innerHTML = `<div class="kind">New words · 新單字</div><p class="prompt">Swipe through 8 academic words<span class="zh">左右滑動看單字卡，點 ▶ 聽英式發音</span></p>
-      <div class="deck">${W.map((w, i) => `<div class="wc"><div class="w">${w[0]}<button class="play" data-p="${i}" aria-label="Play">▶</button></div><div class="zh" style="font-size:15px">${w[1]}</div><div class="hint">${w[2]}</div><div style="margin-top:10px"><span class="pill">${w[3]}</span><span class="pill">≈ ${w[5]}</span></div><div class="ex">${w[4]}</div></div>`).join('')}</div><div class="dots">${W.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>`;
+      const W = L.U.words;
+      st.innerHTML = `<div class="kind">New words · 新單字</div><p class="prompt">Swipe through ${W.length} academic words<span class="zh">左右滑動看單字卡，點 ▶ 聽英式發音</span></p>
+      <div class="deck">${W.map((w, i) => `<div class="wc"><div class="w">${esc(w[0])}<button class="play" data-p="${i}" aria-label="Play">▶</button></div><div class="zh" style="font-size:15px">${esc(w[1])}</div><div class="hint">${esc(w[2])}</div><div style="margin-top:10px"><span class="pill">${esc(w[3])}</span><span class="pill">≈ ${esc(w[5])}</span></div><div class="ex">${esc(w[4])}</div></div>`).join('')}</div><div class="dots">${W.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>`;
       const d = $('.deck', st);
       d.onscroll = () => { const i = Math.round(d.scrollLeft / (d.firstElementChild.offsetWidth + 12)); $$('.dots i', st).forEach((x, j) => x.classList.toggle('on', j === i)); };
       $$('[data-p]', st).forEach(b => b.onclick = () => { stopTTS(); const w = W[b.dataset.p]; say(w[0] + '. ' + w[4]); });
@@ -486,8 +525,8 @@ const T = {
   // 發音：用語音辨識判斷有沒有說出這個字；不支援語音辨識時直接跳過
   pron: {
     render(q, st) {
-      const x = W.find(w => w[0] === q.word);
-      st.innerHTML = `<div class="kind">Pronunciation · 發音</div><p class="prompt">Say this word out loud<span class="zh">先聽示範，再點麥克風唸出來</span></p><div class="pron">${q.word}</div><div class="zh" style="text-align:center">${x[1]}</div><div style="display:grid;place-items:center;margin-top:12px"><button class="play" id="pp" aria-label="Play">▶</button></div><div class="micw"><button class="mic" id="pm" aria-label="Speak">${micSvg}</button><div class="mstat" id="ps"></div></div><button class="ghost" id="pk">Can’t speak now · 現在不方便說</button>`;
+      const x = L.U.words.find(w => w[0] === q.word) || [q.word, ''];
+      st.innerHTML = `<div class="kind">Pronunciation · 發音</div><p class="prompt">Say this word out loud<span class="zh">先聽示範，再點麥克風唸出來</span></p><div class="pron">${esc(q.word)}</div><div class="zh" style="text-align:center">${esc(x[1])}</div><div style="display:grid;place-items:center;margin-top:12px"><button class="play" id="pp" aria-label="Play">▶</button></div><div class="micw"><button class="mic" id="pm" aria-label="Speak">${micSvg}</button><div class="mstat" id="ps"></div></div><button class="ghost" id="pk">Can’t speak now · 現在不方便說</button>`;
       $('#pp', st).onclick = () => { stopTTS(); say(q.word, { rate: .85 }); };
       $('#pk', st).onclick = () => next();
       L.tries = 0;
@@ -502,7 +541,7 @@ const T = {
             m.classList.remove('on'); if (!$('#ps')) return;
             if (failed) { s.innerHTML = '<span class="err">Microphone blocked · 麥克風權限被拒</span>'; return; }
             L.tries++;
-            const ok = new RegExp('\\b' + q.word.slice(0, -1)).test(heard.toLowerCase());
+            const ok = heard.toLowerCase().includes(q.word.toLowerCase().slice(0, -1));
             if (ok) { L.ans = 'ok'; s.innerHTML = `Heard: “${esc(heard)}” ✓`; ready(true, 'Check'); mainBtn().click(); }
             else { s.innerHTML = `Heard: “${esc(heard) || '…'}”<span class="zh">${L.tries >= 2 ? '還是不太對，可以按 Check 看提示' : '再試一次，放慢一點、重音放對'}</span>`; if (L.tries >= 2) { L.ans = 'bad'; ready(true, 'Check'); } }
           } });
@@ -512,8 +551,8 @@ const T = {
     },
     grade(q) {
       if (L.ans === 'skip') return { skipSheet: true };
-      const ok = L.ans === 'ok', tip = { infrastructure: '重音在第一音節：IN-fra-struc-ture', vulnerable: '重音在第一音節：VUL-ner-a-ble，中間的 ner 輕輕帶過' }[q.word] || '';
-      return { ok, msg: (ok ? 'Clear pronunciation. ' : '') + `<span class="zh">${tip}</span>` };
+      const ok = L.ans === 'ok', tip = (L.U.pronTips || {})[q.word] || '';
+      return { ok, msg: (ok ? 'Clear pronunciation. ' : '') + `<span class="zh">${esc(tip)}</span>` };
     }
   },
   mcq: {
@@ -539,12 +578,13 @@ const T = {
   },
   form: {
     render(q, st) {
-      st.innerHTML = `<div class="kind">Listening · Section 1</div><div class="player"><button class="play" id="lp" aria-label="Play">▶</button><div><b>Booking a study room</b><span class="zh" id="ls">考試模式：只能播一次，邊聽邊填</span></div></div>
+      st.innerHTML = `<div class="kind">Listening · Section 1</div><div class="player"><button class="play" id="lp" aria-label="Play">▶</button><div><b>${esc(L.U.listening.title)}</b><span class="zh" id="ls">考試模式：只能播一次，邊聽邊填</span></div></div>
       <p class="hint">Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b>.<span class="zh">人名、數字、日期要拼對</span></p>
-      <div class="card" style="margin-top:8px"><b>Library room booking form</b><div class="formq">${FORM.map((f, i) => `<label for="g${i}">${i + 1}. ${f[0]}</label><input class="f" id="g${i}" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" style="padding:10px"><div class="ans hide"></div>`).join('')}</div></div>`;
+      <div class="card" style="margin-top:8px"><b>${esc(L.U.listening.form.title)}</b><div class="formq">${L.U.listening.form.fields.map((f, i) => `<label for="g${i}">${i + 1}. ${esc(f[0])}</label><input class="f" id="g${i}" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" style="padding:10px"><div class="ans hide"></div>`).join('')}</div></div>`;
       $('#lp', st).onclick = () => {
         if (L.played) { toast('Exam mode: one play only · 只能播一次'); return; }
         L.played = true; $('#lp', st).textContent = '♪'; $('#ls', st).textContent = 'Playing… 播放中';
+        const SCRIPT = L.U.listening.script;
         SCRIPT.forEach((l, i) => say(l[1], { v: l[0], onend: i === SCRIPT.length - 1 ? () => { const s = $('#ls'); if (s) s.textContent = 'Finished · 播放結束，檢查拼字後送出'; } : null }));
       };
       $$('input', st).forEach((inp, i, all) => {
@@ -556,14 +596,15 @@ const T = {
     },
     grade() {
       stopTTS(); let n = 0;
+      const FORM = L.U.listening.form.fields, SCRIPT = L.U.listening.script, roles = L.U.listening.roles;
       $$('.formq input', stage()).forEach((inp, i) => {
-        const f = FORM[i], v = inp.value.trim().toLowerCase().replace(/\s+/g, ' ').replace(/\.$/, ''), ok = f[2].includes(v) || f[2].includes(v.replace(/\s/g, ''));
+        const f = FORM[i], v = inp.value.trim().toLowerCase().replace(/\s+/g, ' ').replace(/\.$/, ''), ok = f[2].map(x => x.toLowerCase()).some(x => x === v || x === v.replace(/\s/g, ''));
         if (ok) n++; else { const a = inp.nextElementSibling; a.textContent = '→ ' + f[1]; a.classList.remove('hide'); }
         inp.classList.add(ok ? 'ok' : 'bad'); inp.disabled = true;
       });
       // 表格的 7 格各算一題：submit 會再加 1 題，所以這裡先加 6
       L.graded += FORM.length - 1; L.ok += n - (n === FORM.length ? 1 : 0);
-      return { ok: n === FORM.length, msg: `<b>${n} / ${FORM.length}</b> correct<details style="margin-top:8px"><summary>Transcript · 逐字稿</summary>${SCRIPT.map(l => `<p class="hint" style="margin:4px 0"><b>${l[0] ? 'Student' : 'Librarian'}:</b> ${esc(l[1])}</p>`).join('')}</details>` };
+      return { ok: n === FORM.length, msg: `<b>${n} / ${FORM.length}</b> correct<details style="margin-top:8px"><summary>Transcript · 逐字稿</summary>${SCRIPT.map(l => `<p class="hint" style="margin:4px 0"><b>${esc(roles[l[0]])}:</b> ${esc(l[1])}</p>`).join('')}</details>` };
     }
   },
   rewrite: {
@@ -580,20 +621,20 @@ const T = {
       const t = $('#th', stage()); t.disabled = true;
       const model = `<h4 style="margin:0 0 4px">Model · 參考範例</h4><i>${esc(q.model)}</i>`;
       if (!S.key) return { neutral: true, msg: model + '<div class="hint">自我檢查：有沒有改寫題目？立場是否清楚？有沒有用到 although / while 這類讓步句？</div>' };
-      return gemini([{ text: writePrompt('IELTS Writing Task 2 introduction only. Question: ' + PROMPT, t.value) }]).then(j => ({ neutral: true, title: 'AI feedback', msg: renderAI(j) + `<div class="ai">${model}</div>` }));
+      return gemini([{ text: writePrompt('IELTS Writing Task 2 introduction only. Question: ' + L.U.writing.task, t.value) }]).then(j => ({ neutral: true, title: 'AI feedback', msg: renderAI(j) + `<div class="ai">${model}</div>` }));
     }
   },
   essay: {
     render(q, st) {
-      st.innerHTML = `<div class="kind">Task 2 · Full essay (optional)</div><p class="prompt" style="font-size:17px">Write at least 250 words in 40 minutes.<span class="zh">完整作文可以先跳過，草稿會自動保存，之後回來接著寫</span></p><div class="quote" style="font-size:15px">${PROMPT}</div>
+      st.innerHTML = `<div class="kind">Task 2 · Full essay (optional)</div><p class="prompt" style="font-size:17px">Write at least 250 words in 40 minutes.<span class="zh">完整作文可以先跳過，草稿會自動保存，之後回來接著寫</span></p><div class="quote" style="font-size:15px">${esc(L.U.writing.task)}</div>
       <div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span class="timer" id="et" style="font-size:32px">40:00</span><button class="btn2" id="es">Start timer</button></div>
-      <textarea class="f" id="ess" style="min-height:240px;margin-top:10px" autocapitalize="sentences">${esc(S.essay)}</textarea><div class="hint" id="ec"></div>`;
+      <textarea class="f" id="ess" style="min-height:240px;margin-top:10px" autocapitalize="sentences">${esc(draft())}</textarea><div class="hint" id="ec"></div>`;
       const t = $('#ess', st);
       const count = () => {
         const w = t.value.match(/[A-Za-z']+/g) || [], s = t.value.split(/[.!?]+/).filter(x => x.trim().split(/\s+/).length > 2).length;
         $('#ec').textContent = `${w.length} / 250 words · ${s} sentences · avg ${s ? Math.round(w.length / s) : 0} words/sentence`;
         ready(true, w.length >= 250 ? (S.key ? 'Submit for AI marking · 送 AI 批改' : 'Submit essay · 送出') : 'Skip for now · 先跳過');
-        S.essay = t.value; save();
+        S.essays[L.U.n] = t.value; save();
       };
       t.oninput = count; count();
       let left = 2400, iv = null;
@@ -605,10 +646,10 @@ const T = {
       };
     },
     grade() {
-      const n = (S.essay.match(/[A-Za-z']+/g) || []).length;
+      const n = (draft().match(/[A-Za-z']+/g) || []).length;
       if (n < 250) return { skipSheet: true };
       if (!S.key) return { neutral: true, title: 'Essay saved', msg: '在 Me 頁設定 Gemini 金鑰，就能依四項評分標準批改。' };
-      return gemini([{ text: writePrompt('IELTS Writing Task 2 full essay. Question: ' + PROMPT, S.essay) }]).then(j => ({ neutral: true, title: 'AI marking', msg: renderAI(j) }));
+      return gemini([{ text: writePrompt('IELTS Writing Task 2 full essay. Question: ' + L.U.writing.task, draft()) }]).then(j => ({ neutral: true, title: 'AI marking', msg: renderAI(j) }));
     }
   },
   say: {
@@ -623,7 +664,8 @@ const T = {
   },
   cue: {
     render(q, st) {
-      st.innerHTML = `<div class="kind">Speaking · Part 2</div><div class="cue"><b>Describe a place in your city that you think should be improved.</b><br>You should say:<ul><li>where it is</li><li>what it is like now</li><li>what changes you would make</li></ul>and explain why these changes would be beneficial.</div>
+      const c = L.U.speaking.cue, cueText = `${c.title} You should say: ${c.points.join(', ')}, ${c.end}`;
+      st.innerHTML = `<div class="kind">Speaking · Part 2</div><div class="cue"><b>${esc(c.title)}</b><br>You should say:<ul>${c.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>${esc(c.end)}</div>
       <div id="cuePrep"><div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px"><span><span class="zh" id="cp">Prepare · 準備 1 分鐘</span><span class="timer" id="ct">1:00</span></span><button class="btn2" id="cs">Start</button></div>
       <textarea class="f" style="min-height:100px;margin-top:12px" placeholder="Notes: keywords only · 只寫關鍵字"></textarea></div><div id="cueSpeak"></div>`;
       let t = 60, iv = null;
@@ -632,7 +674,7 @@ const T = {
         clearInterval(iv); iv = null;
         $('#cp').textContent = 'Your turn · 換你說，最多 2 分鐘'; $('#ct').textContent = ''; $('#cs').remove();
         sfx.ok(); say('Please start speaking now.');
-        micWidget($('#cueSpeak'), { task: 'IELTS Speaking Part 2 long turn (1–2 minutes). Cue card: ' + CUE, maxSec: 120, onDone: () => ready(true, 'Continue · 繼續') });
+        micWidget($('#cueSpeak'), { task: 'IELTS Speaking Part 2 long turn (1–2 minutes). Cue card: ' + cueText, maxSec: 120, onDone: () => ready(true, 'Continue · 繼續') });
       };
       $('#cs', st).onclick = () => {
         if (iv) { toSpeak(); return; }
@@ -656,6 +698,7 @@ const T = {
   },
   p3: {
     render(q, st) {
+      const P3 = L.U.speaking.p3;
       st.innerHTML = `<div class="kind">Speaking · Part 3</div><p class="prompt">Listen and answer out loud<span class="zh">聽考官追問，用 3–5 句回答，再看參考觀點</span></p>${P3.map((p, i) => `<div class="card" id="p3c${i}"><div style="display:flex;gap:12px;align-items:center"><button class="play" data-q="${i}" aria-label="Play">▶</button><b style="font-size:15px">${esc(p[0])}</b></div><details><summary class="hint">Ideas · 參考觀點</summary><p class="hint">${esc(p[1])}</p></details></div>`).join('')}`;
       $$('[data-q]', st).forEach(b => b.onclick = () => { stopTTS(); say(P3[b.dataset.q][0]); });
       P3.forEach((p, i) => micWidget($('#p3c' + i, st), { task: 'IELTS Speaking Part 3 discussion question: ' + p[0], maxSec: 90 }));
@@ -665,5 +708,13 @@ const T = {
   }
 };
 
-go(location.hash === '#path' ? 'path' : 'today');
+// 啟動：先讀單元清單；讀不到時顯示錯誤，可重試
+function boot() {
+  scr.innerHTML = '<p class="zh" style="margin-top:40px;text-align:center">Loading…</p>';
+  loadIndex().then(() => go(location.hash === '#path' ? 'path' : 'today')).catch(() => {
+    scr.innerHTML = `<h1>Offline</h1><p class="zh">課程清單讀不到，請確認網路後重試。</p><button class="big" id="retry"><span class="ic">↻</span><span><b>Try again</b><span class="zh">重新讀取</span></span></button>`;
+    $('#retry').onclick = boot;
+  });
+}
+boot();
 }

@@ -1,0 +1,392 @@
+{
+ "n": 1,
+ "date": "2026-12-01",
+ "week": 0,
+ "theme": {
+  "en": "Cities & Climate",
+  "zh": "都市與氣候"
+ },
+ "title": "The Heat in Our Cities",
+ "zh": "城市熱島",
+ "band": 6,
+ "words": [
+  [
+   "mitigate",
+   "減輕（負面影響）",
+   "to make something bad less severe",
+   "mitigate the effects of",
+   "Planting trees can help mitigate the effects of rising temperatures.",
+   "reduce"
+  ],
+  [
+   "density",
+   "密度",
+   "the number of people or things in an area",
+   "population density",
+   "High population density puts pressure on public services.",
+   "concentration"
+  ],
+  [
+   "infrastructure",
+   "基礎建設",
+   "the basic systems a city needs, such as roads and water",
+   "invest in infrastructure",
+   "The government plans to invest heavily in infrastructure.",
+   "public facilities"
+  ],
+  [
+   "sustainable",
+   "永續的",
+   "able to continue without damaging the environment",
+   "sustainable development",
+   "Cycling is a more sustainable way to commute.",
+   "environmentally friendly"
+  ],
+  [
+   "exacerbate",
+   "使惡化",
+   "to make a problem worse",
+   "exacerbate the problem",
+   "Dark roofs exacerbate the problem by absorbing heat.",
+   "aggravate"
+  ],
+  [
+   "implement",
+   "實施",
+   "to put a plan or decision into action",
+   "implement a policy",
+   "Several cities have implemented congestion charges.",
+   "carry out"
+  ],
+  [
+   "substantial",
+   "大量的；可觀的",
+   "large in amount or importance",
+   "a substantial increase",
+   "There has been a substantial increase in car ownership.",
+   "considerable"
+  ],
+  [
+   "vulnerable",
+   "易受傷害的",
+   "easily harmed or affected",
+   "vulnerable groups",
+   "Elderly residents are particularly vulnerable to heatwaves.",
+   "at risk"
+  ]
+ ],
+ "pron": [
+  "infrastructure",
+  "vulnerable"
+ ],
+ "pronTips": {
+  "infrastructure": "重音在第一音節：IN-fra-struc-ture",
+  "vulnerable": "重音在第一音節：VUL-ner-a-ble，中間的 ner 輕輕帶過"
+ },
+ "reading": {
+  "title": "The Heat in Our Cities",
+  "paras": [
+   [
+    "A",
+    "On a summer afternoon, the centre of a large city can be several degrees warmer than the surrounding countryside. This phenomenon, known as the urban heat island effect, was first documented in London in the early nineteenth century by the amateur scientist Luke Howard, who compared temperature records taken inside and outside the capital."
+   ],
+   [
+    "B",
+    "The causes are well understood. Asphalt, concrete and dark roofing materials absorb solar radiation during the day and release it slowly at night, which is why the difference between urban and rural temperatures is often greatest after sunset. Tall buildings also trap heat and reduce wind speed, while air conditioners, vehicles and factories add waste heat of their own."
+   ],
+   [
+    "C",
+    "The consequences extend far beyond discomfort. Higher temperatures increase demand for electricity, which in turn raises emissions if that power comes from fossil fuels. More seriously, extreme heat is linked to rising hospital admissions, with older people and those living alone facing the greatest risk."
+   ],
+   [
+    "D",
+    "Cities have responded in a variety of ways. Some have introduced “cool roof” programmes, coating rooftops in reflective paint; others have expanded parks and planted street trees, which provide shade and cool the air through evaporation. Critics point out, however, that green spaces require long-term maintenance budgets, and that new parks can push up nearby property prices, displacing the low-income residents who most need relief from the heat."
+   ]
+  ],
+  "tfng": [
+   {
+    "stmt": "The urban heat island effect was first recorded in London.",
+    "a": "TRUE",
+    "why": "A 段：first documented in London。"
+   },
+   {
+    "stmt": "Luke Howard was employed as a professional meteorologist.",
+    "a": "FALSE",
+    "why": "A 段說他是 amateur（業餘）scientist，和 professional 矛盾。"
+   },
+   {
+    "stmt": "The temperature gap between city and countryside is usually largest at midday.",
+    "a": "FALSE",
+    "why": "B 段：often greatest after sunset。"
+   },
+   {
+    "stmt": "Air pollution makes the heat island effect stronger.",
+    "a": "NOT GIVEN",
+    "why": "文中只提到 waste heat（廢熱），沒有提到空氣污染的影響。"
+   },
+   {
+    "stmt": "Cool roof programmes have been more effective than tree planting.",
+    "a": "NOT GIVEN",
+    "why": "D 段只列出兩種做法，沒有比較成效。"
+   },
+   {
+    "stmt": "New parks may cause some poorer residents to move away.",
+    "a": "TRUE",
+    "why": "D 段：displacing the low-income residents。"
+   }
+  ],
+  "match": [
+   {
+    "stmt": "Which paragraph describes the effects on health and energy use?",
+    "a": "C",
+    "why": "C 段：electricity demand 與 hospital admissions。"
+   },
+   {
+    "stmt": "Which paragraph explains why cities heat up?",
+    "a": "B",
+    "why": "B 段開頭：The causes are well understood。"
+   }
+  ]
+ },
+ "listening": {
+  "title": "Booking a study room",
+  "zh": "預約圖書館討論室",
+  "roles": [
+   "Librarian",
+   "Student"
+  ],
+  "script": [
+   [
+    0,
+    "Good morning, Central Library, how can I help?"
+   ],
+   [
+    1,
+    "Hi, I would like to book a group study room for next week, please."
+   ],
+   [
+    0,
+    "Certainly. Can I take your name?"
+   ],
+   [
+    1,
+    "Yes, it is Harriet Coleman. That is C, O, L, E, M, A, N."
+   ],
+   [
+    0,
+    "Thank you. And your student number?"
+   ],
+   [
+    1,
+    "It is 4 7 2 9 1 6."
+   ],
+   [
+    0,
+    "Lovely. Which day were you thinking of?"
+   ],
+   [
+    1,
+    "Is Thursday possible? The fourteenth of March."
+   ],
+   [
+    0,
+    "Let me check. Thursday is fully booked in the morning, but I can offer you the afternoon, from two o'clock."
+   ],
+   [
+    1,
+    "That is fine. There will be six of us."
+   ],
+   [
+    0,
+    "Then I will put you in Room B12, on the second floor. It has a large screen you can connect a laptop to."
+   ],
+   [
+    1,
+    "Perfect. Do we need to bring anything?"
+   ],
+   [
+    0,
+    "Just your student card. And please note the room must be cancelled at least twenty-four hours in advance, otherwise you will be charged a fee of five pounds."
+   ],
+   [
+    1,
+    "Got it. Thanks very much."
+   ]
+  ],
+  "form": {
+   "title": "Library room booking form",
+   "fields": [
+    [
+     "Surname",
+     "Coleman",
+     [
+      "coleman"
+     ]
+    ],
+    [
+     "Student no.",
+     "472916",
+     [
+      "472916"
+     ]
+    ],
+    [
+     "Date",
+     "14 March",
+     [
+      "14 march",
+      "14th march",
+      "march 14",
+      "march 14th",
+      "14th of march",
+      "fourteenth of march",
+      "the fourteenth of march"
+     ]
+    ],
+    [
+     "Start time",
+     "2 pm",
+     [
+      "2",
+      "2pm",
+      "2 pm",
+      "2:00",
+      "2.00",
+      "two",
+      "two o'clock",
+      "2 o'clock",
+      "14:00",
+      "2:00 pm",
+      "2:00pm"
+     ]
+    ],
+    [
+     "Group size",
+     "6",
+     [
+      "6",
+      "six"
+     ]
+    ],
+    [
+     "Room",
+     "B12",
+     [
+      "b12"
+     ]
+    ],
+    [
+     "Late fee",
+     "£5",
+     [
+      "£5",
+      "5",
+      "five pounds",
+      "5 pounds",
+      "£5.00",
+      "5.00",
+      "5 pound"
+     ]
+    ]
+   ]
+  },
+  "mcq": {
+   "prompt": "Why can’t the student have the room on Thursday morning?",
+   "opts": [
+    "It is fully booked",
+    "The library is closed",
+    "The screen is broken",
+    "It is too small for six people"
+   ],
+   "a": "It is fully booked",
+   "why": "Librarian：Thursday is fully booked in the morning。"
+  }
+ },
+ "writing": {
+  "task": "Some people believe that the best way to reduce traffic congestion in cities is to make public transport free. Others think this would not solve the problem. Discuss both views and give your own opinion.",
+  "rewrite": [
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>exacerbate</b>.",
+    "quote": "Cars make air pollution in cities worse.",
+    "must": [
+     "exacerbat"
+    ],
+    "model": "Cars exacerbate air pollution in cities.",
+    "tip": "用學術動詞取代 make … worse，是拉高 Lexical Resource 最快的方法。"
+   },
+   {
+    "kind": "Combine · 句子合併",
+    "prompt": "Join the two sentences with <b>whereas</b>.",
+    "quote": "Some people drive to work. Others prefer public transport.",
+    "must": [
+     "whereas"
+    ],
+    "model": "Some people drive to work, whereas others prefer public transport.",
+    "tip": "whereas 表對比，前面通常加逗號。"
+   }
+  ],
+  "thesis": {
+   "opts": [
+    "Public transport is very good and many people like it.",
+    "While free public transport could ease congestion, I believe it must be combined with road pricing to have a lasting effect.",
+    "In this essay I will talk about public transport.",
+    "Traffic is a big problem in the world today."
+   ],
+   "a": "While free public transport could ease congestion, I believe it must be combined with road pricing to have a lasting effect.",
+   "why": "好的主題句同時回應兩方觀點，並清楚表達自己的立場（Task Response）。"
+  },
+  "intro": "It is often argued that abolishing public transport fares would be the most effective way to relieve urban gridlock. Although this policy could attract some drivers, I would contend that it is unlikely to succeed unless it is accompanied by measures that discourage car use."
+ },
+ "speaking": {
+  "p1mcq": {
+   "prompt": "Examiner: “Do you like the city you live in?” Which answer would score higher?",
+   "opts": [
+    "Yes.",
+    "Yes, I like it. It is good.",
+    "Mostly, yes. It’s incredibly convenient, although it can get unbearably humid in summer.",
+    "I like my city because my city is a city that I like."
+   ],
+   "a": "Mostly, yes. It’s incredibly convenient, although it can get unbearably humid in summer.",
+   "why": "直接回答＋理由＋一點轉折（although），自然又不冗長。"
+  },
+  "p1": [
+   "Do you like the city you live in? Why or why not?",
+   "How do you usually get around your city?"
+  ],
+  "phrase": {
+   "prompt": "Complete: “If it were up to me, I___ add far more trees.”",
+   "opts": [
+    "’d",
+    "’ll",
+    "am",
+    "was"
+   ],
+   "a": "’d",
+   "why": "If it were … , I would（I’d）…：假設語氣，Part 2 說「我會怎麼改」很好用。"
+  },
+  "cue": {
+   "title": "Describe a place in your city that you think should be improved.",
+   "points": [
+    "where it is",
+    "what it is like now",
+    "what changes you would make"
+   ],
+   "end": "and explain why these changes would be beneficial."
+  },
+  "p3": [
+   [
+    "Who should be responsible for improving public spaces — the government or local residents?",
+    "Both: government funds & plans; residents give feedback and maintain community spaces."
+   ],
+   [
+    "Do you think cities in the future will have more green space or less?",
+    "More, because of heatwaves — but land prices make it hard in dense areas."
+   ],
+   [
+    "Why do some urban development projects fail to benefit ordinary people?",
+    "Rising property prices can push out low-income residents (gentrification)."
+   ]
+  ]
+ }
+}
