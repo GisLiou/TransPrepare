@@ -24,7 +24,7 @@ const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('
 const shuffle = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(x => x[1]);
 const pick = a => a[Math.floor(Math.random() * a.length)];
 
-const VERSION = 'v3';   // 和 sw.js 的 CACHE 版本號一起提高，顯示在 Me 頁
+const VERSION = 'v4';   // 和 sw.js 的 CACHE 版本號一起提高，顯示在 Me 頁
 // 自動更新：每次回到 App 都檢查 sw.js 有沒有新版；新版接手後重新載入一次（關卡進行中先不重載，避免中斷）
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   const hadController = !!navigator.serviceWorker.controller;
@@ -241,11 +241,12 @@ function vocabQs(U) {
   const W = U.words, q = [{ t: 'cards' }, ...U.pron.map(w => ({ t: 'pron', word: w, info: W.find(x => x[0] === w) }))];
   W.forEach((w, i) => {
     if (i % 3 === 0) q.push({ t: 'mcq', kind: 'Paraphrase · 同義替換', prompt: 'Which phrase could replace the word in bold?', quote: esc(w[4]).replace(new RegExp(w[0].slice(0, -1) + '\\w*', 'i'), m => '<b>' + m + '</b>'), opts: shuffle([w[5], ...others(W, i, 5)]), a: w[5], why: `<b>${esc(w[0])}</b> ≈ ${esc(w[5])}。雅思閱讀和聽力常把原文換成同義說法。`, word: w[0], info: w });
-    else if (i % 3 === 1) q.push({ t: 'mcq', kind: 'Collocation · 搭配詞', prompt: 'Complete the natural collocation.', quote: esc(w[3].replace(w[0], '_____')), opts: shuffle([w[0], ...others(W, i, 0)]), a: w[0], why: `常見搭配：<b>${esc(w[3])}</b>`, word: w[0], info: w });
+    else if (i % 3 === 1) q.push({ t: 'mcq', kind: 'Collocation · 搭配詞', prompt: 'Which word completes the sentence?<span class="zh">選出最自然的搭配</span>', quote: esc(w[4]).replace(new RegExp(w[0].slice(0, -1) + '\\w*', 'i'), '_____'), hint: `${esc(w[1])} · ${esc(w[2])}`, opts: shuffle([w[0], ...others(W, i, 0)]), a: w[0], why: `常見搭配：<b>${esc(w[3])}</b>`, word: w[0], info: w });
     else q.push(spellQ(w, 'Spelling · 拼字'));
   });
   return q;
 }
+const TF = ['TRUE', 'FALSE', 'NOT GIVEN'];
 const readingQs = U => [...U.reading.tfng.map(x => ({ t: 'tfng', ...x })), ...U.reading.match.map(x => ({ t: 'para', ...x }))];
 const listeningQs = U => [{ t: 'form', label: U.listening.form.title }, { t: 'mcq', kind: 'Detail · 細節', ...U.listening.mcq, prompt: esc(U.listening.mcq.prompt), why: esc(U.listening.mcq.why) }];
 const writingQs = U => [
@@ -571,7 +572,11 @@ const T = {
     }
   },
   mcq: {
-    render(q, st) { st.innerHTML = head(q); optsUI(st, q.opts); },
+    render(q, st) {
+      st.innerHTML = head(q) + (q.hint ? `<button class="btn2" id="hb" style="margin-bottom:12px">💡 Hint · 看提示</button>` : '');
+      if (q.hint) $('#hb', st).onclick = e => { e.currentTarget.outerHTML = `<p class="hint" style="margin:0 0 12px">💡 ${q.hint}</p>`; };
+      optsUI(st, q.opts);
+    },
     grade(q) { const ok = L.ans === q.a; markOpts(stage(), q.a); return { ok, msg: (ok ? '' : `Answer: <b>${esc(q.a)}</b><br>`) + (q.why || '') }; }
   },
   spell: {

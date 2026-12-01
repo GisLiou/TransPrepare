@@ -17,7 +17,7 @@
 - **每日排程**：每天自動新增一個單元並直接推送到 `main`（使用者要求）。作業規則在 `tools/DAILY.md`，只動 `units/`。
 - 其他程式修改：Agent 寫好並說明後再推送；使用者也可能自己用 PowerShell 操作 git，推送前先 pull。
 - 不要在對話裡要求或貼出 API 金鑰。Gemini 金鑰由使用者在 App 的 Me 頁輸入，只存在手機瀏覽器的 localStorage。
-- 發佈前：任何會改變行為的修改都要同時提高 `sw.js` 的 `CACHE` 與 `app.js` 的 `VERSION`（目前 `ielts-climb-v3`／`v3`）。已安裝的 App 回到前景時會檢查 sw.js，新版接手後自動重新載入；Me 頁最下方顯示版本號。
+- 發佈前：任何會改變行為的修改都要同時提高 `sw.js` 的 `CACHE` 與 `app.js` 的 `VERSION`（目前 `ielts-climb-v4`／`v4`）。已安裝的 App 回到前景時會檢查 sw.js，新版接手後自動重新載入；Me 頁最下方顯示版本號。
 
 ## 3. 檔案結構
 
