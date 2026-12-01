@@ -24,7 +24,7 @@ const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('
 const shuffle = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(x => x[1]);
 const pick = a => a[Math.floor(Math.random() * a.length)];
 
-const VERSION = 'v4';   // 和 sw.js 的 CACHE 版本號一起提高，顯示在 Me 頁
+const VERSION = 'v5';   // 和 sw.js 的 CACHE 版本號一起提高，顯示在 Me 頁
 // 自動更新：每次回到 App 都檢查 sw.js 有沒有新版；新版接手後重新載入一次（關卡進行中先不重載，避免中斷）
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   const hadController = !!navigator.serviceWorker.controller;
@@ -178,8 +178,9 @@ function localStats(text, secs) {
    <p class="zh" style="margin-top:8px">在 Me 頁設定 Gemini 金鑰，就能得到發音、文法、用字的評分與修改建議。</p></div>`;
 }
 
-// 錄音元件：Part 1、Part 2、Part 3 共用。mode 'ai'＝錄音送 Gemini；'sr'＝語音辨識轉文字
-function micWidget(host, { task, maxSec = 60, onDone }) {
+// 錄音元件：口說各題共用。mode 'ai'＝錄音送 Gemini；'sr'＝語音辨識轉文字
+// sink（Map）：考試模式用，回饋不當場顯示，存進 sink，全部說完再一起看；同一題重錄會覆蓋
+function micWidget(host, { task, maxSec = 60, onDone, sink }) {
   const mode = voiceMode();
   host.insertAdjacentHTML('beforeend', `<div class="micw"><button class="mic" aria-label="Record">${micSvg}</button><div class="mstat"></div><div class="live"></div><div class="fbk"></div></div>`);
   const w = host.lastElementChild, btn = $('.mic', w), st = $('.mstat', w), live = $('.live', w), fb = $('.fbk', w);
@@ -208,14 +209,15 @@ function micWidget(host, { task, maxSec = 60, onDone }) {
     if (mode === 'ai') {
       const blob = await rec.stop(); rec = null;
       const audio = `<audio controls src="${URL.createObjectURL(blob)}"></audio>`;
-      st.innerHTML = 'Analysing…<span class="zh">Gemini 分析中，約 5–20 秒</span>';
-      fb.innerHTML = audio;
-      try { const j = await gemini([{ text: speakPrompt(task, secs) }, { inline_data: { mime_type: blob.type || 'audio/webm', data: await b64(blob) } }]); fb.innerHTML = audio + renderAI(j); }
-      catch (e) { fb.innerHTML = audio + `<p class="err">AI feedback failed · ${esc(e.message)}</p>`; }
+      const p = b64(blob).then(data => gemini([{ text: speakPrompt(task, secs) }, { inline_data: { mime_type: blob.type || 'audio/webm', data } }]))
+        .then(j => ({ j, html: renderAI(j) }), e => ({ html: `<p class="err">AI feedback failed · ${esc(e.message)}</p>` }));
+      if (sink) { sink.set(task, { audio, p }); fb.innerHTML = audio + '<p class="hint">Recorded ✓<span class="zh">錄好了，全部說完後一起看回饋</span></p>'; }
+      else { st.innerHTML = 'Analysing…<span class="zh">Gemini 分析中，約 5–20 秒</span>'; fb.innerHTML = audio; fb.innerHTML = audio + (await p).html; }
     } else {
       const text = await sr.stop(); sr = null;
       live.textContent = '';
-      fb.innerHTML = localStats(text, secs);
+      if (sink) { sink.set(task, { p: Promise.resolve({ html: localStats(text, secs) }) }); fb.innerHTML = `<p class="hint">Recorded ✓ “${esc(text.slice(0, 80))}${text.length > 80 ? '…' : ''}”</p>`; }
+      else fb.innerHTML = localStats(text, secs);
     }
     state = 'done'; btn.disabled = false; idle(true); onDone && onDone();
   }
@@ -246,35 +248,29 @@ function vocabQs(U) {
   });
   return q;
 }
-const TF = ['TRUE', 'FALSE', 'NOT GIVEN'];
-const readingQs = U => [...U.reading.tfng.map(x => ({ t: 'tfng', ...x })), ...U.reading.match.map(x => ({ t: 'para', ...x }))];
-const listeningQs = U => [{ t: 'form', label: U.listening.form.title }, { t: 'mcq', kind: 'Detail · 細節', ...U.listening.mcq, prompt: esc(U.listening.mcq.prompt), why: esc(U.listening.mcq.why) }];
-const writingQs = U => [
-  ...U.writing.rewrite.map(x => ({ t: 'rewrite', ...x, quote: esc(x.quote), must: x.must.map(m => new RegExp(m, 'i')) })),
-  { t: 'mcq', kind: 'Thesis · 主題句', prompt: 'Which is the strongest thesis statement for this Task 2 question?', quote: esc(U.writing.task), opts: U.writing.thesis.opts, a: U.writing.thesis.a, why: esc(U.writing.thesis.why) },
-  { t: 'thesis', kind: 'Your turn · 換你寫', prompt: 'Write your own introduction (2 sentences): paraphrase the question, then give your position.', quote: esc(U.writing.task), min: 25, model: U.writing.intro },
-  { t: 'essay' }];
-const speakingQs = U => [
-  { t: 'mcq', kind: 'Part 1 · 自然回答', ...U.speaking.p1mcq, prompt: esc(U.speaking.p1mcq.prompt), why: esc(U.speaking.p1mcq.why) },
-  { t: 'say', kind: 'Part 1 · Your answer', q: U.speaking.p1[0] },
-  { t: 'mcq', kind: 'Useful language · 實用句型', ...U.speaking.phrase, prompt: esc(U.speaking.phrase.prompt), why: esc(U.speaking.phrase.why) },
-  { t: 'say', kind: 'Part 1 · Your answer', q: U.speaking.p1[1] },
-  { t: 'cue' }, { t: 'self' }, { t: 'p3' }];
-const LESSONS = [
-  { id: 'v', name: 'Vocabulary', short: 'Vocab', zh: '學術字彙＋發音', ic: 'Aa', min: 8, qs: vocabQs },
-  { id: 'r', name: 'Reading', short: 'Read', zh: '閱讀 T/F/NG', ic: 'R', min: 10, qs: readingQs },
-  { id: 'l', name: 'Listening', short: 'Listen', zh: '聽力 Section 1', ic: 'L', min: 7, qs: listeningQs },
-  { id: 'w', name: 'Writing', short: 'Write', zh: '微寫作＋Task 2', ic: 'W', min: 10, qs: writingQs },
-  { id: 's', name: 'Speaking', short: 'Speak', zh: '口說 Part 1–3', ic: 'S', min: 10, qs: speakingQs }];
+// 每個單元的關卡由 index.json 的 plan 決定：v＝字彙（每題立刻看答案）；r／l／w／s＝真題型考試模式
+const SK = {
+  v: { name: 'Vocabulary', zh: '學術字彙＋發音', ic: 'Aa', short: 'Vocab', min: 8 },
+  r: { name: 'Reading', zh: '閱讀 1 篇 · 13 題 · 20 分鐘', ic: 'R', short: 'Read', min: 20 },
+  l: { name: 'Listening', zh: '聽力', ic: 'L', short: 'Listen', min: 10 },
+  w: { name: 'Writing', zh: '寫作', ic: 'W', short: 'Write', min: 20 },
+  s: { name: 'Speaking', zh: '口說 Part 1–3 · 約 13 分鐘', ic: 'S', short: 'Speak', min: 13 }};
+const L_PART = ['', '表格填空', '含地圖題', '學術討論', '講座'];
+const lessonsOf = u => (u.plan || []).map(p => {
+  const b = SK[p.id];
+  if (p.id === 'l') return { ...b, id: 'l', part: p.part, name: `Listening · Part ${p.part}`, short: 'P' + p.part, zh: `聽力 ${L_PART[p.part]} · 10 題` };
+  if (p.id === 'w') return { ...b, id: 'w', part: p.part, name: `Writing · Task ${p.part}`, short: 'Task ' + p.part, zh: p.part === 1 ? '圖表描述 · 150 字 · 20 分鐘' : '議論文 · 250 字 · 40 分鐘', min: p.part === 1 ? 20 : 40 };
+  return { ...b, id: p.id };
+});
 // 進度鍵：單元編號＋關卡代號，例如 '12r'。舊版只有單元 1 時存成 'v'、'r'…，載入時轉成 '1v'…
 ['v', 'r', 'l', 'w', 's'].forEach(id => { if (S.done[id]) { S.done['1' + id] = true; delete S.done[id]; } });
-const isDone = (u, i) => !!S.done[u.n + LESSONS[i].id];
+const isDone = (u, i) => !!S.done[u.n + lessonsOf(u)[i].id];
 const unlocked = (u, i) => i === 0 || isDone(u, i - 1);
-const unitDone = u => LESSONS.every((_, i) => isDone(u, i));
+const unitDone = u => lessonsOf(u).every((_, i) => isDone(u, i));
 // 今日課：今天（最新）單元的下一關；今天的做完了，就從最舊的未完成單元補做
 function nextLesson() {
   const av = available();
-  const pickIn = u => { const i = LESSONS.findIndex((_, k) => !isDone(u, k)); return i < 0 ? null : { u, i }; };
+  const pickIn = u => { const i = lessonsOf(u).findIndex((_, k) => !isDone(u, k)); return i < 0 ? null : { u, i }; };
   if (!av.length) return null;
   return pickIn(av[0]) || [...av].reverse().map(pickIn).find(Boolean) || null;
 }
@@ -316,18 +312,18 @@ function today() {
   const xp = S.xpDay[dkey(now())] || 0, nx = nextLesson(), due = dueWords().length, st = streakNow(), h = new Date(now()).getHours();
   const cur = available()[0];
   const msg = !cur ? ['No lesson yet — check back tomorrow.', '還沒有課程，明天再來看看。'] : xp >= GOAL ? ['Goal smashed! Keep the streak going.', '今天目標達成！'] : due ? [`${due} words are waiting for review.`, '有字該複習了，先熱身一下。'] : ['A new unit is waiting for you.', '今天的新單元已經上架了。'];
-  const catchUp = nx && cur && nx.u.n !== cur.n;
+  const catchUp = nx && cur && nx.u.n !== cur.n, nl = nx && lessonsOf(nx.u)[nx.i], warm = nl && nl.id === 'v' && due;
   scr.innerHTML = `<h1>Good ${h < 12 ? 'morning' : h < 18 ? 'afternoon' : 'evening'}</h1><span class="zh">目標 Band ${esc(S.target)}${cur ? ` · 今天：Unit ${cur.n} · Band ${cur.band.toFixed(1)} 難度` : ''}</span>
   <div class="hero">${mascot()}<div class="bubble">${msg[0]}<span class="zh">${msg[1]}</span></div></div>
   <div class="chips"><div class="chip"><b>🔥 ${st}</b><small>day streak · 連續天數</small></div><div class="chip"><b>${S.xp}</b><small>total XP · 總經驗</small></div></div>
   <div class="card" style="display:flex;gap:14px;align-items:center">${ring(xp)}<div><h2>Daily goal</h2><span class="zh">今日目標 ${xp} / ${GOAL} XP</span></div></div>
   ${cur ? `<p class="sect">TODAY · UNIT ${cur.n} · ${esc(cur.theme.en.toUpperCase())}</p>
-  <button class="big" id="dGo"><span class="ic">▶</span><span><b>${nx ? (catchUp ? `Catch up: Unit ${nx.u.n}` : 'Continue today’s unit') : 'All units complete!'}</b><span class="zh">${nx ? (due ? `熱身複習 ${Math.min(due, 4)} 題 → ` : '') + `Unit ${nx.u.n} · ${LESSONS[nx.i].name} · ${LESSONS[nx.i].zh}${catchUp ? '（今天的單元已完成，補做舊單元）' : ''}` : '目前上架的單元都完成了，可以去複習'}</span></span></button>
+  <button class="big" id="dGo"><span class="ic">▶</span><span><b>${nx ? (catchUp ? `Catch up: Unit ${nx.u.n}` : 'Continue today’s unit') : 'All units complete!'}</b><span class="zh">${nx ? (warm ? `熱身複習 ${Math.min(due, 4)} 題 → ` : '') + `Unit ${nx.u.n} · ${nl.name} · ${nl.zh}${catchUp ? '（今天的單元已完成，補做舊單元）' : ''}` : '目前上架的單元都完成了，可以去複習'}</span></span></button>
   <p class="sect">${esc(cur.title)} · ${esc(cur.zh)}</p>
-  ${LESSONS.map((l, i) => `<button class="big alt" data-l="${i}"><span class="ic">${isDone(cur, i) ? '✓' : unlocked(cur, i) ? l.ic : '🔒'}</span><span><b>${l.name}</b><span class="zh">${l.zh} · 約 ${l.min} 分鐘${isDone(cur, i) ? ' · 完成' : ''}</span></span></button>`).join('')}` : ''}`;
+  ${lessonsOf(cur).map((l, i) => `<button class="big alt" data-l="${i}"><span class="ic">${isDone(cur, i) ? '✓' : unlocked(cur, i) ? l.ic : '🔒'}</span><span><b>${l.name}</b><span class="zh">${l.zh} · 約 ${l.min} 分鐘${isDone(cur, i) ? ' · 完成' : ''}</span></span></button>`).join('')}` : ''}`;
   if (!cur) return;
-  $('#dGo').onclick = () => { if (!nx) { go('review'); return; } start(nx.u, LESSONS[nx.i], reviewQs(dueWords().slice(0, 4))); };
-  $$('[data-l]').forEach(b => b.onclick = () => { const i = +b.dataset.l; if (!unlocked(cur, i)) { toast('Finish the previous lesson first · 先完成上一關'); sfx.bad(); return; } start(cur, LESSONS[i]); });
+  $('#dGo').onclick = () => { if (!nx) { go('review'); return; } start(nx.u, nl, warm ? reviewQs(dueWords().slice(0, 4)) : []); };
+  $$('[data-l]').forEach(b => b.onclick = () => { const i = +b.dataset.l; if (!unlocked(cur, i)) { toast('Finish the previous lesson first · 先完成上一關'); sfx.bad(); return; } start(cur, lessonsOf(cur)[i]); });
 }
 // 課程地圖：上方「繼續上課」＋整體進度；搜尋（單元編號、標題、主題、日期）與篩選（全部／未完成／已完成）；
 // 依週收合，只展開本週；每個單元一列，點開才顯示 5 個關卡
@@ -335,12 +331,12 @@ const PS = { q: '', filter: 'all', open: {} };
 function path() {
   const av = available(), nx = nextLesson(), done = av.filter(unitDone).length, behind = av.slice(1).filter(u => !unitDone(u)).length;
   scr.innerHTML = `<h1>Path</h1><span class="zh">每天一個新單元，每週一個主題</span>
-  ${nx ? `<button class="big" id="pGo"><span class="ic">▶</span><span><b>Continue · Unit ${nx.u.n}</b><span class="zh">${LESSONS[nx.i].name} · ${esc(nx.u.title)}</span></span></button>` : ''}
+  ${nx ? `<button class="big" id="pGo"><span class="ic">▶</span><span><b>Continue · Unit ${nx.u.n}</b><span class="zh">${lessonsOf(nx.u)[nx.i].name} · ${esc(nx.u.title)}</span></span></button>` : ''}
   <div class="chips"><div class="chip"><b>${done}/${av.length}</b><small>units done · 完成單元</small></div><div class="chip"><b>${behind}</b><small>to catch up · 待補做</small></div></div>
   <input class="f search" id="pQ" type="search" enterkeyhint="search" autocomplete="off" placeholder="Search unit, topic, date · 搜尋" value="${esc(PS.q)}">
   <div class="seg" role="tablist">${[['all', 'All 全部'], ['todo', 'To do 未完成'], ['done', 'Done 已完成']].map(([k, t]) => `<button data-f="${k}" aria-selected="${PS.filter === k}">${t}</button>`).join('')}</div>
   <div id="pList"></div>`;
-  if (nx) $('#pGo').onclick = () => start(nx.u, LESSONS[nx.i]);
+  if (nx) $('#pGo').onclick = () => start(nx.u, lessonsOf(nx.u)[nx.i]);
   $('#pQ').oninput = e => { PS.q = e.target.value; pathList(); };
   $$('.seg button').forEach(b => b.onclick = () => { sfx.tap(); PS.filter = b.dataset.f; $$('.seg button').forEach(x => x.setAttribute('aria-selected', x === b)); pathList(); });
   pathList();
@@ -361,11 +357,11 @@ function pathList() {
       <i class="prog"><b style="width:${w.all.length ? d / w.all.length * 100 : 0}%"></b></i></summary>
       ${w.units.map(u => `<details class="urow" data-u="${u.n}" ${PS.open['u' + u.n] ? 'open' : ''}><summary>
         <span class="un">${u.n}</span><span class="ut"><b>${esc(u.title)}</b><span class="zh">${esc(u.zh)} · ${u.date.slice(5).replace('-', '/')}${u === cur ? ' · 今天' : ''}</span></span>
-        <span class="pips">${LESSONS.map((_, i) => `<i class="${isDone(u, i) ? 'on' : ''}"></i>`).join('')}</span></summary>
-        <div class="mini">${LESSONS.map((l, i) => `<button class="node ${isDone(u, i) ? 'done' : unlocked(u, i) ? '' : 'lock'}" data-n="${u.n}" data-i="${i}" aria-label="${l.name}"><span class="dot">${isDone(u, i) ? '✓' : unlocked(u, i) ? l.ic : '🔒'}</span>${l.short}</button>`).join('')}</div></details>`).join('')}</details>`;
+        <span class="pips">${lessonsOf(u).map((_, i) => `<i class="${isDone(u, i) ? 'on' : ''}"></i>`).join('')}</span></summary>
+        <div class="mini">${lessonsOf(u).map((l, i) => `<button class="node ${isDone(u, i) ? 'done' : unlocked(u, i) ? '' : 'lock'}" data-n="${u.n}" data-i="${i}" aria-label="${l.name}"><span class="dot">${isDone(u, i) ? '✓' : unlocked(u, i) ? l.ic : '🔒'}</span>${l.short}</button>`).join('')}</div></details>`).join('')}</details>`;
   }).join('') : `<p class="zh" style="text-align:center;margin-top:24px">${q ? '找不到符合的單元' : PS.filter === 'done' ? '還沒有完成的單元' : '全部完成了！'}</p>`;
   $$('#pList details').forEach(d => d.ontoggle = () => { PS.open[d.dataset.w != null ? d.dataset.w : 'u' + d.dataset.u] = d.open; });
-  $$('#pList [data-n]').forEach(b => b.onclick = () => { const u = INDEX.find(x => x.n === +b.dataset.n), i = +b.dataset.i; if (!unlocked(u, i)) { toast('Locked · 先完成上一關'); sfx.bad(); return; } start(u, LESSONS[i]); });
+  $$('#pList [data-n]').forEach(b => b.onclick = () => { const u = INDEX.find(x => x.n === +b.dataset.n), i = +b.dataset.i; if (!unlocked(u, i)) { toast('Locked · 先完成上一關'); sfx.bad(); return; } start(u, lessonsOf(u)[i]); });
 }
 function review() {
   const d = dueWords(), all = Object.keys(S.srs).filter(w => S.srs[w].info).sort((a, b) => S.srs[a].due - S.srs[b].due);
@@ -455,7 +451,8 @@ async function start(meta, lesson, pre = []) {
   stopTTS();
   let U = null;
   if (meta) { try { U = await loadUnit(meta.n); } catch (e) { toast('Could not load the unit · 單元下載失敗，請檢查網路'); return; } }
-  const qs = [...pre, ...(U ? lesson.qs(U) : [])];
+  if (U && lesson.id !== 'v') { examStart(U, lesson); return; }
+  const qs = [...pre, ...(U ? vocabQs(U) : [])];
   if (!qs.length) return;
   L = { U, lesson, qs, i: 0, ok: 0, graded: 0, miss: [], t0: Date.now(), played: false, cleanups: [] };
   const el = document.createElement('div'); el.className = 'lesson';
@@ -501,30 +498,12 @@ function finish() {
 }
 
 // ---------- 題型 ----------
-const draft = () => S.essays[L.U.n] || '';
 const head = q => `${q.kind ? `<div class="kind">${q.kind}</div>` : ''}<p class="prompt">${q.prompt}${q.zh ? `<span class="zh">${q.zh}</span>` : ''}</p>${q.quote ? `<div class="quote">${q.quote}</div>` : ''}`;
 function optsUI(host, opts, cls = '') {
   host.insertAdjacentHTML('beforeend', `<div class="opts ${cls}">${opts.map(o => `<button class="opt">${esc(o)}</button>`).join('')}</div>`);
   $$('.opt', host).forEach(b => b.onclick = () => { sfx.tap(); $$('.opt', host).forEach(x => x.classList.toggle('sel', x === b)); L.ans = b.textContent; ready(true); });
 }
 function markOpts(host, a) { $$('.opt', host).forEach(b => { b.disabled = true; b.classList.remove('sel'); if (b.textContent === a) b.classList.add('ok'); else if (b.textContent === L.ans) b.classList.add('bad'); }); }
-// 閱讀：上方文章、下方題目，中間的拖把可調整高度（記住高度與捲動位置）；點句子可反白
-function passageUI(st) {
-  const sp = document.createElement('div'); sp.className = 'split';
-  sp.innerHTML = `<div class="pane" style="height:${S.paneH || 42}dvh"><h2 style="font-family:Manrope;margin-top:4px">${esc(L.U.reading.title)}</h2>${L.U.reading.paras.map(p => `<p><span class="pl">${esc(p[0])}</span>${p[1].split(/(?<=[.;])\s+/).map(s => `<s>${esc(s)}</s>`).join(' ')}</p>`).join('')}</div><div class="handle" aria-label="Drag to resize"><i></i></div><div class="qa"></div>`;
-  st.append(sp);
-  const pane = $('.pane', sp), h = $('.handle', sp);
-  $$('s', pane).forEach((s, i) => { if (L.hl && L.hl.has(i)) s.classList.add('hl'); s.onclick = () => { L.hl = L.hl || new Set(); s.classList.toggle('hl') ? L.hl.add(i) : L.hl.delete(i); }; });
-  h.onpointerdown = e => {
-    h.setPointerCapture(e.pointerId);
-    const y0 = e.clientY, h0 = pane.getBoundingClientRect().height, vh = innerHeight / 100;
-    h.onpointermove = ev => { const v = Math.min(70, Math.max(14, (h0 + ev.clientY - y0) / vh)); pane.style.height = v + 'dvh'; S.paneH = Math.round(v); };
-    h.onpointerup = () => { h.onpointermove = null; save(); };
-  };
-  if (L.paneTop != null) pane.scrollTop = L.paneTop;
-  pane.onscroll = () => { L.paneTop = pane.scrollTop; };
-  return $('.qa', sp);
-}
 const T = {
   cards: {
     render(q, st) {
@@ -587,146 +566,296 @@ const T = {
       i.onkeydown = e => { if (e.key === 'Enter' && !mainBtn().disabled) mainBtn().click(); };
     },
     grade(q) { const i = $('#sp', stage()), ok = i.value.trim().toLowerCase() === q.a; i.classList.add(ok ? 'ok' : 'bad'); i.disabled = true; return { ok, msg: (ok ? '' : `Correct spelling: <b>${q.a}</b><br>`) + q.why }; }
-  },
-  tfng: {
-    render(q, st) { const qa = passageUI(st), n = L.qs.filter(x => x.t === 'tfng' || x.t === 'para').indexOf(q) + 1; qa.innerHTML = `<div class="kind">True / False / Not Given · ${n}/8</div><p class="prompt" style="font-size:17px">${esc(q.stmt)}</p>`; optsUI(qa, TF, 'row3'); },
-    grade(q) { const ok = L.ans === q.a; markOpts($('.qa', stage()), q.a); return { ok, msg: (ok ? '' : `Answer: <b>${q.a}</b><br>`) + q.why }; }
-  },
-  para: {
-    render(q, st) { const qa = passageUI(st); qa.innerHTML = `<div class="kind">Matching · 段落配對</div><p class="prompt" style="font-size:17px">${esc(q.stmt)}</p>`; optsUI(qa, ['A', 'B', 'C', 'D'], 'row4'); },
-    grade(q) { const ok = L.ans === q.a; markOpts($('.qa', stage()), q.a); return { ok, msg: (ok ? '' : `Answer: <b>${q.a}</b><br>`) + q.why }; }
-  },
-  form: {
-    render(q, st) {
-      st.innerHTML = `<div class="kind">Listening · Section 1</div><div class="player"><button class="play" id="lp" aria-label="Play">▶</button><div><b>${esc(L.U.listening.title)}</b><span class="zh" id="ls">考試模式：只能播一次，邊聽邊填</span></div></div>
-      <p class="hint">Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b>.<span class="zh">人名、數字、日期要拼對</span></p>
-      <div class="card" style="margin-top:8px"><b>${esc(L.U.listening.form.title)}</b><div class="formq">${L.U.listening.form.fields.map((f, i) => `<label for="g${i}">${i + 1}. ${esc(f[0])}</label><input class="f" id="g${i}" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" style="padding:10px"><div class="ans hide"></div>`).join('')}</div></div>`;
-      $('#lp', st).onclick = () => {
-        if (L.played) { toast('Exam mode: one play only · 只能播一次'); return; }
-        L.played = true; $('#lp', st).textContent = '♪'; $('#ls', st).textContent = 'Playing… 播放中';
-        const SCRIPT = L.U.listening.script;
-        SCRIPT.forEach((l, i) => say(l[1], { v: l[0], onend: i === SCRIPT.length - 1 ? () => { const s = $('#ls'); if (s) s.textContent = 'Finished · 播放結束，檢查拼字後送出'; } : null }));
-      };
-      $$('input', st).forEach((inp, i, all) => {
-        inp.oninput = () => ready(all.some(x => x.value.trim()));
-        inp.onfocus = () => setTimeout(() => inp.scrollIntoView({ block: 'center', behavior: 'smooth' }), 300);
-        inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (all[i + 1] || inp).focus(); } };
-      });
-      ready(false, 'Submit answers · 送出');
-    },
-    grade() {
-      stopTTS(); let n = 0;
-      const FORM = L.U.listening.form.fields, SCRIPT = L.U.listening.script, roles = L.U.listening.roles;
-      $$('.formq input', stage()).forEach((inp, i) => {
-        const f = FORM[i], v = inp.value.trim().toLowerCase().replace(/\s+/g, ' ').replace(/\.$/, ''), ok = f[2].map(x => x.toLowerCase()).some(x => x === v || x === v.replace(/\s/g, ''));
-        if (ok) n++; else { const a = inp.nextElementSibling; a.textContent = '→ ' + f[1]; a.classList.remove('hide'); }
-        inp.classList.add(ok ? 'ok' : 'bad'); inp.disabled = true;
-      });
-      // 表格的 7 格各算一題：submit 會再加 1 題，所以這裡先加 6
-      L.graded += FORM.length - 1; L.ok += n - (n === FORM.length ? 1 : 0);
-      return { ok: n === FORM.length, msg: `<b>${n} / ${FORM.length}</b> correct<details style="margin-top:8px"><summary>Transcript · 逐字稿</summary>${SCRIPT.map(l => `<p class="hint" style="margin:4px 0"><b>${esc(roles[l[0]])}:</b> ${esc(l[1])}</p>`).join('')}</details>` };
-    }
-  },
-  rewrite: {
-    render(q, st) { st.innerHTML = head(q) + `<textarea class="f" id="rw" style="min-height:110px" autocapitalize="sentences" placeholder="Type your sentence"></textarea>`; const t = $('#rw', st); t.oninput = () => ready(t.value.trim().split(/\s+/).length >= 3); },
-    grade(q) { const v = $('#rw', stage()).value.toLowerCase(), ok = q.must.every(r => r.test(v)); $('#rw', stage()).disabled = true; return { ok, msg: `Model: <i>${esc(q.model)}</i><br><span class="zh">${q.tip}</span>` }; }
-  },
-  thesis: {
-    render(q, st) {
-      st.innerHTML = head(q) + `<textarea class="f" id="th" autocapitalize="sentences" placeholder="It is often argued that…"></textarea><div class="hint" id="thc">0 / ${q.min} words</div>`;
-      const t = $('#th', st);
-      t.oninput = () => { const n = (t.value.match(/[A-Za-z']+/g) || []).length; $('#thc').textContent = `${n} / ${q.min} words`; ready(n >= q.min, S.key ? 'Get AI feedback · AI 批改' : 'Check'); };
-    },
-    grade(q) {
-      const t = $('#th', stage()); t.disabled = true;
-      const model = `<h4 style="margin:0 0 4px">Model · 參考範例</h4><i>${esc(q.model)}</i>`;
-      if (!S.key) return { neutral: true, msg: model + '<div class="hint">自我檢查：有沒有改寫題目？立場是否清楚？有沒有用到 although / while 這類讓步句？</div>' };
-      return gemini([{ text: writePrompt('IELTS Writing Task 2 introduction only. Question: ' + L.U.writing.task, t.value) }]).then(j => ({ neutral: true, title: 'AI feedback', msg: renderAI(j) + `<div class="ai">${model}</div>` }));
-    }
-  },
-  essay: {
-    render(q, st) {
-      st.innerHTML = `<div class="kind">Task 2 · Full essay (optional)</div><p class="prompt" style="font-size:17px">Write at least 250 words in 40 minutes.<span class="zh">完整作文可以先跳過，草稿會自動保存，之後回來接著寫</span></p><div class="quote" style="font-size:15px">${esc(L.U.writing.task)}</div>
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span class="timer" id="et" style="font-size:32px">40:00</span><button class="btn2" id="es">Start timer</button></div>
-      <textarea class="f" id="ess" style="min-height:240px;margin-top:10px" autocapitalize="sentences">${esc(draft())}</textarea><div class="hint" id="ec"></div>`;
-      const t = $('#ess', st);
-      const count = () => {
-        const w = t.value.match(/[A-Za-z']+/g) || [], s = t.value.split(/[.!?]+/).filter(x => x.trim().split(/\s+/).length > 2).length;
-        $('#ec').textContent = `${w.length} / 250 words · ${s} sentences · avg ${s ? Math.round(w.length / s) : 0} words/sentence`;
-        ready(true, w.length >= 250 ? (S.key ? 'Submit for AI marking · 送 AI 批改' : 'Submit essay · 送出') : 'Skip for now · 先跳過');
-        S.essays[L.U.n] = t.value; save();
-      };
-      t.oninput = count; count();
-      let left = 2400, iv = null;
-      L.cleanups.push(() => clearInterval(iv));
-      $('#es', st).onclick = () => {
-        if (iv) { clearInterval(iv); iv = null; $('#es').textContent = 'Resume'; return; }
-        $('#es').textContent = 'Pause';
-        iv = setInterval(() => { left--; const e = $('#et'); if (!e) return; e.textContent = fmt(left); e.classList.toggle('warn', left < 300); if (left <= 0) { clearInterval(iv); iv = null; toast('Time’s up · 時間到'); } }, 1000);
-      };
-    },
-    grade() {
-      const n = (draft().match(/[A-Za-z']+/g) || []).length;
-      if (n < 250) return { skipSheet: true };
-      if (!S.key) return { neutral: true, title: 'Essay saved', msg: '在 Me 頁設定 Gemini 金鑰，就能依四項評分標準批改。' };
-      return gemini([{ text: writePrompt('IELTS Writing Task 2 full essay. Question: ' + L.U.writing.task, draft()) }]).then(j => ({ neutral: true, title: 'AI marking', msg: renderAI(j) }));
-    }
-  },
-  say: {
-    render(q, st) {
-      st.innerHTML = `<div class="kind">${q.kind}</div><div class="player"><button class="play" id="sq" aria-label="Play question">▶</button><div><b>${esc(q.q)}</b><span class="zh">考官提問，回答 2–4 句（約 20–30 秒）</span></div></div>`;
-      $('#sq', st).onclick = () => { stopTTS(); say(q.q); };
-      say(q.q);
-      micWidget(st, { task: 'IELTS Speaking Part 1 question: ' + q.q, maxSec: 45 });
-      ready(true, 'Continue · 繼續');
-    },
-    grade: () => ({ skipSheet: true })
-  },
-  cue: {
-    render(q, st) {
-      const c = L.U.speaking.cue, cueText = `${c.title} You should say: ${c.points.join(', ')}, ${c.end}`;
-      st.innerHTML = `<div class="kind">Speaking · Part 2</div><div class="cue"><b>${esc(c.title)}</b><br>You should say:<ul>${c.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>${esc(c.end)}</div>
-      <div id="cuePrep"><div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px"><span><span class="zh" id="cp">Prepare · 準備 1 分鐘</span><span class="timer" id="ct">1:00</span></span><button class="btn2" id="cs">Start</button></div>
-      <textarea class="f" style="min-height:100px;margin-top:12px" placeholder="Notes: keywords only · 只寫關鍵字"></textarea></div><div id="cueSpeak"></div>`;
-      let t = 60, iv = null;
-      L.cleanups.push(() => clearInterval(iv));
-      const toSpeak = () => {
-        clearInterval(iv); iv = null;
-        $('#cp').textContent = 'Your turn · 換你說，最多 2 分鐘'; $('#ct').textContent = ''; $('#cs').remove();
-        sfx.ok(); say('Please start speaking now.');
-        micWidget($('#cueSpeak'), { task: 'IELTS Speaking Part 2 long turn (1–2 minutes). Cue card: ' + cueText, maxSec: 120, onDone: () => ready(true, 'Continue · 繼續') });
-      };
-      $('#cs', st).onclick = () => {
-        if (iv) { toSpeak(); return; }
-        $('#cs').textContent = 'Ready · 準備好了';
-        iv = setInterval(() => { t--; const e = $('#ct'); if (!e) return; e.textContent = fmt(t); e.classList.toggle('warn', t <= 10); if (t <= 0) toSpeak(); }, 1000);
-      };
-      ready(true, 'Skip · 跳過');
-    },
-    grade: () => ({ skipSheet: true })
-  },
-  self: {
-    render(q, st) {
-      const C = ['I kept talking for the full 2 minutes', 'I covered all four points on the card', 'Fewer than 3 long pauses or “um”s', 'I used at least 2 advanced phrases'], Z = ['說滿 2 分鐘沒有停', '四個提示點都有講到', '長停頓或 um 少於 3 次', '用了至少 2 個進階說法'];
-      st.innerHTML = `<div class="kind">Self-check · 自評</div><p class="prompt">How did it go?</p>${C.map((c, i) => `<label class="check"><input type="checkbox">${c}<span class="zh">${Z[i]}</span></label>`).join('')}`;
-      ready(true, 'Continue · 繼續');
-    },
-    grade() {
-      const n = $$('.check input:checked', stage()).length;
-      return { neutral: true, title: ['Start with fluency', 'Fluency first', 'Getting there', 'Around Band 6 fluency', 'Band 7 territory'][n], msg: ['先求說滿時間，再求內容。', '流暢度是第一關，明天再挑戰一次。', '繼續練，下一步減少停頓。', '流暢度接近 Band 6，開始注重用字精準。', '流暢和內容都有到位，下一步挑戰更精準的用字。'][n] };
-    }
-  },
-  p3: {
-    render(q, st) {
-      const P3 = L.U.speaking.p3;
-      st.innerHTML = `<div class="kind">Speaking · Part 3</div><p class="prompt">Listen and answer out loud<span class="zh">聽考官追問，用 3–5 句回答，再看參考觀點</span></p>${P3.map((p, i) => `<div class="card" id="p3c${i}"><div style="display:flex;gap:12px;align-items:center"><button class="play" data-q="${i}" aria-label="Play">▶</button><b style="font-size:15px">${esc(p[0])}</b></div><details><summary class="hint">Ideas · 參考觀點</summary><p class="hint">${esc(p[1])}</p></details></div>`).join('')}`;
-      $$('[data-q]', st).forEach(b => b.onclick = () => { stopTTS(); say(P3[b.dataset.q][0]); });
-      P3.forEach((p, i) => micWidget($('#p3c' + i, st), { task: 'IELTS Speaking Part 3 discussion question: ' + p[0], maxSec: 90 }));
-      ready(true, 'Finish · 完成');
-    },
-    grade: () => ({ skipSheet: true })
   }
 };
+
+// ---------- 考試模式：閱讀、聽力、寫作、口說（限時、沒有提示，整份交卷後才看答案） ----------
+const ROMAN = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x'];
+// 40 題制原始分數 → Band（官方公布的參考換算，實際每次考試會略有不同）
+const BAND_L = [[39, 9], [37, 8.5], [35, 8], [32, 7.5], [30, 7], [26, 6.5], [23, 6], [18, 5.5], [16, 5], [13, 4.5], [10, 4]];
+const BAND_R = [[39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5], [23, 6], [19, 5.5], [15, 5], [13, 4.5], [10, 4]];
+const bandOf = (raw, total, table) => { const r40 = Math.round(raw / total * 40), row = table.find(r => r40 >= r[0]); return { r40, band: row ? row[1].toFixed(1) : '< 4' }; };
+const norm = v => String(v).trim().toLowerCase().replace(/[’']/g, "'").replace(/\s+/g, ' ').replace(/[.,;]$/, '');
+const COLORS = ['#0f6e66', '#ff6a1f', '#5b7be0', '#c79a12'];
+const qNo = (g, k) => g.start + k;
+
+// 每組題目的選項；null＝填空題或每題自帶選項的選擇題
+function choicesOf(g, letters) {
+  if (g.type === 'tfng') return ['TRUE', 'FALSE', 'NOT GIVEN'];
+  if (g.type === 'ynng') return ['YES', 'NO', 'NOT GIVEN'];
+  if (g.type === 'headings') return g.headings.map((_, i) => ROMAN[i]);
+  if (g.type === 'matchinfo') return letters;
+  if (g.type === 'matchfeat' || g.type === 'matching') return g.options.map(o => o[0]);
+  if (g.type === 'map') return g.map.letters.map(x => x.l);
+  return null;
+}
+function mapSVG(m) {
+  return `<svg class="mapsvg" viewBox="0 0 100 70" role="img" aria-label="Map"><rect x="0.5" y="0.5" width="99" height="69" rx="2" fill="var(--card)" stroke="var(--line)"/>
+   ${(m.roads || []).map(r => `<line x1="${r[0]}" y1="${r[1]}" x2="${r[2]}" y2="${r[3]}" stroke="var(--soft)" stroke-width="5" stroke-linecap="round"/>`).join('')}
+   ${(m.places || []).map(p => `<rect x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" rx="1.5" fill="var(--soft)" stroke="var(--muted)" stroke-width=".3"/><text x="${p.x + p.w / 2}" y="${p.y + p.h / 2 + 1.2}" text-anchor="middle" font-size="3.2" fill="var(--ink)">${esc(p.name)}</text>`).join('')}
+   ${m.entrance ? `<path d="M${m.entrance.x - 2.5} ${m.entrance.y + 3}L${m.entrance.x} ${m.entrance.y - 1}L${m.entrance.x + 2.5} ${m.entrance.y + 3}Z" fill="var(--acc)"/><text x="${m.entrance.x}" y="${m.entrance.y + 6.5}" text-anchor="middle" font-size="3" fill="var(--ink)" font-weight="700">${esc(m.entrance.label || 'Entrance')}</text>` : ''}
+   ${m.letters.map(x => `<circle cx="${x.x}" cy="${x.y}" r="3.4" fill="var(--deep)"/><text x="${x.x}" y="${x.y + 1.2}" text-anchor="middle" font-size="3.4" font-weight="800" fill="#fff">${esc(x.l)}</text>`).join('')}
+   <text x="95" y="8" text-anchor="middle" font-size="4" font-weight="800" fill="var(--muted)">N</text><path d="M95 9.5l-1.6 4h3.2z" fill="var(--muted)"/></svg>`;
+}
+// 寫作 Task 1 圖表：bar（分組長條）、line（折線）、pie（每個 series 一個圓餅）、table
+function chartHTML(c) {
+  const legend = c.series.length > 1 || c.kind === 'pie' ? `<div class="legend">${(c.kind === 'pie' ? c.labels : c.series.map(s => s.name)).map((n, i) => `<span><i style="background:${COLORS[i % COLORS.length]}"></i>${esc(n)}</span>`).join('')}</div>` : '';
+  const title = `<p class="ctitle">${esc(c.title)}</p>`;
+  if (c.kind === 'table') return title + `<div class="scroll"><table class="tb"><thead><tr><th></th>${c.series.map(s => `<th>${esc(s.name)}</th>`).join('')}</tr></thead><tbody>${c.labels.map((l, i) => `<tr><th>${esc(l)}</th>${c.series.map(s => `<td>${esc(s.values[i])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${c.unit ? `<p class="zh">Unit: ${esc(c.unit)}</p>` : ''}`;
+  if (c.kind === 'pie') {
+    const pies = c.series.map(s => {
+      const tot = s.values.reduce((a, b) => a + b, 0); let a0 = -Math.PI / 2;
+      const segs = s.values.map((v, i) => { const a1 = a0 + v / tot * 2 * Math.PI, la = a1 - a0 > Math.PI ? 1 : 0, mid = (a0 + a1) / 2; const d = `M50 50L${50 + 40 * Math.cos(a0)} ${50 + 40 * Math.sin(a0)}A40 40 0 ${la} 1 ${50 + 40 * Math.cos(a1)} ${50 + 40 * Math.sin(a1)}Z`; const t = `<text x="${50 + 27 * Math.cos(mid)}" y="${51.5 + 27 * Math.sin(mid)}" text-anchor="middle" font-size="6" font-weight="700" fill="#fff">${v}${esc(c.unit === '%' ? '%' : '')}</text>`; a0 = a1; return `<path d="${d}" fill="${COLORS[i % COLORS.length]}" stroke="var(--card)" stroke-width=".8"/>${v / tot > .06 ? t : ''}`; }).join('');
+      return `<figure class="pie"><svg viewBox="0 0 100 100">${segs}</svg><figcaption>${esc(s.name)}</figcaption></figure>`;
+    }).join('');
+    return title + `<div class="pies">${pies}</div>` + legend;
+  }
+  const W = 340, H = 210, x0 = 34, x1 = 334, y0 = 12, y1 = 176;
+  const max = Math.max(...c.series.flatMap(s => s.values)), step = Math.pow(10, Math.floor(Math.log10(max || 1))), top = Math.ceil(max / step) * step || 1;
+  const Y = v => y1 - v / top * (y1 - y0), n = c.labels.length, bw = (x1 - x0) / n;
+  const grid = [0, .25, .5, .75, 1].map(f => `<line x1="${x0}" x2="${x1}" y1="${Y(top * f)}" y2="${Y(top * f)}" stroke="var(--line)" stroke-width=".6"/><text x="${x0 - 4}" y="${Y(top * f) + 3}" text-anchor="end" font-size="8" fill="var(--muted)">${+(top * f).toFixed(2)}</text>`).join('');
+  const xl = c.labels.map((l, i) => `<text x="${x0 + bw * (i + .5)}" y="${y1 + 12}" text-anchor="middle" font-size="${n > 6 ? 7 : 8}" fill="var(--muted)">${esc(l)}</text>`).join('');
+  let marks = '';
+  if (c.kind === 'bar') { const gw = bw * .78, sw = gw / c.series.length; marks = c.series.map((s, k) => s.values.map((v, i) => `<rect x="${x0 + bw * i + (bw - gw) / 2 + sw * k}" y="${Y(v)}" width="${sw - 1}" height="${y1 - Y(v)}" fill="${COLORS[k % COLORS.length]}" rx="1"/>`).join('')).join(''); }
+  else marks = c.series.map((s, k) => `<polyline fill="none" stroke="${COLORS[k % COLORS.length]}" stroke-width="2" points="${s.values.map((v, i) => `${x0 + bw * (i + .5)},${Y(v)}`).join(' ')}"/>${s.values.map((v, i) => `<circle cx="${x0 + bw * (i + .5)}" cy="${Y(v)}" r="2.4" fill="${COLORS[k % COLORS.length]}"/>`).join('')}`).join('');
+  return title + `<svg class="chart" viewBox="0 0 ${W} ${H}">${grid}${marks}${xl}${c.unit ? `<text x="4" y="8" font-size="8" fill="var(--muted)">${esc(c.unit)}</text>` : ''}</svg>` + legend;
+}
+
+// 閱讀、聽力共用：把各組題目畫成一份答案卷
+function groupsHTML(groups, letters) {
+  return groups.map(g => {
+    const a = g.start, b = g.start + g.items.length - 1, ch = choicesOf(g, letters);
+    let extra = '';
+    if (g.type === 'headings') extra = `<div class="box"><b>List of Headings</b>${g.headings.map((h, i) => `<div><b>${ROMAN[i]}</b>　${esc(h)}</div>`).join('')}</div>`;
+    if (g.type === 'matchfeat' || g.type === 'matching') extra = `<div class="box">${g.options.map(o => `<div><b>${esc(o[0])}</b>　${esc(o[1])}</div>`).join('')}</div>`;
+    if (g.type === 'map') extra = mapSVG(g.map);
+    if (g.title) extra = `<p class="gt">${esc(g.title)}</p>` + extra;
+    const items = g.items.map((it, k) => {
+      const num = qNo(g, k);
+      const text = g.type === 'headings' ? `Paragraph ${esc(it.para)}` : esc(it.q).replace(/_{3,}/g, '<span class="blank">______</span>');
+      let input;
+      if (g.type === 'complete') input = `<input class="f gap" data-q="${num}" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next">`;
+      else if (g.type === 'mcq') input = `<div class="mc">${it.opts.map((o, i) => `<button class="co wide" data-q="${num}" data-v="${esc(o)}"><b>${'ABCDE'[i]}</b> ${esc(o)}</button>`).join('')}</div>`;
+      else input = `<div class="ch">${ch.map(o => `<button class="co" data-q="${num}" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
+      return `<div class="qi" id="q${num}"><span class="qn">${num}</span><div><div class="qt">${text}</div>${input}<div class="rv"></div></div></div>`;
+    }).join('');
+    return `<section class="grp"><p class="gi"><b>Questions ${a}${b > a ? '–' + b : ''}</b><br>${esc(g.instructions)}${g.limit ? `<br><b>Write ${esc(g.limit)} for each answer.</b>` : ''}</p>${extra}${items}</section>`;
+  }).join('');
+}
+function bindAnswers(host) {
+  $$('.co', host).forEach(b => b.onclick = () => { if (L.submitted) return; sfx.tap(); $$(`.co[data-q="${b.dataset.q}"]`, host).forEach(x => x.classList.toggle('sel', x === b)); L.ans[b.dataset.q] = b.dataset.v; });
+  const gaps = $$('.gap', host);
+  gaps.forEach((g, i) => {
+    g.oninput = () => { L.ans[g.dataset.q] = g.value; };
+    g.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (gaps[i + 1] || g).focus(); } };
+    g.onfocus = () => setTimeout(() => g.scrollIntoView({ block: 'center', behavior: 'smooth' }), 300);
+  });
+}
+// 交卷：逐題對答案，在題目下方顯示正解與解析，回傳答對題數
+function markAnswers(host, groups) {
+  let raw = 0, total = 0;
+  groups.forEach(g => g.items.forEach((it, k) => {
+    const num = qNo(g, k), v = L.ans[num] || '', acc = Array.isArray(it.a) ? it.a : [it.a];
+    const ok = g.type === 'complete' ? acc.some(a => norm(a) === norm(v) || norm(a).replace(/\s/g, '') === norm(v).replace(/\s/g, '')) : v === it.a;
+    total++; if (ok) raw++;
+    const row = $('#q' + num, host); row.classList.add(ok ? 'ok' : 'bad');
+    $$(`.co[data-q="${num}"]`, host).forEach(b => { b.disabled = true; b.classList.remove('sel'); if (b.dataset.v === it.a) b.classList.add('right'); else if (b.dataset.v === v) b.classList.add('wrong'); });
+    $$(`.gap[data-q="${num}"]`, host).forEach(i => { i.disabled = true; i.classList.add(ok ? 'ok' : 'bad'); });
+    $('.rv', row).innerHTML = `${ok ? '✓' : `✗ Answer: <b>${esc(acc[0])}</b>`}${it.why ? `<span class="zh">${esc(it.why)}</span>` : ''}`;
+  }));
+  return { raw, total };
+}
+
+function examShell(lesson, titleHTML) {
+  L = { U: L && L.U, lesson, ans: {}, cleanups: [], t0: Date.now(), submitted: false, played: false, exam: true };
+  const el = document.createElement('div'); el.className = 'lesson';
+  el.innerHTML = `<div class="lt"><button class="x" aria-label="Quit">✕</button><div class="et">${titleHTML}</div><span class="etimer" id="eT"></span></div><div class="stage"></div><div class="foot"><button class="main">Submit · 交卷</button></div>`;
+  app.append(el); L.el = el;
+  $('.x', el).onclick = quit;
+  history.pushState({ lesson: 1 }, '');
+  return el;
+}
+// 倒數計時；時間到自動交卷
+function examTimer(sec, onEnd) {
+  let left = sec;
+  const tick = () => { const e = $('#eT'); if (!e) return; e.textContent = fmt(left); e.classList.toggle('warn', left <= 120); if (left-- <= 0) { clearInterval(iv); toast('Time’s up · 時間到，自動交卷'); onEnd(); } };
+  const iv = setInterval(tick, 1000); tick();
+  L.cleanups.push(() => clearInterval(iv));
+  return () => clearInterval(iv);
+}
+function confirmSubmit(unanswered, go) {
+  if (!unanswered) { go(); return; }
+  sheet({ cls: 'neu', title: `${unanswered} question${unanswered > 1 ? 's' : ''} unanswered`, msg: `還有 ${unanswered} 題沒作答，確定交卷？<span class="zh">真實考試答錯不扣分，建議每題都填。</span>`, btn: 'Keep working · 繼續作答', alt: 'Submit anyway · 交卷', onAlt: go, host: L.el });
+}
+function examDone(xp, extra = {}) {
+  const l = L.lesson, U = L.U;
+  S.done[U.n + l.id] = true;
+  S.scores = S.scores || {}; S.scores[U.n + l.id] = { ...extra, date: todayIso() };
+  addXp(xp); sfx.win();
+}
+function examStart(U, lesson) {
+  L = { U };
+  if (lesson.id === 'r') readingExam(U, lesson);
+  else if (lesson.id === 'l') listeningExam(U, lesson);
+  else if (lesson.id === 'w') writingExam(U, lesson);
+  else speakingExam(U, lesson);
+}
+function scoreCard(raw, total, table, sec) {
+  const b = bandOf(raw, total, table);
+  return `<div class="card score"><div class="stats"><div><b>${raw}/${total}</b>correct<span class="zh">答對</span></div><div><b>${b.band}</b>band<span class="zh">預估 Band（換算 ${b.r40}/40）</span></div><div><b>${fmt(sec)}</b>time<span class="zh">用時</span></div></div><p class="zh" style="margin-top:8px">換算依官方公布的 40 題對照表，單篇／單一 Part 題數少，僅供參考。往下看每題解析。</p></div>`;
+}
+
+function readingExam(U, lesson) {
+  const R = U.reading, letters = R.paras.map(p => p[0]);
+  examShell(lesson, `<b>Reading</b><span class="zh">${R.groups.reduce((a, g) => a + g.items.length, 0)} 題 · 20 分鐘</span>`);
+  const st = stage();
+  st.innerHTML = `<div class="split"><div class="pane" style="height:${S.paneH || 42}dvh"><h2 style="font-family:Manrope;margin-top:4px">${esc(R.title)}</h2>${R.paras.map(p => `<p><span class="pl">${esc(p[0])}</span>${p[1].split(/(?<=[.;?!])\s+/).map(s => `<s>${esc(s)}</s>`).join(' ')}</p>`).join('')}${R.glossary ? `<p class="zh">${R.glossary.map(g => `<b>${esc(g[0])}</b>: ${esc(g[1])}`).join('<br>')}</p>` : ''}</div><div class="handle" aria-label="Drag to resize"><i></i></div><div class="qa">${groupsHTML(R.groups, letters)}</div></div>`;
+  const pane = $('.pane', st), h = $('.handle', st);
+  $$('s', pane).forEach(s => s.onclick = () => s.classList.toggle('hl'));
+  h.onpointerdown = e => {
+    h.setPointerCapture(e.pointerId);
+    const y0 = e.clientY, h0 = pane.getBoundingClientRect().height, vh = innerHeight / 100;
+    h.onpointermove = ev => { const v = Math.min(70, Math.max(14, (h0 + ev.clientY - y0) / vh)); pane.style.height = v + 'dvh'; S.paneH = Math.round(v); };
+    h.onpointerup = () => { h.onpointermove = null; save(); };
+  };
+  bindAnswers(st);
+  const total = R.groups.reduce((a, g) => a + g.items.length, 0);
+  const submit = () => {
+    if (L.submitted) return; L.submitted = true; stopT();
+    const { raw } = markAnswers(st, R.groups), sec = Math.round((Date.now() - L.t0) / 1000);
+    $('.qa', st).insertAdjacentHTML('afterbegin', scoreCard(raw, total, BAND_R, sec)); $('.qa', st).scrollTop = 0;
+    examDone(20 + raw * 2, { raw, total });
+    mainBtn().textContent = 'Finish · 完成'; mainBtn().onclick = closeLesson;
+  };
+  const stopT = examTimer(20 * 60, submit);
+  mainBtn().onclick = () => confirmSubmit(total - Object.values(L.ans).filter(v => String(v).trim()).length, submit);
+}
+
+function listeningExam(U, lesson) {
+  const Lz = U.listening, total = Lz.groups.reduce((a, g) => a + g.items.length, 0);
+  examShell(lesson, `<b>Listening · Part ${Lz.part}</b><span class="zh">${total} 題 · 錄音只播一次</span>`);
+  const st = stage();
+  st.innerHTML = `<div class="player"><button class="play" id="lp" aria-label="Play">▶</button><div><b>${esc(Lz.title)}</b><span class="zh" id="ls">先看題目，準備好再按播放。錄音只播一次，邊聽邊作答。</span></div></div>
+  <p class="hint">${esc(Lz.intro || '')}</p>${groupsHTML(Lz.groups, [])}<details id="lt" class="hide"><summary class="hint">Transcript · 逐字稿</summary>${Lz.script.map(l => `<p class="hint" style="margin:4px 0"><b>${esc(Lz.roles[l[0]])}:</b> ${esc(l[1])}</p>`).join('')}</details>`;
+  $('#lp', st).onclick = () => {
+    if (L.played) { toast('The recording plays once · 錄音只播一次'); return; }
+    L.played = true; $('#lp').textContent = '♪'; $('#ls').textContent = 'Playing… 播放中';
+    Lz.script.forEach((l, i) => say(l[1], { v: l[0], onend: i === Lz.script.length - 1 ? () => { const s = $('#ls'); if (s) s.textContent = 'Finished · 播放結束，檢查拼字後交卷'; } : null }));
+  };
+  bindAnswers(st);
+  mainBtn().onclick = () => confirmSubmit(total - Object.values(L.ans).filter(v => String(v).trim()).length, () => {
+    if (L.submitted) return; L.submitted = true; stopTTS();
+    const { raw } = markAnswers(st, Lz.groups), sec = Math.round((Date.now() - L.t0) / 1000);
+    $('#lt').classList.remove('hide');
+    st.insertAdjacentHTML('afterbegin', scoreCard(raw, total, BAND_L, sec)); st.scrollTop = 0;
+    examDone(20 + raw * 2, { raw, total });
+    mainBtn().textContent = 'Finish · 完成'; mainBtn().onclick = closeLesson;
+  });
+}
+
+function writingExam(U, lesson) {
+  const Wr = U.writing, key = U.n + 'w', min = Wr.task === 1 ? 150 : 250, minutes = Wr.task === 1 ? 20 : 40;
+  examShell(lesson, `<b>Writing · Task ${Wr.task}</b><span class="zh">至少 ${min} 字 · ${minutes} 分鐘</span>`);
+  const st = stage(), draft = () => S.essays[key] || '';
+  st.innerHTML = `<details class="card warm"><summary><b>Warm-up · 暖身</b><span class="zh">兩題句子改寫，不計時、不計分（可跳過）</span></summary>${Wr.warmup.map((q, i) => `<div class="wu"><p class="hint" style="margin:10px 0 4px">${q.prompt}</p><div class="quote" style="font-size:16px;margin-bottom:8px">${esc(q.quote)}</div><textarea class="f" id="wu${i}" style="min-height:70px" autocapitalize="sentences"></textarea><button class="btn2" data-wu="${i}" style="margin-top:8px">Check · 對答案</button><div class="rv" id="wr${i}"></div></div>`).join('')}</details>
+  <div class="card"><div class="kind">Task ${Wr.task} · You should spend about ${minutes} minutes on this task.</div><p style="margin:6px 0 10px;font-weight:600">${esc(Wr.prompt)}</p>${Wr.chart ? chartHTML(Wr.chart) : ''}<p class="hint">Write at least ${min} words.</p></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px"><span class="timer" id="wt" style="font-size:30px">${minutes}:00</span><button class="btn2" id="ws">Start timer · 開始計時</button></div>
+  <textarea class="f" id="ess" style="min-height:260px;margin-top:10px" autocapitalize="sentences" placeholder="Write your answer here">${esc(draft())}</textarea><div class="hint" id="ec"></div><div id="wres"></div>`;
+  $$('[data-wu]', st).forEach(b => b.onclick = () => {
+    const i = +b.dataset.wu, q = Wr.warmup[i], v = $('#wu' + i).value, ok = q.must.every(m => new RegExp(m, 'i').test(v));
+    $('#wr' + i).innerHTML = `${ok ? '✓' : '✗'} Model: <i>${esc(q.model)}</i><span class="zh">${esc(q.tip)}</span>`; $('#wr' + i).className = 'rv ' + (ok ? 'okc' : 'badc');
+  });
+  const t = $('#ess', st), words = () => (t.value.match(/[A-Za-z0-9'’-]+/g) || []).length;
+  const count = () => { const n = words(); $('#ec').textContent = `${n} / ${min} words`; $('#ec').style.color = n >= min ? 'var(--ok)' : ''; S.essays[key] = t.value; save(); };
+  t.oninput = count; count();
+  let iv = null, left = minutes * 60;
+  L.cleanups.push(() => clearInterval(iv));
+  $('#ws', st).onclick = () => {
+    if (iv) return; $('#ws').disabled = true; $('#ws').textContent = 'Timing…';
+    iv = setInterval(() => { left--; const e = $('#wt'); if (!e) return; e.textContent = fmt(left); e.classList.toggle('warn', left < 300); if (left <= 0) { clearInterval(iv); toast('Time’s up · 時間到'); } }, 1000);
+  };
+  const submit = async () => {
+    if (L.submitted) return; L.submitted = true; clearInterval(iv); t.disabled = true;
+    const n = words(), res = $('#wres');
+    const model = `<details class="card" open><summary><b>Model answer · 範文</b><span class="zh">Band 7+ 參考寫法</span></summary><div class="passage-s">${Wr.model.split(/\n+/).map(p => `<p>${esc(p)}</p>`).join('')}</div></details>`;
+    const check = Wr.task === 1 ? '自我檢查：有沒有寫 overview（總覽主要趨勢）？有沒有比較數據、引用具體數字？有沒有避免寫個人意見？' : '自我檢查：有沒有完整回答題目的每個部分？立場是否前後一致？每段是否有一個中心句與例子？';
+    res.innerHTML = `<div class="card"><b>${n} words</b>${n < min ? `<span class="zh" style="color:var(--bad)">少於 ${min} 字，真實考試會在 Task Response／Achievement 扣分。</span>` : ''}<p class="zh">${check}</p></div>${S.key && n >= 30 ? '<div class="card" id="aiw"><p class="hint">Analysing… Gemini 批改中，約 10–30 秒</p></div>' : ''}${model}`;
+    examDone(30, { words: n });
+    mainBtn().textContent = 'Finish · 完成'; mainBtn().onclick = closeLesson;
+    res.scrollIntoView({ behavior: 'smooth' });
+    if (S.key && n >= 30) {
+      const task = `IELTS Academic Writing Task ${Wr.task}. ${Wr.chart ? 'The chart data (JSON): ' + JSON.stringify(Wr.chart) + '. ' : ''}Question: ${Wr.prompt}`;
+      try { const j = await gemini([{ text: writePrompt(task, t.value) }]); const box = $('#aiw'); if (box) box.outerHTML = renderAI(j); }
+      catch (e) { const box = $('#aiw'); if (box) box.innerHTML = `<p class="err">AI feedback failed · ${esc(e.message)}</p>`; }
+    }
+  };
+  mainBtn().onclick = () => { const n = words(); if (n < min) sheet({ cls: 'neu', title: `Only ${n} words`, msg: `還不到 ${min} 字，確定交卷？`, btn: 'Keep writing · 繼續寫', alt: 'Submit anyway · 交卷', onAlt: submit, host: L.el }); else submit(); };
+}
+
+// 口說：照真實流程一題一畫面，考官唸題、錄音回答；全部說完才顯示回饋
+function speakingExam(U, lesson) {
+  const Sp = U.speaking, sink = new Map();
+  const steps = [{ k: 'intro' },
+    ...Sp.p1.flatMap(t => t.qs.map((q, i) => ({ k: 'q', part: 1, topic: t.topic, q, first: i === 0 }))),
+    { k: 'cue' }, { k: 'q', part: 2, q: Sp.cue.followup },
+    ...Sp.p3.map((q, i) => ({ k: 'q', part: 3, q: q[0], first: i === 0 })),
+    { k: 'end' }];
+  examShell(lesson, `<b>Speaking</b><span class="zh" id="sp">Part 1–3</span>`);
+  $('.foot .main', L.el).textContent = 'Start · 開始';
+  let i = 0;
+  const maxSec = { 1: 40, 2: 30, 3: 75 };
+  const show = () => {
+    runCleanups(); stopTTS();
+    const s = steps[i], st = stage(); st.scrollTop = 0;
+    $('#eT').textContent = `${i}/${steps.length - 2}`;
+    if (s.k === 'intro') {
+      st.innerHTML = `<div class="card"><h2>Speaking test</h2><p class="hint">約 11–14 分鐘，共三個部分：</p><p>Part 1 · 日常問題（2 個主題）<br>Part 2 · 題卡：準備 1 分鐘、說最多 2 分鐘，再回答 1 題追問<br>Part 3 · 延伸討論（4 題）</p><p class="zh">考官會唸出題目，點麥克風回答，再點一次結束；按「Next」到下一題。全部說完後一起看回饋${voiceMode() === 'ai' ? '（Gemini 評分）' : voiceMode() === 'sr' ? '（目前只有語音轉文字；在 Me 頁設定 Gemini 金鑰可得到評分）' : ''}。</p></div>`;
+      mainBtn().textContent = 'Start · 開始'; mainBtn().onclick = () => { i++; show(); };
+      return;
+    }
+    if (s.k === 'end') { speakingResults(st, sink); return; }
+    mainBtn().textContent = 'Next · 下一題'; mainBtn().onclick = () => { i++; show(); };
+    if (s.k === 'cue') {
+      const c = Sp.cue, cueText = `${c.title} You should say: ${c.points.join(', ')}, ${c.end}`;
+      $('#sp').textContent = 'Part 2 · Long turn';
+      st.innerHTML = `<div class="cue"><b>${esc(c.title)}</b><br>You should say:<ul>${c.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>${esc(c.end)}</div>
+      <div id="prep"><div style="display:flex;justify-content:space-between;align-items:center;margin-top:14px"><span><span class="zh" id="cp">Prepare · 準備 1 分鐘，可以寫筆記</span><span class="timer" id="ct">1:00</span></span><button class="btn2" id="cs">Ready · 準備好了</button></div>
+      <textarea class="f" style="min-height:90px;margin-top:10px" placeholder="Notes · 筆記（只寫關鍵字）"></textarea></div><div id="talk"></div>`;
+      say('Now, I’m going to give you a topic, and I’d like you to talk about it for one to two minutes. You have one minute to think about what you are going to say.');
+      let t = 60;
+      const iv = setInterval(() => { t--; const e = $('#ct'); if (!e) return; e.textContent = fmt(t); e.classList.toggle('warn', t <= 10); if (t <= 0) toTalk(); }, 1000);
+      L.cleanups.push(() => clearInterval(iv));
+      const toTalk = () => {
+        clearInterval(iv); if (!$('#cs')) return;
+        $('#cs').remove(); $('#cp').textContent = 'Speak now · 開始說，最多 2 分鐘'; $('#ct').textContent = '';
+        say('All right? Remember, you have one to two minutes for this. Please start speaking now.');
+        micWidget($('#talk'), { task: 'IELTS Speaking Part 2 long turn (1–2 minutes). Cue card: ' + cueText, maxSec: 120, sink });
+      };
+      $('#cs', st).onclick = toTalk;
+      return;
+    }
+    $('#sp').textContent = s.part === 1 ? `Part 1 · ${s.topic}` : s.part === 2 ? 'Part 2 · Follow-up' : 'Part 3 · Discussion';
+    st.innerHTML = `${s.first && s.part === 1 ? `<p class="hint">Let’s talk about <b>${esc(s.topic)}</b>.</p>` : ''}${s.first && s.part === 3 ? '<p class="hint">We’ve been talking about the topic on the card. Now I’d like to discuss some more general questions related to this.</p>' : ''}
+    <div class="player"><button class="play" id="sq" aria-label="Play question">▶</button><div><b>${esc(s.q)}</b><span class="zh">${s.part === 1 ? '回答 2–4 句，約 20–30 秒' : s.part === 2 ? '簡短回答 1–2 句' : '回答 4–6 句：觀點＋理由＋例子'}</span></div></div>`;
+    $('#sq', st).onclick = () => { stopTTS(); say(s.q); };
+    say((s.first && s.part === 1 ? `Let's talk about ${s.topic}. ` : '') + s.q);
+    micWidget(st, { task: `IELTS Speaking Part ${s.part}${s.topic ? ' (topic: ' + s.topic + ')' : ''} question: ${s.q}`, maxSec: maxSec[s.part], sink });
+  };
+  $('.foot .main', L.el).onclick = () => { i++; show(); };
+  show();
+}
+async function speakingResults(st, sink) {
+  $('#sp').textContent = 'Results'; $('#eT').textContent = '';
+  mainBtn().disabled = true; mainBtn().textContent = 'Analysing… 分析中';
+  st.innerHTML = '<p class="hint" style="margin-top:30px;text-align:center">Collecting feedback… 整理回饋中</p>';
+  const list = [...sink.entries()], res = await Promise.all(list.map(([, v]) => v.p));
+  const overall = res.map(r => r.j?.bands?.overall).filter(v => typeof v === 'number');
+  const avg = overall.length ? (Math.round(overall.reduce((a, b) => a + b, 0) / overall.length * 2) / 2).toFixed(1) : null;
+  st.innerHTML = `<div class="card score"><div class="stats"><div><b>${list.length}</b>answers<span class="zh">回答題數</span></div><div><b>${avg || '—'}</b>band<span class="zh">${avg ? '預估 Band（各題平均）' : '設定 Gemini 金鑰才有評分'}</span></div><div><b>${fmt(Math.round((Date.now() - L.t0) / 1000))}</b>time<span class="zh">用時</span></div></div></div>
+  ${list.length ? list.map(([task, v], k) => `<details class="card" ${k ? '' : 'open'}><summary><b>${esc(task.replace(/^IELTS Speaking /, '').replace(/ question:/, ':').slice(0, 120))}</b></summary>${v.audio || ''}${res[k].html}</details>`).join('') : '<p class="zh" style="text-align:center">這次沒有錄到任何回答。</p>'}`;
+  examDone(30, { answers: list.length, band: avg });
+  mainBtn().disabled = false; mainBtn().textContent = 'Finish · 完成'; mainBtn().onclick = closeLesson;
+}
 
 // 啟動：先讀單元清單；讀不到時顯示錯誤，可重試
 function boot() {

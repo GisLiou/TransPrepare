@@ -2,13 +2,13 @@
  "n": 2,
  "date": "2026-12-02",
  "week": 1,
- "band": 5,
  "theme": {
   "en": "Education",
   "zh": "教育"
  },
  "title": "Learning Outside the Classroom",
  "zh": "走出教室學習",
+ "band": 5,
  "words": [
   [
    "curriculum",
@@ -83,74 +83,157 @@
   "curriculum": "重音在第二音節：cu-RRIC-u-lum，最後的 lum 輕輕帶過",
   "qualification": "重音在第四音節：qual-i-fi-CA-tion，開頭是 kwol 不是 kwal"
  },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 1
+  },
+  {
+   "id": "r"
+  }
+ ],
  "reading": {
   "title": "Learning Outside the Classroom",
   "paras": [
    [
     "A",
-    "In many countries, children spend most of the school day sitting at desks. However, a growing number of schools are now taking lessons outside. These outdoor classrooms can be as simple as a school garden or as ambitious as a weekly trip to a forest. The idea is not new: forest schools first became popular in Denmark in the 1950s. Today, the approach is spreading to schools in Britain, Australia and parts of Asia."
+    "In many countries, children spend most of the school day sitting at desks, listening to a teacher and writing in exercise books. Over the past twenty years, however, a growing number of schools have started to take lessons outside. These outdoor classrooms can be as simple as a corner of the playground with a few benches, or as ambitious as a weekly trip to a nearby forest. The idea is not new. Forest schools first became popular in Denmark in the 1950s, when parents and teachers began to meet in the woods so that young children could play and learn in nature. Today, the approach is spreading to schools in Britain, Australia and parts of Asia."
    ],
    [
     "B",
-    "Supporters say that outdoor learning has clear benefits. Children who learn outside are more physically active, and many teachers report that pupils are calmer and pay more attention after time outdoors. Some subjects also become easier to understand. For example, it is easier to learn about plants by growing them than by reading about them in a textbook. Being outside also gives children the chance to work in small groups and solve real problems together, such as building a shelter or measuring a tree."
+    "Supporters believe that outdoor learning has clear benefits for children's health. Pupils who spend time outside walk, climb and run far more than those who stay indoors all day. Many teachers also report that children are calmer and pay more attention after a lesson in the open air. One primary school head teacher in Scotland explained that her pupils 'come back into the classroom ready to work, rather than tired and restless'. Some doctors suggest that regular time in daylight may also help children to sleep better at night."
    ],
    [
     "C",
-    "However, outdoor lessons are not always easy to organise. Bad weather can cancel activities, and schools in cities may not have green space nearby. Some schools also find it difficult to pay for transport to parks or nature reserves. Teachers also need extra training to plan lessons that work outside, and some parents worry about safety. As a result, many schools only offer outdoor lessons once a month."
+    "Outdoor lessons can also make some subjects easier to understand. It is easier to learn about plants by growing them than by reading about them in a textbook, and measuring the height of a real tree can make a maths lesson more meaningful. Being outside also gives children the chance to work in small groups and solve practical problems together, such as building a shelter from branches or finding the quickest route across a field. Teachers say that pupils who find reading and writing difficult often do well in these activities, which can improve their confidence."
    ],
    [
     "D",
-    "Despite these problems, interest is growing. In one recent survey, most teachers said they would like to teach outside more often if they had more support. Experts suggest that even short activities, such as a ten-minute reading session in the playground, can make a difference. Others recommend that schools work with local parks and community groups to share the costs."
+    "However, outdoor lessons are not always easy to organise. Bad weather can cancel activities, and in winter some schools simply stop going outside. Schools in cities may not have green space nearby, and paying for buses to parks or nature reserves can be expensive. Teachers also need extra training to plan lessons that work outside, because a lesson that is successful in the classroom may fail in a noisy, open space. In addition, some parents worry about safety, especially when children are near water or using tools. As a result, many schools only offer outdoor lessons once a month."
+   ],
+   [
+    "E",
+    "Researchers have tried to measure the effects of outdoor learning, but this has proved difficult. Most studies have been small, and it is hard to compare children who learn outside with those who do not, because the schools that choose outdoor learning are often different in other ways too. A review of several studies found that outdoor lessons generally improved children's attitudes towards school, but the evidence for better test results was weaker. The researchers recommended larger studies that follow the same children over several years."
+   ],
+   [
+    "F",
+    "Despite these problems, interest in outdoor learning continues to grow. In one recent survey, most teachers said they would like to teach outside more often if they had more support from their schools. Experts suggest that schools do not need to make big changes to begin. Even short activities, such as a ten-minute reading session in the playground or a science experiment in the school garden, can make a difference. Others recommend that schools work with local parks and community groups to share the costs, so that outdoor learning does not depend on a large budget."
    ]
   ],
-  "tfng": [
+  "groups": [
    {
-    "stmt": "Forest schools first became popular in Denmark.",
-    "a": "TRUE",
-    "why": "A 段最後一句：forest schools first became popular in Denmark in the 1950s。"
+    "type": "headings",
+    "start": 1,
+    "instructions": "The reading passage has six paragraphs, A–F. Choose the correct heading for paragraphs B–F from the list of headings below.",
+    "headings": [
+     "A long history in northern Europe",
+     "Problems that limit outdoor lessons",
+     "Physical and mental benefits for pupils",
+     "Why outdoor learning is cheaper than classroom teaching",
+     "Small steps that schools can take",
+     "Making school subjects more concrete",
+     "Research results that are not yet clear",
+     "Parents who prefer traditional lessons"
+    ],
+    "items": [
+     {
+      "para": "B",
+      "a": "iii",
+      "why": "B 段講活動量、專注度、睡眠：身心健康的好處。"
+     },
+     {
+      "para": "C",
+      "a": "vi",
+      "why": "C 段講種植物、量樹高讓科目更具體易懂（make … easier to understand）。"
+     },
+     {
+      "para": "D",
+      "a": "ii",
+      "why": "D 段開頭 However … not always easy to organise，接著列出天氣、交通、訓練、安全等限制。"
+     },
+     {
+      "para": "E",
+      "a": "vii",
+      "why": "E 段：研究規模小、難以比較、考試成績的證據較弱，結論還不明確。"
+     },
+     {
+      "para": "F",
+      "a": "v",
+      "why": "F 段：不需要大改變，十分鐘的戶外閱讀也有幫助（small steps）。iv 是陷阱：文中只說可以分攤費用，沒說比較便宜。"
+     }
+    ]
    },
    {
-    "stmt": "An outdoor classroom always involves a trip to a forest.",
-    "a": "FALSE",
-    "why": "A 段說戶外教室可以簡單到只是 a school garden，所以不一定要去森林。"
+    "type": "tfng",
+    "start": 6,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "Forest schools began when teachers started taking children into the woods on their own.",
+      "a": "FALSE",
+      "why": "A 段：parents and teachers began to meet in the woods，是家長和老師一起，不是老師單獨。"
+     },
+     {
+      "q": "Children who learn outdoors move around more than those who stay inside.",
+      "a": "TRUE",
+      "why": "B 段：walk, climb and run far more than those who stay indoors。"
+     },
+     {
+      "q": "Most studies of outdoor learning have involved large numbers of children.",
+      "a": "FALSE",
+      "why": "E 段：Most studies have been small，和題目相反。"
+     },
+     {
+      "q": "Schools in cities receive extra government money for outdoor lessons.",
+      "a": "NOT GIVEN",
+      "why": "D 段只說城市學校可能缺綠地、交通費貴，沒有提到政府補助。"
+     },
+     {
+      "q": "Some parents are concerned about children being near water.",
+      "a": "TRUE",
+      "why": "D 段：some parents worry about safety, especially when children are near water。worry about ＝ are concerned about。"
+     }
+    ]
    },
    {
-    "stmt": "Many teachers say pupils concentrate better after spending time outside.",
-    "a": "TRUE",
-    "why": "B 段：pupils … pay more attention after time outdoors；pay more attention ＝ concentrate better（同義替換）。"
-   },
-   {
-    "stmt": "Outdoor learning improves children's exam results.",
-    "a": "NOT GIVEN",
-    "why": "文章提到更活躍、更專心、更容易理解，但完全沒有提到考試成績。"
-   },
-   {
-    "stmt": "Schools in cities usually have plenty of green space nearby.",
-    "a": "FALSE",
-    "why": "C 段：schools in cities may not have green space nearby，和題目相反。"
-   },
-   {
-    "stmt": "The survey mentioned in the passage was carried out by the government.",
-    "a": "NOT GIVEN",
-    "why": "D 段只說 one recent survey，沒有說是誰做的調查。"
-   }
-  ],
-  "match": [
-   {
-    "stmt": "Which paragraph describes the difficulties schools face?",
-    "a": "C",
-    "why": "C 段列出天氣、缺少綠地、教師訓練、家長擔心安全等困難。"
-   },
-   {
-    "stmt": "Which paragraph explains where the idea came from?",
-    "a": "A",
-    "why": "A 段最後提到森林學校 1950 年代在丹麥興起。"
+    "type": "complete",
+    "start": 11,
+    "limit": "NO MORE THAN TWO WORDS",
+    "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+    "items": [
+     {
+      "q": "Outdoor activities can improve the ______ of pupils who find reading and writing difficult.",
+      "a": [
+       "confidence"
+      ],
+      "why": "C 段最後一句：which can improve their confidence。"
+     },
+     {
+      "q": "Because of various problems, many schools provide outdoor lessons only once a ______.",
+      "a": [
+       "month"
+      ],
+      "why": "D 段最後一句：only offer outdoor lessons once a month。"
+     },
+     {
+      "q": "A review of studies showed that outdoor lessons improved children’s ______ towards school.",
+      "a": [
+       "attitudes"
+      ],
+      "why": "E 段：improved children’s attitudes towards school。"
+     }
+    ]
    }
   ]
  },
  "listening": {
+  "part": 1,
   "title": "Signing up for an evening course",
   "zh": "報名社區夜間課程",
+  "intro": "You will hear a man phoning an adult education centre to sign up for a course.",
   "roles": [
    "Receptionist",
    "Caller"
@@ -162,7 +245,7 @@
    ],
    [
     1,
-    "Hello. I'd like to sign up for an evening course, please."
+    "Hello. I'd like to sign up for one of your evening courses, please."
    ],
    [
     0,
@@ -174,7 +257,15 @@
    ],
    [
     0,
-    "Lovely. Can I have your full name?"
+    "I see. We also run an intermediate course, but that's for people who already know how to use the manual settings on a camera."
+   ],
+   [
+    1,
+    "No, I'm definitely a beginner. I've only ever taken photos on my phone."
+   ],
+   [
+    0,
+    "Lovely. That one's very popular. Can I have your full name?"
    ],
    [
     1,
@@ -190,7 +281,27 @@
    ],
    [
     0,
-    "Thanks. The course runs on Wednesday evenings, from seven until nine."
+    "Lovely. And could I take your email address as well, in case we need to send you any course materials?"
+   ],
+   [
+    1,
+    "Sure, it's dan dot whitford at mailbox dot com."
+   ],
+   [
+    0,
+    "Thank you. We usually send the timetable by email a week before the course begins."
+   ],
+   [
+    0,
+    "Thanks. Now, the course runs on Tuesday evenings."
+   ],
+   [
+    1,
+    "Oh, Tuesday is difficult for me. I play football that night."
+   ],
+   [
+    0,
+    "Well, we've just opened a second group on Wednesday evenings, from seven until nine."
    ],
    [
     1,
@@ -198,7 +309,15 @@
    ],
    [
     0,
-    "The first class is on the ninth of January."
+    "The first class is on the ninth of January, and the course lasts ten weeks."
+   ],
+   [
+    1,
+    "Ten weeks. So it finishes in March?"
+   ],
+   [
+    0,
+    "That's right, in the middle of March. There's no class during the half-term holiday in February, so the last session is a week later than you might expect."
    ],
    [
     1,
@@ -214,190 +333,158 @@
    ],
    [
     0,
-    "No problem. Please bring your own camera to the first lesson. A phone camera is fine."
+    "That's fine. You can pay online or at the reception desk when you arrive for the first class."
    ],
    [
     1,
-    "Great. And where exactly is the classroom?"
+    "I'll pay online, I think. It's easier for me."
    ],
    [
     0,
-    "It's in Room 14, next to the library on the ground floor."
+    "No problem. The class is in Room 14, next to the library on the ground floor."
+   ],
+   [
+    1,
+    "Do I need to bring anything?"
+   ],
+   [
+    0,
+    "Just your own camera. A phone camera is fine for the first few weeks."
+   ],
+   [
+    1,
+    "I don't need to buy any special equipment, then?"
+   ],
+   [
+    0,
+    "Not at the start. Later in the course the tutor will talk about lenses and tripods, but nobody has to buy anything."
+   ],
+   [
+    1,
+    "Great. And is there somewhere to park?"
+   ],
+   [
+    0,
+    "The main car park is closed for repairs until February, so please use the car park behind the sports hall. Don't park on the street outside, because you might get a fine."
+   ],
+   [
+    1,
+    "OK, behind the sports hall. Thanks."
+   ],
+   [
+    0,
+    "Can I ask how you heard about the course?"
+   ],
+   [
+    1,
+    "Well, a friend of mine did it last year and enjoyed it, but I actually found out about the new dates from a leaflet in the library."
+   ],
+   [
+    0,
+    "That's good to know. I'll send you a confirmation by text."
    ],
    [
     1,
     "Thank you very much."
    ]
   ],
-  "form": {
-   "title": "Course registration form",
-   "fields": [
-    [
-     "Course",
-     "Photography",
-     [
-      "photography",
-      "beginners photography",
-      "beginners' photography"
-     ]
-    ],
-    [
-     "Surname",
-     "Whitford",
-     [
-      "whitford"
-     ]
-    ],
-    [
-     "Phone",
-     "07700 943158",
-     [
-      "07700 943158",
-      "07700943158"
-     ]
-    ],
-    [
-     "Day",
-     "Wednesday",
-     [
-      "wednesday",
-      "wednesdays"
-     ]
-    ],
-    [
-     "Start date",
-     "9 January",
-     [
-      "9 january",
-      "9th january",
-      "january 9",
-      "january 9th",
-      "9th of january",
-      "ninth of january",
-      "the ninth of january"
-     ]
-    ],
-    [
-     "Fee",
-     "£85",
-     [
-      "£85",
-      "85",
-      "85 pounds",
-      "eighty-five pounds",
-      "eighty five pounds",
-      "£85.00",
-      "85.00"
-     ]
-    ],
-    [
-     "Room",
-     "14",
-     [
-      "14",
-      "room 14",
-      "fourteen"
-     ]
-    ]
-   ]
-  },
-  "mcq": {
-   "prompt": "What does the caller need to bring to the first lesson?",
-   "opts": [
-    "A camera",
-    "A photo ID",
-    "A notebook",
-    "A laptop"
-   ],
-   "a": "A camera",
-   "why": "Receptionist：Please bring your own camera to the first lesson（手機相機也可以）。"
-  }
- },
- "writing": {
-  "task": "Some people think that children should start school at a very young age, while others believe they should not go to school until they are older. Discuss both views and give your own opinion.",
-  "rewrite": [
+  "groups": [
    {
-    "kind": "Rewrite · 句子改寫",
-    "prompt": "Rewrite the sentence using <b>motivate</b>.",
-    "quote": "Good marks make students want to study harder.",
-    "must": [
-     "motivat"
-    ],
-    "model": "Good marks motivate students to study harder.",
-    "tip": "motivate someone to do something：比 make someone want to 更精簡，也更學術。"
+    "type": "complete",
+    "start": 1,
+    "title": "Riverside Adult Education Centre · Course registration",
+    "limit": "ONE WORD AND/OR A NUMBER",
+    "instructions": "Complete the form below.",
+    "items": [
+     {
+      "q": "Course: Beginners' ______",
+      "a": [
+       "photography"
+      ]
+     },
+     {
+      "q": "Surname: ______",
+      "a": [
+       "Whitford"
+      ]
+     },
+     {
+      "q": "Phone number: ______",
+      "a": [
+       "07700943158",
+       "07700 943158"
+      ]
+     },
+     {
+      "q": "Day of class: ______ evening",
+      "a": [
+       "Wednesday",
+       "wed"
+      ],
+      "why": "先說星期二（Tuesday），學員不方便，才改成新開的星期三班。這是 Part 1 常見的改口陷阱。"
+     },
+     {
+      "q": "Start date: ______ January",
+      "a": [
+       "9",
+       "9th",
+       "ninth"
+      ],
+      "why": "the ninth of January。"
+     },
+     {
+      "q": "Fee: £ ______",
+      "a": [
+       "85",
+       "eighty-five",
+       "eighty five",
+       "85.00"
+      ],
+      "why": "全額 £85；£60 是學生和 60 歲以上的優惠價，是干擾資訊。"
+     },
+     {
+      "q": "Room: ______",
+      "a": [
+       "14",
+       "fourteen"
+      ]
+     },
+     {
+      "q": "Bring: own ______",
+      "a": [
+       "camera"
+      ],
+      "why": "Just your own camera（手機相機也可以）。"
+     }
+    ]
    },
    {
-    "kind": "Combine · 句子合併",
-    "prompt": "Join the two sentences with <b>although</b>.",
-    "quote": "Online classes are convenient. Many students find it hard to concentrate at home.",
-    "must": [
-     "although"
-    ],
-    "model": "Although online classes are convenient, many students find it hard to concentrate at home.",
-    "tip": "although 子句放句首時後面接逗號，主要子句不要再加 but。"
+    "type": "mcq",
+    "start": 9,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "Where should students park?",
+      "opts": [
+       "in the main car park",
+       "behind the sports hall",
+       "on the street outside the centre"
+      ],
+      "a": "behind the sports hall",
+      "why": "主停車場維修到二月、路邊會被罰款，所以停體育館後面。"
+     },
+     {
+      "q": "How did the caller find out about the new course dates?",
+      "opts": [
+       "from a friend",
+       "from the centre’s website",
+       "from a leaflet"
+      ],
+      "a": "from a leaflet",
+      "why": "朋友去年上過（干擾），但他是從圖書館的 leaflet 知道新日期。"
+     }
+    ]
    }
-  ],
-  "thesis": {
-   "opts": [
-    "Children start school at different ages in different countries.",
-    "Although starting school early can help children develop social skills, I believe most children benefit more from staying at home until the age of six.",
-    "This essay will discuss when children should go to school.",
-    "Education is very important for every child."
-   ],
-   "a": "Although starting school early can help children develop social skills, I believe most children benefit more from staying at home until the age of six.",
-   "why": "同時提到另一方的優點（social skills）並清楚表達自己的立場，最能回應 Discuss both views and give your own opinion。"
-  },
-  "intro": "People have different opinions about the best age for children to begin formal education. While some argue that an early start helps children learn faster, I believe that most children gain more from spending their early years playing and learning at home."
- },
- "speaking": {
-  "p1mcq": {
-   "prompt": "Examiner: “Did you enjoy studying at school?” Which answer would score higher?",
-   "opts": [
-    "Yes.",
-    "Yes, school is good and I enjoy it.",
-    "On the whole, yes. I especially loved science, although I found maths quite stressful.",
-    "I enjoyed studying at school because studying at school was enjoyable."
-   ],
-   "a": "On the whole, yes. I especially loved science, although I found maths quite stressful.",
-   "why": "直接回答，加上具體例子（science、maths）和一點轉折（although），時態也正確用過去式。"
-  },
-  "p1": [
-   "What was your favourite subject at school? Why?",
-   "Do you prefer studying alone or with other people?"
-  ],
-  "phrase": {
-   "prompt": "Complete: “One thing I really ___ about my old school was the library.”",
-   "opts": [
-    "appreciated",
-    "appreciate it",
-    "was appreciating",
-    "appreciation"
-   ],
-   "a": "appreciated",
-   "why": "談過去的經驗用過去式；One thing I really appreciated about … 是描述喜歡某事的好用句型。"
-  },
-  "cue": {
-   "title": "Describe a teacher who has influenced you.",
-   "points": [
-    "who this teacher was",
-    "what subject he or she taught",
-    "what was special about this teacher"
-   ],
-   "end": "and explain how this teacher influenced you."
-  },
-  "p3": [
-   [
-    "What qualities make a good teacher?",
-    "Patience, clear explanations and the ability to motivate students; treating students as individuals."
-   ],
-   [
-    "Do you think technology will replace teachers in the future?",
-    "Unlikely to replace them fully: technology can deliver content, but teachers give feedback, motivation and support."
-   ],
-   [
-    "Should university education be free for everyone?",
-    "Pro: equal opportunity. Con: high cost to taxpayers. Middle ground: grants for low-income students."
-   ]
   ]
  }
 }

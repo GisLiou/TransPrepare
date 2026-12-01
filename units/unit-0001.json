@@ -9,6 +9,25 @@
  "title": "The Heat in Our Cities",
  "zh": "城市熱島",
  "band": 6,
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "r"
+  },
+  {
+   "id": "l",
+   "part": 1
+  },
+  {
+   "id": "w",
+   "part": 2
+  },
+  {
+   "id": "s"
+  }
+ ],
  "words": [
   [
    "mitigate",
@@ -103,54 +122,68 @@
     "Cities have responded in a variety of ways. Some have introduced “cool roof” programmes, coating rooftops in reflective paint; others have expanded parks and planted street trees, which provide shade and cool the air through evaporation. Critics point out, however, that green spaces require long-term maintenance budgets, and that new parks can push up nearby property prices, displacing the low-income residents who most need relief from the heat."
    ]
   ],
-  "tfng": [
+  "groups": [
    {
-    "stmt": "The urban heat island effect was first recorded in London.",
-    "a": "TRUE",
-    "why": "A 段：first documented in London。"
+    "type": "tfng",
+    "start": 1,
+    "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "The urban heat island effect was first recorded in London.",
+      "a": "TRUE",
+      "why": "A 段：first documented in London。"
+     },
+     {
+      "q": "Luke Howard was employed as a professional meteorologist.",
+      "a": "FALSE",
+      "why": "A 段說他是 amateur（業餘）scientist，和 professional 矛盾。"
+     },
+     {
+      "q": "The temperature gap between city and countryside is usually largest at midday.",
+      "a": "FALSE",
+      "why": "B 段：often greatest after sunset。"
+     },
+     {
+      "q": "Air pollution makes the heat island effect stronger.",
+      "a": "NOT GIVEN",
+      "why": "文中只提到 waste heat（廢熱），沒有提到空氣污染的影響。"
+     },
+     {
+      "q": "Cool roof programmes have been more effective than tree planting.",
+      "a": "NOT GIVEN",
+      "why": "D 段只列出兩種做法，沒有比較成效。"
+     },
+     {
+      "q": "New parks may cause some poorer residents to move away.",
+      "a": "TRUE",
+      "why": "D 段：displacing the low-income residents。"
+     }
+    ]
    },
    {
-    "stmt": "Luke Howard was employed as a professional meteorologist.",
-    "a": "FALSE",
-    "why": "A 段說他是 amateur（業餘）scientist，和 professional 矛盾。"
-   },
-   {
-    "stmt": "The temperature gap between city and countryside is usually largest at midday.",
-    "a": "FALSE",
-    "why": "B 段：often greatest after sunset。"
-   },
-   {
-    "stmt": "Air pollution makes the heat island effect stronger.",
-    "a": "NOT GIVEN",
-    "why": "文中只提到 waste heat（廢熱），沒有提到空氣污染的影響。"
-   },
-   {
-    "stmt": "Cool roof programmes have been more effective than tree planting.",
-    "a": "NOT GIVEN",
-    "why": "D 段只列出兩種做法，沒有比較成效。"
-   },
-   {
-    "stmt": "New parks may cause some poorer residents to move away.",
-    "a": "TRUE",
-    "why": "D 段：displacing the low-income residents。"
-   }
-  ],
-  "match": [
-   {
-    "stmt": "Which paragraph describes the effects on health and energy use?",
-    "a": "C",
-    "why": "C 段：electricity demand 與 hospital admissions。"
-   },
-   {
-    "stmt": "Which paragraph explains why cities heat up?",
-    "a": "B",
-    "why": "B 段開頭：The causes are well understood。"
+    "type": "matchinfo",
+    "start": 7,
+    "instructions": "Which paragraph contains the following information? Choose the correct letter, A–D.",
+    "items": [
+     {
+      "q": "a description of the effects on health and energy use",
+      "a": "C",
+      "why": "C 段：electricity demand 與 hospital admissions。"
+     },
+     {
+      "q": "an explanation of why cities heat up",
+      "a": "B",
+      "why": "B 段開頭：The causes are well understood。"
+     }
+    ]
    }
   ]
  },
  "listening": {
+  "part": 1,
   "title": "Booking a study room",
   "zh": "預約圖書館討論室",
+  "intro": "You will hear a student calling a university library to book a study room.",
   "roles": [
    "Librarian",
    "Student"
@@ -213,98 +246,104 @@
     "Got it. Thanks very much."
    ]
   ],
-  "form": {
-   "title": "Library room booking form",
-   "fields": [
-    [
-     "Surname",
-     "Coleman",
-     [
-      "coleman"
-     ]
-    ],
-    [
-     "Student no.",
-     "472916",
-     [
-      "472916"
-     ]
-    ],
-    [
-     "Date",
-     "14 March",
-     [
-      "14 march",
-      "14th march",
-      "march 14",
-      "march 14th",
-      "14th of march",
-      "fourteenth of march",
-      "the fourteenth of march"
-     ]
-    ],
-    [
-     "Start time",
-     "2 pm",
-     [
-      "2",
-      "2pm",
-      "2 pm",
-      "2:00",
-      "2.00",
-      "two",
-      "two o'clock",
-      "2 o'clock",
-      "14:00",
-      "2:00 pm",
-      "2:00pm"
-     ]
-    ],
-    [
-     "Group size",
-     "6",
-     [
-      "6",
-      "six"
-     ]
-    ],
-    [
-     "Room",
-     "B12",
-     [
-      "b12"
-     ]
-    ],
-    [
-     "Late fee",
-     "£5",
-     [
-      "£5",
-      "5",
-      "five pounds",
-      "5 pounds",
-      "£5.00",
-      "5.00",
-      "5 pound"
-     ]
+  "groups": [
+   {
+    "type": "complete",
+    "start": 1,
+    "title": "Library room booking form",
+    "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+    "instructions": "Complete the form below.",
+    "items": [
+     {
+      "q": "Surname: ______",
+      "a": [
+       "Coleman"
+      ]
+     },
+     {
+      "q": "Student no.: ______",
+      "a": [
+       "472916"
+      ]
+     },
+     {
+      "q": "Date: ______",
+      "a": [
+       "14 March",
+       "14th march",
+       "march 14",
+       "march 14th",
+       "14th of march",
+       "fourteenth of march",
+       "the fourteenth of march"
+      ]
+     },
+     {
+      "q": "Start time: ______",
+      "a": [
+       "2 pm",
+       "2",
+       "2pm",
+       "2:00",
+       "2.00",
+       "two",
+       "two o'clock",
+       "2 o'clock",
+       "14:00",
+       "2:00 pm",
+       "2:00pm"
+      ]
+     },
+     {
+      "q": "Group size: ______",
+      "a": [
+       "6",
+       "six"
+      ]
+     },
+     {
+      "q": "Room: ______",
+      "a": [
+       "B12"
+      ]
+     },
+     {
+      "q": "Late fee: ______",
+      "a": [
+       "£5",
+       "5",
+       "five pounds",
+       "5 pounds",
+       "£5.00",
+       "5.00",
+       "5 pound"
+      ]
+     }
     ]
-   ]
-  },
-  "mcq": {
-   "prompt": "Why can’t the student have the room on Thursday morning?",
-   "opts": [
-    "It is fully booked",
-    "The library is closed",
-    "The screen is broken",
-    "It is too small for six people"
-   ],
-   "a": "It is fully booked",
-   "why": "Librarian：Thursday is fully booked in the morning。"
-  }
+   },
+   {
+    "type": "mcq",
+    "start": 8,
+    "instructions": "Choose the correct letter, A, B, C or D.",
+    "items": [
+     {
+      "q": "Why can’t the student have the room on Thursday morning?",
+      "opts": [
+       "It is fully booked",
+       "The library is closed",
+       "The screen is broken",
+       "It is too small for six people"
+      ],
+      "a": "It is fully booked",
+      "why": "Librarian：Thursday is fully booked in the morning。"
+     }
+    ]
+   }
+  ]
  },
  "writing": {
-  "task": "Some people believe that the best way to reduce traffic congestion in cities is to make public transport free. Others think this would not solve the problem. Discuss both views and give your own opinion.",
-  "rewrite": [
+  "task": 2,
+  "warmup": [
    {
     "kind": "Rewrite · 句子改寫",
     "prompt": "Rewrite the sentence using <b>exacerbate</b>.",
@@ -326,45 +365,28 @@
     "tip": "whereas 表對比，前面通常加逗號。"
    }
   ],
-  "thesis": {
-   "opts": [
-    "Public transport is very good and many people like it.",
-    "While free public transport could ease congestion, I believe it must be combined with road pricing to have a lasting effect.",
-    "In this essay I will talk about public transport.",
-    "Traffic is a big problem in the world today."
-   ],
-   "a": "While free public transport could ease congestion, I believe it must be combined with road pricing to have a lasting effect.",
-   "why": "好的主題句同時回應兩方觀點，並清楚表達自己的立場（Task Response）。"
-  },
-  "intro": "It is often argued that abolishing public transport fares would be the most effective way to relieve urban gridlock. Although this policy could attract some drivers, I would contend that it is unlikely to succeed unless it is accompanied by measures that discourage car use."
+  "prompt": "Some people believe that the best way to reduce traffic congestion in cities is to make public transport free. Others think this would not solve the problem. Discuss both views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "model": "It is often argued that abolishing public transport fares would be the most effective way to relieve urban congestion. While this policy could attract some drivers out of their cars, I believe that it is unlikely to succeed on its own unless it is combined with measures that make driving less attractive.\n\nThose who support free public transport point out that cost is a major reason why many commuters choose to drive. If buses and trains were free, low-income workers in particular would have a strong incentive to leave their cars at home, which could reduce the number of vehicles on the road during rush hour. Several European cities, for example, have introduced free travel and reported an increase in passenger numbers.\n\nHowever, there are convincing reasons to doubt that this would solve the problem. Firstly, for many drivers the main obstacle is not the price of a ticket but the quality of the service. If trains are overcrowded and buses run infrequently, people will continue to drive regardless of the fare. Secondly, removing fares would cost governments a substantial amount of money, which might otherwise be invested in improving infrastructure. As a result, the system could become even less reliable.\n\nIn my view, a more effective approach would be to use a combination of policies. Cities could implement congestion charges in central areas and use the revenue to expand bus routes and increase the frequency of services. This would both discourage unnecessary car journeys and give people a genuine alternative.\n\nIn conclusion, although free public transport may encourage some people to change their habits, it is not a complete solution. Reducing congestion requires a better service and clear incentives not to drive."
  },
  "speaking": {
-  "p1mcq": {
-   "prompt": "Examiner: “Do you like the city you live in?” Which answer would score higher?",
-   "opts": [
-    "Yes.",
-    "Yes, I like it. It is good.",
-    "Mostly, yes. It’s incredibly convenient, although it can get unbearably humid in summer.",
-    "I like my city because my city is a city that I like."
-   ],
-   "a": "Mostly, yes. It’s incredibly convenient, although it can get unbearably humid in summer.",
-   "why": "直接回答＋理由＋一點轉折（although），自然又不冗長。"
-  },
   "p1": [
-   "Do you like the city you live in? Why or why not?",
-   "How do you usually get around your city?"
+   {
+    "topic": "your hometown",
+    "qs": [
+     "Where is your hometown?",
+     "What do you like most about it?",
+     "Has it changed much in recent years?"
+    ]
+   },
+   {
+    "topic": "the weather",
+    "qs": [
+     "What kind of weather do you like most?",
+     "Does the weather ever affect your mood?",
+     "Is the weather where you live different now from when you were a child?"
+    ]
+   }
   ],
-  "phrase": {
-   "prompt": "Complete: “If it were up to me, I___ add far more trees.”",
-   "opts": [
-    "’d",
-    "’ll",
-    "am",
-    "was"
-   ],
-   "a": "’d",
-   "why": "If it were … , I would（I’d）…：假設語氣，Part 2 說「我會怎麼改」很好用。"
-  },
   "cue": {
    "title": "Describe a place in your city that you think should be improved.",
    "points": [
@@ -372,7 +394,8 @@
     "what it is like now",
     "what changes you would make"
    ],
-   "end": "and explain why these changes would be beneficial."
+   "end": "and explain why these changes would be beneficial.",
+   "followup": "Do you think other people in your city would agree with these changes?"
   },
   "p3": [
    [
@@ -386,6 +409,10 @@
    [
     "Why do some urban development projects fail to benefit ordinary people?",
     "Rising property prices can push out low-income residents (gentrification)."
+   ],
+   [
+    "How can governments encourage people to use public transport instead of cars?",
+    "Better frequency and coverage, lower fares, congestion charges, park-and-ride schemes."
    ]
   ]
  }

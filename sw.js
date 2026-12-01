@@ -1,7 +1,7 @@
 /* 離線快取：只處理同網域的 GET 請求，Gemini 等外部請求一律直接走網路。
    所有同網域檔案都「先走網路」：有網路就拿最新版並更新快取，離線時才用快取，所以推送後重開 App 就是新版。
    會改變行為的修改仍要提高 CACHE 版本號，讓已安裝的 App 偵測到新的 sw.js 並自動重新載入。 */
-const CACHE = 'ielts-climb-v4';
+const CACHE = 'ielts-climb-v5';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'units/index.json', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
