@@ -1,0 +1,76 @@
+{
+ "n": 3,
+ "date": "2026-12-03",
+ "week": 1,
+ "band": 5,
+ "theme": { "en": "Education", "zh": "教育" },
+ "plan": [{ "id": "v" }, { "id": "w", "part": 1 }, { "id": "s" }],
+ "title": "Never Too Late to Learn",
+ "zh": "學習永遠不嫌晚",
+ "words": [
+  ["enrol", "報名；註冊（課程、學校）", "to officially join a course, school or college", "enrol on a course", "More adults are enrolling on evening courses than ever before.", "sign up for"],
+  ["proportion", "比例；部分", "a part of a total, compared with the whole amount", "a large proportion of", "A large proportion of the students were over 40.", "share"],
+  ["decline", "下降；減少", "to become smaller, fewer or less", "decline sharply", "Interest in arts and crafts courses declined over the period.", "fall"],
+  ["participate", "參加；參與", "to take part in an activity or event", "participate in a course", "Older adults are more likely to participate in health courses.", "take part"],
+  ["acquire", "習得（技能、知識）", "to gain knowledge or a skill through your own effort", "acquire new skills", "Many workers want to acquire new skills to stay employed.", "gain"],
+  ["flexible", "有彈性的", "able to change easily to suit different situations or needs", "a flexible timetable", "Online courses offer a flexible timetable for working adults.", "adaptable"],
+  ["lifelong", "終身的", "lasting or continuing for the whole of your life", "lifelong learning", "The government wants to promote lifelong learning for people of all ages.", "throughout life"],
+  ["workforce", "勞動力；全體員工", "all the people who work in a country, industry or company", "join the workforce", "Older workers make up a growing part of the workforce.", "employees"]
+ ],
+ "pron": ["acquire", "participate"],
+ "pronTips": {
+  "acquire": "重音在第二音節：a-QUIRE，開頭 a 是輕的 /ə/，qu 唸 /kw/，結尾像 choir",
+  "participate": "重音在第二音節：par-TI-ci-pate，不要唸成 PAR-ti-ci-pate"
+ },
+ "writing": {
+  "task": 1,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>the proportion of</b>.",
+    "quote": "15% of adults took arts and crafts courses in 2005.",
+    "must": ["proportion of"],
+    "model": "In 2005, the proportion of adults taking arts and crafts courses was 15%.",
+    "tip": "Task 1 避免用數字開頭造句，改用 the proportion / percentage of … was …，也順便做到同義替換。"
+   },
+   {
+    "kind": "Rewrite · 動詞改名詞",
+    "prompt": "Rewrite the sentence starting with <b>There was a sharp rise in</b>.",
+    "quote": "The number of adults taking IT courses rose sharply.",
+    "must": ["there was a sharp rise in"],
+    "model": "There was a sharp rise in the number of adults taking IT courses.",
+    "tip": "rise sharply（動詞＋副詞）改成 a sharp rise in（形容詞＋名詞），描述趨勢時句型更多變。"
+   }
+  ],
+  "prompt": "The chart below shows the percentage of adults in one country who took part in five types of adult education course in 2005 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "kind": "bar",
+   "title": "Adults taking part in adult education courses, 2005 and 2025",
+   "unit": "%",
+   "labels": ["Languages", "IT skills", "Arts and crafts", "Business", "Health and fitness"],
+   "series": [
+    { "name": "2005", "values": [14, 8, 15, 10, 6] },
+    { "name": "2025", "values": [17, 22, 11, 14, 16] }
+   ]
+  },
+  "model": "The bar chart compares the proportion of adults in one country who enrolled on five different types of adult education course in 2005 and 2025.\n\nOverall, participation rose in four of the five categories, with IT skills and health and fitness courses showing the most dramatic growth. Arts and crafts was the only category to decline, and by 2025 IT skills had become the most popular type of course.\n\nIn 2005, arts and crafts courses attracted the largest share of adults, at 15%, closely followed by languages at 14%. Business courses were taken by 10% of adults, while IT skills and health and fitness were the least popular, at 8% and 6% respectively.\n\nTwenty years later, the picture had changed considerably. The figure for IT skills almost tripled to 22%, and the proportion of adults taking health and fitness courses also rose sharply, to 16%. Languages and business both saw more modest increases, to 17% and 14% respectively. In contrast, participation in arts and crafts courses fell from 15% to 11%, which made it the least popular category in 2025."
+ },
+ "speaking": {
+  "p1": [
+   { "topic": "work or studies", "qs": ["Do you work or are you a student?", "What subject did you enjoy most at school?", "Would you like to take a course in the future?"] },
+   { "topic": "free time", "qs": ["What do you usually do in your free time?", "Have you ever learnt a new hobby in your free time?", "Do you prefer spending your free time alone or with other people?"] }
+  ],
+  "cue": {
+   "title": "Describe a useful skill you learnt as an adult.",
+   "points": ["what the skill is", "how and where you learnt it", "how long it took you to learn it"],
+   "end": "and explain why this skill has been useful to you.",
+   "followup": "Would you recommend this skill to other people?"
+  },
+  "p3": [
+   ["Why do many adults decide to go back to education later in life?", "To acquire new skills for work, to change careers, or simply for personal interest; people also work longer now."],
+   ["Should employers pay for their staff to take training courses?", "Mostly yes — a more skilled workforce helps the company; but some staff may leave after training."],
+   ["Is it easier for young people or older people to learn new things?", "Young people learn quickly, but older adults are often more motivated and can use their experience."],
+   ["How might technology change adult education in the future?", "More flexible online courses and AI tutors; however, face-to-face contact will still matter for many learners."]
+  ]
+ }
+}

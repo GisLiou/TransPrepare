@@ -55,5 +55,30 @@
     "id": "r"
    }
   ]
+ },
+ {
+  "n": 3,
+  "date": "2026-12-03",
+  "week": 1,
+  "theme": {
+   "en": "Education",
+   "zh": "教育"
+  },
+  "title": "Never Too Late to Learn",
+  "zh": "學習永遠不嫌晚",
+  "band": 5,
+  "file": "unit-0003.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "w",
+    "part": 1
+   },
+   {
+    "id": "s"
+   }
+  ]
  }
 ]
