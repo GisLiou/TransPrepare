@@ -80,5 +80,30 @@
     "id": "s"
    }
   ]
+ },
+ {
+  "n": 4,
+  "date": "2026-12-04",
+  "week": 1,
+  "theme": {
+   "en": "Education",
+   "zh": "教育"
+  },
+  "title": "Study Smarter, Not Longer",
+  "zh": "聰明讀書，不必久讀",
+  "band": 5,
+  "file": "unit-0004.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 2
+   },
+   {
+    "id": "r"
+   }
+  ]
  }
 ]

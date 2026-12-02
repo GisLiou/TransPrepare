@@ -1,0 +1,468 @@
+{
+ "n": 4,
+ "date": "2026-12-04",
+ "week": 1,
+ "theme": {
+  "en": "Education",
+  "zh": "教育"
+ },
+ "title": "Study Smarter, Not Longer",
+ "zh": "聰明讀書，不必久讀",
+ "band": 5,
+ "words": [
+  [
+   "retain",
+   "記住；保留",
+   "to keep information in your memory",
+   "retain information",
+   "Regular self-testing helps students retain information for longer.",
+   "remember"
+  ],
+  [
+   "revise",
+   "（英式）複習",
+   "to study something again before an exam (British English)",
+   "revise for an exam",
+   "She started to revise for her exams six weeks early.",
+   "go over"
+  ],
+  [
+   "concentrate",
+   "專心",
+   "to give all your attention to something",
+   "concentrate on your work",
+   "It is hard to concentrate on your work in a noisy room.",
+   "focus"
+  ],
+  [
+   "technique",
+   "技巧；方法",
+   "a particular way of doing something",
+   "a study technique",
+   "Self-testing is a simple but effective study technique.",
+   "method"
+  ],
+  [
+   "facility",
+   "設施",
+   "a building, room or piece of equipment provided for a particular purpose",
+   "a modern facility",
+   "The college has excellent facilities for students.",
+   "amenity"
+  ],
+  [
+   "resource",
+   "資源；學習資料",
+   "something such as a book or website that helps you learn or do a task",
+   "learning resources",
+   "The library offers many free online resources.",
+   "material"
+  ],
+  [
+   "consistent",
+   "持續一致的；穩定的",
+   "always behaving or happening in the same way",
+   "consistent effort",
+   "Consistent effort is more useful than last-minute study.",
+   "steady"
+  ],
+  [
+   "comprehension",
+   "理解（力）",
+   "the ability to understand something",
+   "reading comprehension",
+   "The test checks students' reading comprehension.",
+   "understanding"
+  ]
+ ],
+ "pron": [
+  "comprehension",
+  "facility"
+ ],
+ "pronTips": {
+  "comprehension": "重音在第三音節：com-pre-HEN-sion，結尾 -sion 唸 /ʃən/",
+  "facility": "重音在第二音節：fa-CIL-i-ty，開頭 fa 輕讀成 /fə/"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 2
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "listening": {
+  "part": 2,
+  "title": "A talk about the new Learning Centre",
+  "zh": "新學習中心介紹",
+  "intro": "You will hear the manager of a college Learning Centre giving a talk to new students.",
+  "roles": [
+   "Centre manager"
+  ],
+  "script": [
+   [
+    0,
+    "Good morning, everyone, and welcome to Northfield College. My name is Laura Benson, and I manage the new Learning Centre, which opened at the start of this term. I'm going to tell you a little about the centre and how to find your way around it."
+   ],
+   [
+    0,
+    "First of all, why did the college build it? There was nothing wrong with the old library building itself, and it was always a popular place. But it was really designed for quiet reading, and these days many students prefer to work together on projects. So the main aim of the new centre was to give students more space for group work. We've kept the book collection, of course, but most of the books are now upstairs on the first floor."
+   ],
+   [
+    0,
+    "The centre is open from eight in the morning until ten at night, Monday to Friday. At weekends we used to close at five in the afternoon, but after a lot of requests from students, we now stay open until eight in the evening on Saturdays and Sundays."
+   ],
+   [
+    0,
+    "To get into the building, you'll need to tap your student card at the gate. You don't need a password to enter, although you will need one to log on to the computers inside. And you don't need to book anything just to come in and study."
+   ],
+   [
+    0,
+    "Now, if you look at the map of the ground floor, you'll see the main entrance at the bottom. As you come in, the reception desk is immediately on your right, and the lifts are on your left. Walk straight ahead and you'll reach the main corridor, which runs from west to east across the whole building. Directly ahead of you, on the far side of the corridor, is the café."
+   ],
+   [
+    0,
+    "Let's start with the place many of you will want to use most: the silent study room. Turn right into the main corridor and walk all the way to the end. It's the last room on your left, in the north-east corner of the building. Please remember that no talking at all is allowed in there, and phones must be switched off."
+   ],
+   [
+    0,
+    "Next, the computer room. It's right next to the lifts, on their western side, so it's in the south-west corner of the building. To get there, turn left into the main corridor, and the door is on your left."
+   ],
+   [
+    0,
+    "The group study rooms are on the other side of the main corridor, directly opposite the lifts and just to the left of the café. There are six of them, and each one has a large screen, so they're one of the best facilities in the centre."
+   ],
+   [
+    0,
+    "If you need help with your essays, the writing support office is behind the reception desk. Well, actually, that's not quite right. It's next to reception, on its east side, in the south-east corner of the building. You can get to it from the main corridor."
+   ],
+   [
+    0,
+    "Finally, printing. Last year the printers were next to reception, but that area got far too crowded, so we've moved them. The printing area is now at the far western end of the main corridor, on the north side. It's the room in the north-west corner."
+   ],
+   [
+    0,
+    "A few more things before you go. Printing costs five pence per page in black and white and twenty pence for colour. You can't pay with cash at the printers any more. Instead, the cost is taken from the credit on your student card. You can add money to your card online or at reception."
+   ],
+   [
+    0,
+    "The group rooms can be booked up to a week in advance, and they do get busy near exam time, but you won't have any trouble finding one this week. What I'd really recommend is that you come to one of our study skills workshops this week. They're free, they only last an hour, and they'll show you how to revise and concentrate more effectively. There are no guided tours of the centre, I'm afraid, but the staff at reception are always happy to help you find what you need. Thank you, and enjoy your time here."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "mcq",
+    "start": 1,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "What was the main reason for building the new Learning Centre?",
+      "opts": [
+       "to store more books",
+       "to give students more space for group work",
+       "to replace a building that was unsafe"
+      ],
+      "a": "to give students more space for group work",
+      "why": "the main aim of the new centre was to give students more space for group work。舊館 nothing wrong（不是不安全）；書搬到二樓，沒說要放更多書。"
+     },
+     {
+      "q": "What time does the centre close at weekends now?",
+      "opts": [
+       "5 pm",
+       "8 pm",
+       "10 pm"
+      ],
+      "a": "8 pm",
+      "why": "週末以前五點關（used to close at five），現在開到晚上八點；十點是平日。"
+     },
+     {
+      "q": "What do students need in order to enter the building?",
+      "opts": [
+       "a student card",
+       "a password",
+       "a booking number"
+      ],
+      "a": "a student card",
+      "why": "tap your student card at the gate；密碼是登入電腦用的，入館不用預約。"
+     }
+    ]
+   },
+   {
+    "type": "map",
+    "start": 4,
+    "instructions": "Label the map below. Write the correct letter, A–F, next to Questions 4–8.",
+    "map": {
+     "roads": [
+      [
+       6,
+       35,
+       94,
+       35
+      ],
+      [
+       50,
+       35,
+       50,
+       58
+      ]
+     ],
+     "places": [
+      {
+       "name": "Reception",
+       "x": 56,
+       "y": 46,
+       "w": 20,
+       "h": 10
+      },
+      {
+       "name": "Lifts",
+       "x": 24,
+       "y": 46,
+       "w": 16,
+       "h": 10
+      },
+      {
+       "name": "Café",
+       "x": 42,
+       "y": 6,
+       "w": 16,
+       "h": 10
+      }
+     ],
+     "entrance": {
+      "x": 50,
+      "y": 60,
+      "label": "Main entrance"
+     },
+     "letters": [
+      {
+       "l": "A",
+       "x": 12,
+       "y": 51
+      },
+      {
+       "l": "B",
+       "x": 88,
+       "y": 51
+      },
+      {
+       "l": "C",
+       "x": 12,
+       "y": 22
+      },
+      {
+       "l": "D",
+       "x": 32,
+       "y": 22
+      },
+      {
+       "l": "E",
+       "x": 67,
+       "y": 22
+      },
+      {
+       "l": "F",
+       "x": 88,
+       "y": 22
+      }
+     ]
+    },
+    "items": [
+     {
+      "q": "Silent study room",
+      "a": "F",
+      "why": "走廊右轉走到底，左手邊（北側）最後一間，north-east corner。"
+     },
+     {
+      "q": "Computer room",
+      "a": "A",
+      "why": "電梯西側，south-west corner。"
+     },
+     {
+      "q": "Group study rooms",
+      "a": "D",
+      "why": "走廊另一側、正對電梯，在咖啡廳左邊。E 在咖啡廳右邊、正對接待處，是干擾。"
+     },
+     {
+      "q": "Writing support office",
+      "a": "B",
+      "why": "先說 behind the reception desk 再更正：在接待處東側，south-east corner。"
+     },
+     {
+      "q": "Printing area",
+      "a": "C",
+      "why": "以前在接待處旁邊（干擾），現在搬到走廊最西端北側，north-west corner。"
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "start": 9,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "How do students pay for printing?",
+      "opts": [
+       "with cash at the printer",
+       "with credit on their student card",
+       "with a bank card at reception"
+      ],
+      "a": "with credit on their student card",
+      "why": "can't pay with cash；the cost is taken from the credit on your student card。在接待處是「儲值」，不是付款。"
+     },
+     {
+      "q": "What does the speaker recommend students do this week?",
+      "opts": [
+       "book a group study room early",
+       "go on a guided tour of the centre",
+       "attend a study skills workshop"
+      ],
+      "a": "attend a study skills workshop",
+      "why": "What I'd really recommend … come to one of our study skills workshops this week。這週訂討論室沒問題；沒有導覽。"
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "title": "Making Learning Stick",
+  "paras": [
+   [
+    "A",
+    "Many students prepare for exams by reading their notes again and again, often the night before. They feel that they know the material well, but a few days later much of it has gone. Psychologists have studied memory for more than a hundred years, and they have found that some popular study habits are much less effective than students believe. At the same time, several simple techniques can help learners retain information for far longer."
+   ],
+   [
+    "B",
+    "One of the first scientists to study forgetting was a German researcher in the 1880s. He tested his own memory by learning lists of nonsense words and then checking how many he could recall after different periods of time. He found that most forgetting happened very quickly: after just one day, he had lost more than half of what he had learned. After that, the rate of forgetting slowed down. This pattern, often called the 'forgetting curve', has been seen in many later studies, although the exact figures depend on the person and on the kind of material."
+   ],
+   [
+    "C",
+    "The good news is that the curve can be changed. When learners revise information several times, with gaps between each session, they forget it more slowly each time. This is known as spaced practice. In one typical experiment, two groups of students studied the same vocabulary for the same total amount of time. The first group studied in one long session, while the second group divided its time into three shorter sessions spread over a week. When both groups were tested a month later, the second group remembered almost twice as many words."
+   ],
+   [
+    "D",
+    "A second powerful technique is testing yourself. Many students see tests only as a way to measure what they know, but the act of trying to remember something actually makes the memory stronger. Researchers call this 'retrieval practice'. Instead of reading a chapter again, a student might close the book and write down everything they can remember, or answer practice questions on flashcards. This feels harder than rereading, and students often make mistakes, but those who test themselves usually perform better in the final exam. Interestingly, many students in surveys still say that rereading is the better method, even after they have done better with self-testing."
+   ],
+   [
+    "E",
+    "Where and how students study also matters. It is difficult to concentrate when a phone is close by, and some studies suggest that simply having a phone on the desk can reduce attention, even when it is not being used. Short breaks can help as well: many learners find that they focus better if they work for about 25 minutes and then rest for five. Sleep is also important, because the brain continues to process new information during the night. Students who stay up late before an exam may know more facts at midnight, but they often remember less the next morning."
+   ],
+   [
+    "F",
+    "Teachers can use these findings in the classroom. For example, short quizzes at the start of a lesson that cover material from previous weeks give students regular retrieval practice without much extra work. Some schools now give students study planners that show when to come back to each topic. Others teach study skills directly, so that pupils understand why some methods work better than others. Comprehension of the reasons seems to be important: students who know how memory works are more likely to change their habits."
+   ],
+   [
+    "G",
+    "None of these techniques is difficult or expensive, and they do not require special resources. However, they do require planning and patience. Spaced practice only works if students start revising weeks before an exam rather than days before, and self-testing can feel uncomfortable at first. The most successful learners, researchers say, are not always the cleverest students, but those who are consistent: they study a little and often, and they regularly check what they really know."
+   ]
+  ],
+  "glossary": [
+   [
+    "retrieval practice",
+    "trying to recall information from memory in order to learn it"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "matchinfo",
+    "start": 1,
+    "instructions": "The reading passage has seven paragraphs, A–G. Which paragraph contains the following information? NB You may use any letter more than once.",
+    "items": [
+     {
+      "q": "an example of how teachers can include memory practice in ordinary lessons",
+      "a": "F",
+      "why": "F 段：short quizzes at the start of a lesson … give students regular retrieval practice without much extra work（課堂開頭的小測驗）。"
+     },
+     {
+      "q": "a description of how quickly people lose new information",
+      "a": "B",
+      "why": "B 段：most forgetting happened very quickly … after just one day, he had lost more than half（遺忘的速度）。"
+     },
+     {
+      "q": "a comparison of two groups who spent the same amount of time studying",
+      "a": "C",
+      "why": "C 段：two groups of students studied the same vocabulary for the same total amount of time。"
+     },
+     {
+      "q": "a reason why staying awake late before a test may not help",
+      "a": "E",
+      "why": "E 段：Students who stay up late before an exam … often remember less the next morning；stay up late ＝ staying awake late。"
+     }
+    ]
+   },
+   {
+    "type": "tfng",
+    "start": 5,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "Most students who reread their notes realise that this method is not very effective.",
+      "a": "FALSE",
+      "why": "A 段：They feel that they know the material well，且這些習慣 much less effective than students believe，表示學生並沒有意識到，與題目相反。"
+     },
+     {
+      "q": "The German researcher forgot information more slowly after the first day.",
+      "a": "TRUE",
+      "why": "B 段：After that, the rate of forgetting slowed down（第一天之後遺忘速度變慢）。"
+     },
+     {
+      "q": "Students usually find self-testing easier than reading their notes again.",
+      "a": "FALSE",
+      "why": "D 段：This feels harder than rereading，和題目的 easier 相反。"
+     },
+     {
+      "q": "Retrieval practice works better for science subjects than for languages.",
+      "a": "NOT GIVEN",
+      "why": "D 段只說自我測驗通常讓期末考表現較好，完全沒有比較不同科目。"
+     },
+     {
+      "q": "Students who understand how memory works are more likely to change the way they study.",
+      "a": "TRUE",
+      "why": "F 段：students who know how memory works are more likely to change their habits；change their habits ＝ change the way they study。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 10,
+    "title": "Tips for better studying",
+    "limit": "ONE WORD ONLY",
+    "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+    "items": [
+     {
+      "q": "Many learners focus better if they work for about 25 minutes and then ______ for five minutes.",
+      "a": [
+       "rest"
+      ],
+      "why": "E 段：work for about 25 minutes and then rest for five。"
+     },
+     {
+      "q": "The brain keeps processing new information during the ______.",
+      "a": [
+       "night"
+      ],
+      "why": "E 段：the brain continues to process new information during the night；continues ＝ keeps。"
+     },
+     {
+      "q": "Short ______ at the beginning of lessons give students regular practice.",
+      "a": [
+       "quizzes"
+      ],
+      "why": "F 段：short quizzes at the start of a lesson；start ＝ beginning。"
+     },
+     {
+      "q": "Spaced practice is only effective if students start revising ______ before an exam.",
+      "a": [
+       "weeks"
+      ],
+      "why": "G 段：start revising weeks before an exam rather than days before。注意不是 days。"
+     }
+    ]
+   }
+  ]
+ }
+}
