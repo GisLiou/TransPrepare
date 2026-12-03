@@ -1,0 +1,66 @@
+{
+ "n": 5,
+ "date": "2026-12-05",
+ "week": 1,
+ "band": 5,
+ "theme": { "en": "Education", "zh": "教育" },
+ "plan": [{ "id": "v" }, { "id": "w", "part": 2 }, { "id": "s" }],
+ "title": "Skills for Real Life",
+ "zh": "學校該教生活技能嗎",
+ "words": [
+  ["practical", "實用的；實際的", "connected with real situations and actions rather than ideas or theory", "practical skills", "Cooking and first aid are practical skills that everyone needs.", "useful"],
+  ["essential", "必要的；不可或缺的", "completely necessary; extremely important", "essential for", "Knowing how to manage money is essential for young adults.", "vital"],
+  ["budget", "預算；編列預算", "a plan of how much money you will spend and save", "plan a budget", "Students learnt how to plan a monthly budget in their maths lessons.", "spending plan"],
+  ["equip", "使具備（能力）；裝備", "to give someone the skills or knowledge they need for a particular task", "equip someone with", "A good education should equip young people with skills for adult life.", "prepare"],
+  ["independent", "獨立的；自主的", "able to look after yourself without needing help from other people", "become independent", "Teenagers who can cook and clean become independent more quickly.", "self-reliant"],
+  ["priority", "優先事項", "something that is more important than other things and must be dealt with first", "a top priority", "For most schools, exam results are still the top priority.", "main concern"],
+  ["emphasise", "強調；重視", "to show that something is especially important", "emphasise the importance of", "Teachers often emphasise the importance of good exam grades.", "stress"],
+  ["valuable", "寶貴的；有價值的", "very useful or important", "valuable experience", "Part-time jobs give students valuable experience of the real world.", "worthwhile"]
+ ],
+ "pron": ["emphasise", "equip"],
+ "pronTips": {
+  "emphasise": "重音在第一音節：EM-pha-sise，ph 唸 /f/，中間的 a 是輕的 /ə/，不要唸成 em-PHA-sise",
+  "equip": "重音在第二音節：e-QUIP，開頭 e 唸 /ɪ/，qu 唸 /kw/，結尾 p 要輕輕收音"
+ },
+ "writing": {
+  "task": 2,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>equip … with</b>.",
+    "quote": "Schools should give students the skills they need for adult life.",
+    "must": ["equip\\w* (students|them|young people) with"],
+    "model": "Schools should equip students with the skills they need for adult life.",
+    "tip": "give someone skills 很口語，改成 equip someone with skills 更正式，Task 2 談教育目的時很好用。"
+   },
+   {
+    "kind": "Combine · 讓步句",
+    "prompt": "Join the two sentences starting with <b>Although</b>.",
+    "quote": "Academic subjects are important. Practical skills are also essential.",
+    "must": ["^although", ","],
+    "model": "Although academic subjects are important, practical skills are also essential.",
+    "tip": "Although 子句放句首時，後面要加逗號，而且主要子句前不能再加 but。這是表達「部分同意」最基本的句型。"
+   }
+  ],
+  "prompt": "Some people think that schools should teach practical life skills, such as cooking and managing money, rather than focusing only on academic subjects. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "model": "In many countries, schools spend most of their time on academic subjects such as mathematics, science and languages. Some people argue that students should also learn practical life skills, for example how to cook or how to manage money. I largely agree with this view, although I do not believe that academic subjects should become less important.\n\nThe main reason for teaching life skills is that many young people leave school without knowing how to look after themselves. A university student who cannot cook may spend too much money on fast food, and someone who has never planned a budget can easily fall into debt. If schools offered short, practical courses in these areas, students would become independent more quickly and make fewer expensive mistakes. These skills are also valuable for everyone, whatever job they do in the future.\n\nIn addition, practical lessons can make academic subjects more meaningful. When teenagers use percentages to compare bank accounts or calculate the cost of a meal, they can see why mathematics matters in real life. In this way, life skills do not have to replace academic learning; they can support it.\n\nHowever, academic subjects should remain the top priority. Exams in mathematics, science and languages open the door to further education and well-paid careers, and parents can also teach some everyday skills at home. For this reason, schools should not reduce academic lessons too much, but simply add a few hours of life skills to the timetable.\n\nIn conclusion, I agree that schools should equip students with essential practical skills, as long as they continue to emphasise strong academic knowledge as well."
+ },
+ "speaking": {
+  "p1": [
+   { "topic": "cooking", "qs": ["Do you like cooking?", "Who usually cooks in your family?", "Did you learn to cook when you were a child?"] },
+   { "topic": "money and shopping", "qs": ["Do you usually plan how you spend your money?", "Do you prefer shopping online or in shops?", "Is it easy for young people to save money in your country?"] }
+  ],
+  "cue": {
+   "title": "Describe a lesson at school that was useful in your daily life.",
+   "points": ["what the lesson was about", "who taught it", "what you did in the lesson"],
+   "end": "and explain why it has been useful in your daily life.",
+   "followup": "Do you think other students found it useful too?"
+  },
+  "p3": [
+   ["Should schools teach students how to manage money?", "Yes — many young people get into debt; learning to plan a budget early helps them become independent."],
+   ["Is it the job of parents or teachers to teach everyday skills like cooking?", "Mainly parents, because they can teach at home; but not all parents have the time or skills, so schools can help."],
+   ["Why do many schools focus mostly on exam results?", "Exam results are easy to measure and important for university places; schools are also judged by them."],
+   ["What practical skills will young people need most in the future?", "Digital skills, managing personal finances, and communicating well with others; cooking and health will still matter."]
+  ]
+ }
+}

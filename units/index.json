@@ -105,5 +105,30 @@
     "id": "r"
    }
   ]
+ },
+ {
+  "n": 5,
+  "date": "2026-12-05",
+  "week": 1,
+  "theme": {
+   "en": "Education",
+   "zh": "教育"
+  },
+  "title": "Skills for Real Life",
+  "zh": "學校該教生活技能嗎",
+  "band": 5,
+  "file": "unit-0005.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "w",
+    "part": 2
+   },
+   {
+    "id": "s"
+   }
+  ]
  }
 ]
