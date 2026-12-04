@@ -130,5 +130,30 @@
     "id": "s"
    }
   ]
+ },
+ {
+  "n": 6,
+  "date": "2026-12-06",
+  "week": 1,
+  "theme": {
+   "en": "Education",
+   "zh": "教育"
+  },
+  "title": "Online or In Person?",
+  "zh": "線上學習還是實體上課",
+  "band": 5,
+  "file": "unit-0006.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 3
+   },
+   {
+    "id": "r"
+   }
+  ]
  }
 ]

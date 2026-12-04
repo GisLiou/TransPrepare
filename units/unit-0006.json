@@ -1,0 +1,479 @@
+{
+ "n": 6,
+ "date": "2026-12-06",
+ "week": 1,
+ "band": 5,
+ "theme": {
+  "en": "Education",
+  "zh": "教育"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 3
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "title": "Online or In Person?",
+ "zh": "線上學習還是實體上課",
+ "words": [
+  [
+   "interact",
+   "互動；交流",
+   "to communicate with and react to other people",
+   "interact with classmates",
+   "Online students can interact with classmates in discussion forums.",
+   "communicate"
+  ],
+  [
+   "convenient",
+   "方便的",
+   "easy to use or suitable for your plans",
+   "a convenient time",
+   "Recorded lectures are convenient for students with part-time jobs.",
+   "handy"
+  ],
+  [
+   "isolated",
+   "孤立的；孤單的",
+   "feeling alone and without contact with other people",
+   "feel isolated",
+   "Some online learners feel isolated because they study alone.",
+   "lonely"
+  ],
+  [
+   "collaborate",
+   "合作",
+   "to work together with other people to achieve something",
+   "collaborate on a project",
+   "Students collaborate on projects during class time.",
+   "cooperate"
+  ],
+  [
+   "feedback",
+   "回饋；意見",
+   "comments about how well someone has done something",
+   "give feedback on",
+   "Quick feedback helps students to keep going.",
+   "comments"
+  ],
+  [
+   "deadline",
+   "截止期限",
+   "a time or day by which something must be done",
+   "meet a deadline",
+   "Clear weekly deadlines stop students leaving work until it is too late.",
+   "due date"
+  ],
+  [
+   "survey",
+   "調查；問卷調查",
+   "a set of questions that you ask many people to find out their opinions",
+   "carry out a survey",
+   "The students carried out a survey of first-year students.",
+   "questionnaire"
+  ],
+  [
+   "enhance",
+   "提升；增強",
+   "to improve the quality or value of something",
+   "enhance learning",
+   "Online tools can enhance learning, but they cannot replace teachers.",
+   "improve"
+  ]
+ ],
+ "pron": [
+  "collaborate",
+  "isolated"
+ ],
+ "pronTips": {
+  "collaborate": "重音在第二音節：co-LAB-o-rate，結尾 -rate 唸 /reɪt/",
+  "isolated": "重音在第一音節：I-so-lat-ed，開頭唸 /ˈaɪ/（像 eye），不是 /ɪ/"
+ },
+ "reading": {
+  "title": "Learning Online: Promise and Problems",
+  "paras": [
+   [
+    "A",
+    "Twenty years ago, most people who wanted to study had to travel to a school, college or university. Today, millions of learners study online, often from their own homes. Some take short free courses for personal interest, while others complete full degrees without ever visiting a campus. The number of online learners grew quickly in the early 2010s, and it increased again in 2020, when many schools and universities around the world closed their buildings for several months. Since then, online learning has become a normal part of education for many people. But is it as effective as learning in a classroom?"
+   ],
+   [
+    "B",
+    "The most obvious advantage of online learning is that it is convenient. Learners can watch lectures at any time of day, so they can study around their jobs or family responsibilities. They can also pause a video and go back to listen to a difficult explanation again, which is not possible in a live lecture. In addition, online courses are often cheaper, because students do not have to pay for travel or accommodation. For people who live far from a city, or who have a disability that makes travel difficult, these courses may be the only way to get a qualification."
+   ],
+   [
+    "C",
+    "However, many people who start an online course never finish it. Free online courses, which anyone can join with just an email address, have especially low completion rates. In several large studies, fewer than one in ten learners who signed up for a free course reached the end. Some researchers argue that these figures are misleading, because many people join a course only to watch a few videos and never plan to complete it. Even so, completion rates for paid online courses are also lower than for similar courses taught face to face."
+   ],
+   [
+    "D",
+    "One reason for this is that online learners can feel isolated. In a classroom, students meet their classmates every week and can chat before and after lessons. These small conversations help them to feel part of a group, and they make it easier to ask for help. Online, students often study alone at a computer. If they do not understand something, they may simply stop instead of asking a question. A survey of online students at one university found that loneliness was the second most common reason for leaving a course, after a lack of time."
+   ],
+   [
+    "E",
+    "Good course design can reduce these problems. Successful online teachers give students regular chances to interact, for example through live video seminars or discussion forums where learners answer each other's questions. They also set clear weekly deadlines, because learners who can study 'whenever they like' often leave work until it is too late. Quick feedback is important, too. When students receive comments on their work within a few days, they are more likely to keep going than when they have to wait several weeks."
+   ],
+   [
+    "F",
+    "Many colleges now use a mixture of the two approaches, which is known as blended learning. In a typical blended course, students watch short recorded lectures at home and then come to class to discuss the ideas, solve problems and collaborate on projects. In this way, face-to-face time is used for activities that really need a teacher and other students. A number of studies have found that students on blended courses achieve slightly higher marks than those on courses that are taught only online or only in a classroom."
+   ],
+   [
+    "G",
+    "Technology will continue to change the way people learn. Some experts believe that artificial intelligence will soon give every online learner a personal tutor that can answer questions at any hour. Others are less sure. They point out that education is not only about information. It is also about motivation, friendship and the feeling of belonging to a community. For this reason, most educators agree that online tools can enhance learning, but they cannot completely replace the human side of education."
+   ]
+  ],
+  "glossary": [
+   [
+    "completion rate",
+    "the percentage of people who start a course and finish it"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "headings",
+    "start": 1,
+    "instructions": "The reading passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below. Write the correct number, i–viii.",
+    "headings": [
+     "Ways to keep online students involved",
+     "Differences between countries",
+     "Many learners do not finish",
+     "Combining two ways of learning",
+     "Why online courses cost more",
+     "Flexibility and lower costs",
+     "The problem of studying alone",
+     "Choosing the right equipment for online study"
+    ],
+    "items": [
+     {
+      "para": "B",
+      "a": "vi",
+      "why": "B 段：it is convenient（隨時可看＝flexibility）＋ online courses are often cheaper（lower costs）。v「線上課比較貴」剛好相反。"
+     },
+     {
+      "para": "C",
+      "a": "iii",
+      "why": "C 段：many people who start an online course never finish it；fewer than one in ten … reached the end。"
+     },
+     {
+      "para": "D",
+      "a": "vii",
+      "why": "D 段：online learners can feel isolated … study alone at a computer；isolated／alone ＝ studying alone 的問題。"
+     },
+     {
+      "para": "E",
+      "a": "i",
+      "why": "E 段：課程設計的方法——interact、weekly deadlines、quick feedback，都是讓學生持續參與（keep going）的做法。"
+     },
+     {
+      "para": "F",
+      "a": "iv",
+      "why": "F 段：a mixture of the two approaches … blended learning；mixture ＝ combining，two approaches ＝ two ways of learning。"
+     }
+    ]
+   },
+   {
+    "type": "tfng",
+    "start": 6,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "Online learners can listen to a difficult part of a lecture more than once.",
+      "a": "TRUE",
+      "why": "B 段：pause a video and go back to listen to a difficult explanation again；again ＝ more than once。"
+     },
+     {
+      "q": "More than half of the people who join free online courses complete them.",
+      "a": "FALSE",
+      "why": "C 段：fewer than one in ten learners who signed up for a free course reached the end（不到十分之一），與「超過一半」相反。"
+     },
+     {
+      "q": "Lack of time was the most common reason students gave for leaving an online course.",
+      "a": "TRUE",
+      "why": "D 段：loneliness was the second most common reason … after a lack of time，表示 lack of time 排第一。"
+     },
+     {
+      "q": "Students on blended courses usually spend more hours studying than other students.",
+      "a": "NOT GIVEN",
+      "why": "F 段只說混成課程學生的成績稍高（slightly higher marks），完全沒提讀書時數。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 10,
+    "title": "How to design a good online course",
+    "limit": "NO MORE THAN TWO WORDS",
+    "instructions": "Complete the notes below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+    "items": [
+     {
+      "q": "Give students regular chances to interact, e.g. in live video seminars or ______ where they answer each other's questions.",
+      "a": [
+       "discussion forums"
+      ],
+      "why": "E 段：live video seminars or discussion forums where learners answer each other's questions。"
+     },
+     {
+      "q": "Set clear weekly ______ so that learners do not leave work too late.",
+      "a": [
+       "deadlines"
+      ],
+      "why": "E 段：They also set clear weekly deadlines, because learners … often leave work until it is too late。"
+     },
+     {
+      "q": "Give quick ______ on students' work.",
+      "a": [
+       "feedback"
+      ],
+      "why": "E 段：Quick feedback is important, too；comments on their work 是同義說法。"
+     },
+     {
+      "q": "On blended courses, students watch short ______ at home before class.",
+      "a": [
+       "recorded lectures"
+      ],
+      "why": "F 段：students watch short recorded lectures at home and then come to class。"
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "part": 3,
+  "title": "A student project on recorded lectures",
+  "zh": "學生專題：錄影課程的使用情形",
+  "intro": "You will hear two first-year students, Maya and Tom, talking to their tutor about a survey they carried out on how students use recorded lectures.",
+  "roles": [
+   "Tutor",
+   "Maya",
+   "Tom"
+  ],
+  "script": [
+   [
+    0,
+    "Hello, Maya. Hello, Tom. Come in and sit down. So, you've finished the survey for your project on recorded lectures. How did it go?"
+   ],
+   [
+    1,
+    "Quite well, I think. We wanted to find out how first-year students use the recorded lectures that the university puts online."
+   ],
+   [
+    0,
+    "Good. And remind me, why did you choose that topic? I think I suggested it at our first meeting, didn't I?"
+   ],
+   [
+    2,
+    "You did mention it, but we'd already decided by then. It was really Maya's idea. She noticed that a lot of people on our course had stopped coming to the nine o'clock lectures, and we wondered what they were doing instead."
+   ],
+   [
+    0,
+    "I see. And how did you collect your data?"
+   ],
+   [
+    1,
+    "Well, we started by interviewing people in the library, but it was much too slow. We only managed to talk to four people in a whole afternoon."
+   ],
+   [
+    2,
+    "Then I suggested handing out paper forms at the end of lectures. But of course, the students we really wanted to ask weren't at the lectures! So in the end we put an online questionnaire on the course website."
+   ],
+   [
+    0,
+    "That makes sense. So, what was your main finding? Why are students watching the recordings instead of coming to the lectures?"
+   ],
+   [
+    1,
+    "We expected the main reason to be work, because lots of students have part-time jobs. And about a quarter of them did say that."
+   ],
+   [
+    2,
+    "But the biggest group, nearly half, said they watch the recordings because they can play them at a faster speed. They feel it saves them time."
+   ],
+   [
+    0,
+    "Not the early start? I'd have guessed nine o'clock was the problem."
+   ],
+   [
+    1,
+    "Only a few people mentioned that, actually. It was much less important than we thought."
+   ],
+   [
+    0,
+    "That's interesting. Personally, I don't mind students watching at a faster speed when they revise, because they already know the material. But when it's a completely new topic, I think they miss too much. The ideas need time to sink in."
+   ],
+   [
+    2,
+    "That's a fair point. Now, when we looked back at our survey, we thought there was one problem. Question seven was a bit unclear, and some people didn't understand it."
+   ],
+   [
+    1,
+    "Hmm, I'm not sure that was a big problem, Tom. Only a couple of people complained about it. The real issue, I think, is that we only got sixty-two replies, and they were all from our own course."
+   ],
+   [
+    2,
+    "Yes, you're right. That's not really enough to say anything about all first-year students."
+   ],
+   [
+    0,
+    "Good, it's important to mention that in your report. Now, you also asked about the other online resources on the course website. What did people say?"
+   ],
+   [
+    1,
+    "Well, first the lecture slides. Nobody said they were too long or too difficult. The main complaint was that they're hard to find, because they're in a different folder from the recordings."
+   ],
+   [
+    2,
+    "Then the weekly online quizzes. I thought people would say they were boring, but actually most students liked them. They said the quizzes are useful because they show whether you've really understood the lecture."
+   ],
+   [
+    0,
+    "I'm glad to hear that. And the discussion forum? We hoped students would use it to interact and help each other."
+   ],
+   [
+    2,
+    "I'm afraid hardly anyone posts on it. Most people said they'd only looked at it once or twice all term."
+   ],
+   [
+    1,
+    "The reading lists got a lot of comments. People said they're far too long. There are about forty books on each list, and students don't know where to start."
+   ],
+   [
+    0,
+    "That's useful feedback. I'll pass it on. And finally, the live online seminars?"
+   ],
+   [
+    2,
+    "There were a few problems with the sound in the first week, but that was fixed quickly. What people really liked was seeing their classmates every week. Several students said the seminars made them feel less isolated, especially the ones who live at home and don't come onto the campus much."
+   ],
+   [
+    0,
+    "That's a convenient place to stop. Your deadline for the report is the twelfth, so I suggest you collaborate on the discussion section first, and send me a draft next week."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "mcq",
+    "start": 1,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "Why did Maya and Tom choose the topic of recorded lectures?",
+      "opts": [
+       "Their tutor suggested it.",
+       "They had noticed classmates missing lectures.",
+       "They had read a previous study on it."
+      ],
+      "a": "They had noticed classmates missing lectures.",
+      "why": "導師說是他建議的，但 Tom 說 we'd already decided by then，真正原因是 Maya 發現很多人不來九點的課。"
+     },
+     {
+      "q": "How did the students finally collect their data?",
+      "opts": [
+       "by interviewing students in the library",
+       "by handing out paper forms in lectures",
+       "by using an online questionnaire"
+      ],
+      "a": "by using an online questionnaire",
+      "why": "圖書館訪談太慢、紙本問卷發不到沒來上課的人，so in the end we put an online questionnaire on the course website。"
+     },
+     {
+      "q": "What was the most common reason students gave for watching recorded lectures?",
+      "opts": [
+       "They have part-time jobs.",
+       "The lectures start too early.",
+       "They can watch at a faster speed."
+      ],
+      "a": "They can watch at a faster speed.",
+      "why": "打工只有約四分之一；the biggest group, nearly half … play them at a faster speed；早課 only a few people mentioned。"
+     },
+     {
+      "q": "What is the tutor's opinion about watching lectures at a faster speed?",
+      "opts": [
+       "It is acceptable for revision but not for new topics.",
+       "It always makes students understand less.",
+       "It is a good way for students to save time."
+      ],
+      "a": "It is acceptable for revision but not for new topics.",
+      "why": "I don't mind … when they revise … But when it's a completely new topic, I think they miss too much。"
+     },
+     {
+      "q": "What problem with their survey do Maya and Tom agree on?",
+      "opts": [
+       "Some of the questions were unclear.",
+       "The number of replies was too small.",
+       "The survey was open for too short a time."
+      ],
+      "a": "The number of replies was too small.",
+      "why": "Tom 先提第七題不清楚，Maya 不同意（not a big problem），認為真正問題是只有 62 份回覆；Tom 回 Yes, you're right。"
+     }
+    ]
+   },
+   {
+    "type": "matching",
+    "start": 6,
+    "instructions": "What did students in the survey say about each of the following online resources? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 6–10.",
+    "options": [
+     [
+      "A",
+      "too long"
+     ],
+     [
+      "B",
+      "useful for checking understanding"
+     ],
+     [
+      "C",
+      "hard to find"
+     ],
+     [
+      "D",
+      "rarely used"
+     ],
+     [
+      "E",
+      "better than the printed version"
+     ],
+     [
+      "F",
+      "helps students feel less alone"
+     ],
+     [
+      "G",
+      "often has technical problems"
+     ]
+    ],
+    "items": [
+     {
+      "q": "lecture slides",
+      "a": "C",
+      "why": "Nobody said they were too long … The main complaint was that they're hard to find。"
+     },
+     {
+      "q": "weekly online quizzes",
+      "a": "B",
+      "why": "they show whether you've really understood the lecture。"
+     },
+     {
+      "q": "discussion forum",
+      "a": "D",
+      "why": "hardly anyone posts on it … only looked at it once or twice。"
+     },
+     {
+      "q": "reading lists",
+      "a": "A",
+      "why": "they're far too long … about forty books on each list。"
+     },
+     {
+      "q": "live online seminars",
+      "a": "F",
+      "why": "音訊問題只在第一週且很快修好（不是 G）；made them feel less isolated ＝ less alone。"
+     }
+    ]
+   }
+  ]
+ }
+}
