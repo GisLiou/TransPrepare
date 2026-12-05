@@ -1,0 +1,314 @@
+{
+ "n": 7,
+ "date": "2026-12-07",
+ "week": 1,
+ "band": 5,
+ "theme": {
+  "en": "Education",
+  "zh": "教育"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 4
+  },
+  {
+   "id": "w",
+   "part": 1
+  }
+ ],
+ "title": "Reading for Pleasure",
+ "zh": "為樂趣而閱讀",
+ "words": [
+  [
+   "habit",
+   "習慣",
+   "something that you do often and regularly, often without thinking about it",
+   "form a habit",
+   "Reading every evening soon became a habit for her.",
+   "routine"
+  ],
+  [
+   "imagination",
+   "想像力",
+   "the ability to form pictures or ideas in your mind",
+   "develop your imagination",
+   "Stories help children to develop their imagination.",
+   "creativity"
+  ],
+  [
+   "encourage",
+   "鼓勵；促使",
+   "to make someone more likely to do something",
+   "encourage someone to do something",
+   "Parents can encourage children to read by reading with them.",
+   "inspire"
+  ],
+  [
+   "fluent",
+   "流利的；熟練的",
+   "able to read, speak or write easily and well",
+   "a fluent reader",
+   "Regular practice helps children to become fluent readers.",
+   "confident"
+  ],
+  [
+   "access",
+   "使用（取得）的機會",
+   "the opportunity or right to use something",
+   "have access to",
+   "A library card gives children access to thousands of books.",
+   "opportunity to use"
+  ],
+  [
+   "significant",
+   "顯著的；重大的",
+   "large or important enough to have an effect",
+   "a significant difference",
+   "Just ten minutes of reading a day can make a significant difference.",
+   "considerable"
+  ],
+  [
+   "steady",
+   "穩定的；平穩的",
+   "happening gradually and regularly, without big changes",
+   "a steady decline",
+   "There was a steady decline in the time children spent reading.",
+   "gradual"
+  ],
+  [
+   "estimate",
+   "估計",
+   "to guess a number or amount using the information you have",
+   "estimate that",
+   "Teachers estimate that some pupils lose two months of progress over the summer.",
+   "roughly calculate"
+  ]
+ ],
+ "pron": [
+  "imagination",
+  "estimate"
+ ],
+ "pronTips": {
+  "imagination": "重音在第四音節：i-ma-gi-NA-tion，-tion 唸 /ʃən/，開頭 i 是輕的 /ɪ/",
+  "estimate": "當動詞時重音在第一音節：ES-ti-mate，結尾唸 /meɪt/；當名詞時結尾弱化成 /mət/"
+ },
+ "listening": {
+  "part": 4,
+  "title": "A lecture on reading for pleasure",
+  "zh": "講座：為樂趣而閱讀",
+  "intro": "You will hear part of a lecture on child development about children reading for pleasure.",
+  "roles": [
+   "Lecturer"
+  ],
+  "script": [
+   [
+    0,
+    "Good morning, everyone. In today's lecture, which is part of our course on child development, I'm going to talk about reading for pleasure. By that, I mean reading that children choose to do because they enjoy it, not because a teacher has told them to. I'll look at what research tells us about its benefits, why it seems to be becoming less common, and what parents and schools can do to encourage it."
+   ],
+   [
+    0,
+    "Let's start with the benefits. Many people assume that the main advantage of reading for pleasure is better spelling. In fact, the largest effect that researchers have found is on vocabulary. One long study in the UK followed several thousand children from birth into adulthood. It found that children who read for pleasure at the ages of ten and sixteen made much more progress in vocabulary than those who rarely read. They also made more progress in maths, which surprised many people. The researchers' explanation was that strong readers are better at understanding new information on their own, so they can learn more in every subject."
+   ],
+   [
+    0,
+    "What is perhaps most important is that reading for pleasure seems to matter more than a child's family background. The same study found that the difference it made was actually larger than the difference made by having parents with a university education. So reading is something that can help children from all kinds of homes. Fiction also appears to help children to develop their imagination and empathy, that is, the ability to understand how other people feel, because readers spend time inside the minds of many different characters."
+   ],
+   [
+    0,
+    "Now, the bad news. Surveys in many countries show that children are reading less for fun than they used to. In one national survey, only about one in three children aged eight to eighteen said that they enjoyed reading very much or quite a lot. That was the lowest figure since the survey began. The drop is not the same at every age. It usually begins when children move to secondary school, at around the age of eleven, and it is steepest among teenagers. Researchers suggest several reasons. The most obvious is competition from phones and games, which offer quick entertainment. But time is also a problem, because older students simply have more homework. And some children say that reading at school has become a test rather than a pleasure, because every book is followed by questions and exercises."
+   ],
+   [
+    0,
+    "So what can be done? I'll start with parents. The first piece of advice is simple: read aloud to children, and don't stop when they learn to read by themselves. Many parents stop at around the age of seven, but children still enjoy listening to stories that are too difficult for them to read alone, and this is an easy way to build vocabulary. Second, children copy what they see. If parents read books, newspapers or anything else in front of their children, they act as a model, and reading becomes a normal habit in the home. Third, think about where books are kept. Most families keep children's books in the bedroom, but one project found that children read more when a small basket of books was left in the kitchen, where families spend a lot of time together and often wait for meals."
+   ],
+   [
+    0,
+    "Schools also have an important role, and the key word here is choice. Children who are allowed to choose their own books read for longer and enjoy it more than children who are always given a book by the teacher. Teachers sometimes worry that students will pick books that are too easy, but research suggests this is not a serious problem. Schools should also accept that comics and magazines count as real reading. A child who reads a football magazine every week is still practising reading, and may move on to longer texts later. Another idea that works well is to bring different age groups together. In some primary schools, older pupils act as reading partners for younger ones. They meet once a week, and both children benefit. The younger child gets support, and the older child becomes more confident and fluent."
+   ],
+   [
+    0,
+    "Finally, public libraries. Joining a library is free in most countries, and a library card gives children access to thousands of books that their families could never afford to buy. Many libraries also run a summer reading challenge, in which children aim to read six books during the school holidays and collect small rewards. This matters, because without regular practice, many children's reading levels fall over the long summer break. Teachers estimate that some pupils lose two or three months of progress. The challenge gives children a reason to keep up a steady reading habit, and even a small amount of daily reading can make a significant difference."
+   ],
+   [
+    0,
+    "In the next lecture, we'll move on to look at how children learn to write, and how reading and writing support each other."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "mcq",
+    "start": 1,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "According to the lecturer, reading for pleasure has the largest effect on children's",
+      "opts": [
+       "spelling.",
+       "vocabulary.",
+       "maths."
+      ],
+      "a": "vocabulary.",
+      "why": "Many people assume … better spelling. In fact, the largest effect … is on vocabulary。spelling 是一般人的誤解；maths 也有進步，但不是最大的影響。"
+     },
+     {
+      "q": "What did the UK study find about reading for pleasure?",
+      "opts": [
+       "It mattered more than having parents with a university education.",
+       "It mainly helped children from wealthy families.",
+       "It was less important than a child's family background."
+      ],
+      "a": "It mattered more than having parents with a university education.",
+      "why": "the difference it made was actually larger than the difference made by having parents with a university education；並說 can help children from all kinds of homes，所以 B、C 都錯。"
+     },
+     {
+      "q": "When does the fall in reading for pleasure usually begin?",
+      "opts": [
+       "when children first learn to read",
+       "when children start secondary school",
+       "when children reach the age of sixteen"
+      ],
+      "a": "when children start secondary school",
+      "why": "It usually begins when children move to secondary school, at around the age of eleven。sixteen 是前面研究提到的年齡，是干擾。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 4,
+    "limit": "ONE WORD ONLY",
+    "title": "Encouraging reading for pleasure",
+    "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+    "items": [
+     {
+      "q": "Parents: read ______ to children, even after they can read by themselves",
+      "a": [
+       "aloud"
+      ],
+      "why": "read aloud to children, and don't stop when they learn to read by themselves"
+     },
+     {
+      "q": "Parents who read in front of children act as a ______",
+      "a": [
+       "model"
+      ],
+      "why": "they act as a model"
+     },
+     {
+      "q": "A basket of books in the ______ helped children to read more",
+      "a": [
+       "kitchen"
+      ],
+      "why": "陷阱：多數家庭把書放在 bedroom，但研究發現放在 kitchen 時孩子讀得更多。"
+     },
+     {
+      "q": "Schools: the key idea is ______ – children should pick their own books",
+      "a": [
+       "choice"
+      ],
+      "why": "the key word here is choice"
+     },
+     {
+      "q": "Comics and ______ should be accepted as real reading",
+      "a": [
+       "magazines"
+      ],
+      "why": "comics and magazines count as real reading"
+     },
+     {
+      "q": "Older pupils act as reading ______ for younger ones",
+      "a": [
+       "partners"
+      ],
+      "why": "older pupils act as reading partners for younger ones"
+     },
+     {
+      "q": "Libraries: the summer reading ______ asks children to read six books",
+      "a": [
+       "challenge"
+      ],
+      "why": "run a summer reading challenge, in which children aim to read six books"
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task": 1,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子合併",
+    "prompt": "Combine the two sentences using <b>compared with</b>.",
+    "quote": "In 2010, children spent 32 minutes a day reading. They spent 15 minutes a day on social media.",
+    "must": [
+     "compared with"
+    ],
+    "model": "In 2010, children spent 32 minutes a day reading, compared with only 15 minutes on social media.",
+    "tip": "Task 1 常用 compared with 把兩個數字放進同一句比較，比寫兩個短句更自然。"
+   },
+   {
+    "kind": "Rewrite · 換動詞",
+    "prompt": "Rewrite the sentence using <b>overtook</b>.",
+    "quote": "By 2016, children spent more time on social media than on reading.",
+    "must": [
+     "overtook"
+    ],
+    "model": "Social media overtook reading between 2013 and 2016.",
+    "tip": "overtake（過去式 overtook，過去分詞 overtaken）＝超越，適合描述兩條線交叉的時間點。"
+   }
+  ],
+  "prompt": "The graph below shows the average number of minutes per day that children aged 8 to 16 in one country spent on three leisure activities between 2010 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "kind": "line",
+   "title": "Average time spent per day by children aged 8–16 on three activities, 2010–2025",
+   "unit": "minutes per day",
+   "labels": [
+    "2010",
+    "2013",
+    "2016",
+    "2019",
+    "2022",
+    "2025"
+   ],
+   "series": [
+    {
+     "name": "Reading for pleasure",
+     "values": [
+      32,
+      29,
+      26,
+      22,
+      20,
+      18
+     ]
+    },
+    {
+     "name": "Social media",
+     "values": [
+      15,
+      24,
+      35,
+      46,
+      58,
+      62
+     ]
+    },
+    {
+     "name": "Video games",
+     "values": [
+      25,
+      27,
+      30,
+      38,
+      40,
+      36
+     ]
+    }
+   ]
+  },
+  "model": "The line graph shows how many minutes per day children aged 8 to 16 in one country spent on three leisure activities, namely reading for pleasure, using social media and playing video games, between 2010 and 2025.\n\nOverall, the time spent on social media rose dramatically, and by the end of the period it was by far the most common of the three activities. In contrast, reading for pleasure saw a steady decline, falling from first place in 2010 to last place in 2025.\n\nIn 2010, children spent an average of 32 minutes a day reading, compared with 25 minutes playing video games and only 15 minutes on social media. Over the following fifteen years, the figure for reading fell in every year shown, reaching just 18 minutes in 2025, a little over half of the original figure.\n\nSocial media use, on the other hand, increased significantly. It overtook both reading and video games in 2016, when it reached 35 minutes, and continued to climb to 62 minutes in 2025, more than four times the 2010 level. Time spent on video games rose more gradually, from 25 minutes to a peak of 40 minutes in 2022, before dropping slightly to 36 minutes in the final year."
+ }
+}

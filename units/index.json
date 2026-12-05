@@ -155,5 +155,31 @@
     "id": "r"
    }
   ]
+ },
+ {
+  "n": 7,
+  "date": "2026-12-07",
+  "week": 1,
+  "theme": {
+   "en": "Education",
+   "zh": "教育"
+  },
+  "title": "Reading for Pleasure",
+  "zh": "為樂趣而閱讀",
+  "band": 5,
+  "file": "unit-0007.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 4
+   },
+   {
+    "id": "w",
+    "part": 1
+   }
+  ]
  }
 ]
