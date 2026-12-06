@@ -181,5 +181,30 @@
     "part": 1
    }
   ]
+ },
+ {
+  "n": 8,
+  "date": "2026-12-08",
+  "week": 1,
+  "theme": {
+   "en": "Education",
+   "zh": "教育"
+  },
+  "title": "Exams or Coursework?",
+  "zh": "期末考試還是平時作業",
+  "band": 5,
+  "file": "unit-0008.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "w",
+    "part": 2
+   },
+   {
+    "id": "s"
+   }
+  ]
  }
 ]

@@ -1,0 +1,173 @@
+{
+ "n": 8,
+ "date": "2026-12-08",
+ "week": 1,
+ "band": 5,
+ "theme": {
+  "en": "Education",
+  "zh": "教育"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "w",
+   "part": 2
+  },
+  {
+   "id": "s"
+  }
+ ],
+ "title": "Exams or Coursework?",
+ "zh": "期末考試還是平時作業",
+ "words": [
+  [
+   "pressure",
+   "壓力",
+   "a feeling of stress caused by the need to do something well",
+   "under pressure",
+   "Many students feel under a lot of pressure before final exams.",
+   "stress"
+  ],
+  [
+   "memorise",
+   "背誦；記住",
+   "to learn something so that you can remember it exactly",
+   "memorise facts",
+   "Some students memorise facts the night before a test and forget them a week later.",
+   "learn by heart"
+  ],
+  [
+   "reliable",
+   "可靠的；可信的",
+   "able to be trusted to give the correct result",
+   "a reliable way",
+   "A single exam is not always a reliable way to measure a student's ability.",
+   "dependable"
+  ],
+  [
+   "perform",
+   "表現；做（事）",
+   "to do something, especially to show how well you can do it",
+   "perform well",
+   "She performed well in class but badly in the final exam.",
+   "do well"
+  ],
+  [
+   "continuous",
+   "持續不斷的",
+   "happening without stopping over a period of time",
+   "continuous assessment",
+   "Continuous assessment means students are marked throughout the year, not only at the end.",
+   "ongoing"
+  ],
+  [
+   "assignment",
+   "作業；指定任務",
+   "a piece of work given to a student as part of a course",
+   "complete an assignment",
+   "Every month, students have to complete a written assignment for their history class.",
+   "piece of coursework"
+  ],
+  [
+   "fair",
+   "公平的",
+   "treating people equally and in a reasonable way",
+   "a fair system",
+   "Teachers want a fair system in which every student has the same chance.",
+   "just"
+  ],
+  [
+   "achievement",
+   "成就；成績",
+   "something good that you have done through effort or skill",
+   "academic achievement",
+   "Academic achievement is usually measured by test scores.",
+   "accomplishment"
+  ]
+ ],
+ "pron": [
+  "memorise",
+  "achievement"
+ ],
+ "pronTips": {
+  "memorise": "重音在第一音節：MEM-o-rise，中間 o 是輕的 /ə/，結尾 -ise 唸 /aɪz/，不要唸成 me-MO-rise",
+  "achievement": "重音在第二音節：a-CHIEVE-ment，開頭 a 是輕的 /ə/，ch 唸 /tʃ/，ie 是長音 /iː/，v 要咬唇"
+ },
+ "writing": {
+  "task": 2,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>under pressure</b>.",
+    "quote": "Many students feel very stressed when they take final exams.",
+    "must": [
+     "under (a lot of |great |huge |heavy )?pressure"
+    ],
+    "model": "Many students feel under a lot of pressure when they take final exams.",
+    "tip": "feel stressed 很口語；feel under pressure／be under pressure 更自然，Task 2 談考試壓力時常用。"
+   },
+   {
+    "kind": "Combine · 對比句",
+    "prompt": "Join the two sentences using <b>whereas</b>.",
+    "quote": "Exams test what students know on one day. Coursework shows their progress over a whole year.",
+    "must": [
+     "whereas"
+    ],
+    "model": "Exams test what students know on one day, whereas coursework shows their progress over a whole year.",
+    "tip": "whereas 用來對比兩件事，前面通常加逗號。Discuss both views 題型比較兩方看法時很好用。"
+   }
+  ],
+  "prompt": "Some people believe that students should be assessed mainly through final examinations, while others think that continuous assessment, such as coursework and assignments, is a better way to judge their ability. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "model": "In most education systems, students are judged on their performance in a final examination at the end of the course. However, some people argue that coursework and assignments completed during the year are a better measure of ability. This essay will discuss both views before explaining why I believe a mixture of the two is the best approach.\n\nOn the one hand, final exams have clear advantages. Every student answers the same questions in the same amount of time, so the system is fair and difficult to cheat. Exams are also a reliable way for universities and employers to compare large numbers of students. In addition, preparing for an exam teaches young people to work under pressure, which is a useful skill in many jobs.\n\nOn the other hand, supporters of continuous assessment point out that a single exam may not show what a student can really do. Some students feel so much pressure that they perform badly on the day, even though they understand the subject well. Others simply memorise facts the night before and forget them soon afterwards. When students complete assignments throughout the year, teachers can see their progress, and students learn to research, plan and write more carefully.\n\nIn my opinion, both methods are useful, so schools should combine them. For example, coursework could count for forty per cent of the final mark and an exam for the remaining sixty per cent. This would reduce stress, reward students who work steadily, and still give a clear picture of each student's achievement.\n\nIn conclusion, although final exams are fair and easy to compare, continuous assessment gives a more complete view of learning. A balanced system that uses both is the most effective way to judge students' ability."
+ },
+ "speaking": {
+  "p1": [
+   {
+    "topic": "tests and exams",
+    "qs": [
+     "Did you have a lot of tests when you were at school?",
+     "How do you usually prepare for an important test?",
+     "Do you feel nervous before exams?"
+    ]
+   },
+   {
+    "topic": "remembering things",
+    "qs": [
+     "Are you good at remembering things?",
+     "What do you do to help you remember important dates?",
+     "Is it easier for you to remember names or faces?"
+    ]
+   }
+  ],
+  "cue": {
+   "title": "Describe a time when you prepared for an important test or exam.",
+   "points": [
+    "what the test or exam was",
+    "when you took it",
+    "how you prepared for it"
+   ],
+   "end": "and explain how you felt about the result.",
+   "followup": "Would you prepare in the same way if you took it again?"
+  },
+  "p3": [
+   [
+    "Why do some students feel so much pressure before exams?",
+    "Exam results can decide university places and jobs, and families often have high expectations."
+   ],
+   [
+    "Do you think exams are a fair way to measure a student's ability?",
+    "Partly — everyone gets the same questions, but some students perform badly on one day because of stress."
+   ],
+   [
+    "Is it better for students to memorise information or to understand it?",
+    "Understanding is more important because it lasts longer, but some basic facts still need to be memorised."
+   ],
+   [
+    "How might the way schools test students change in the future?",
+    "More online tests and project work, with computers giving quick feedback and tracking progress over time."
+   ]
+  ]
+ }
+}
