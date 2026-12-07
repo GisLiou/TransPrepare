@@ -206,5 +206,30 @@
     "id": "s"
    }
   ]
+ },
+ {
+  "n": 9,
+  "date": "2026-12-09",
+  "week": 2,
+  "theme": {
+   "en": "Technology",
+   "zh": "科技"
+  },
+  "title": "Living in a Smart Home",
+  "zh": "智慧家庭生活",
+  "band": 5,
+  "file": "unit-0009.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 1
+   },
+   {
+    "id": "r"
+   }
+  ]
  }
 ]

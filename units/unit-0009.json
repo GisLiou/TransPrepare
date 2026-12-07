@@ -1,0 +1,498 @@
+{
+ "n": 9,
+ "date": "2026-12-09",
+ "week": 2,
+ "theme": {
+  "en": "Technology",
+  "zh": "科技"
+ },
+ "title": "Living in a Smart Home",
+ "zh": "智慧家庭生活",
+ "band": 5,
+ "words": [
+  [
+   "device",
+   "裝置；設備",
+   "a machine or tool that is made for a particular purpose",
+   "a smart device",
+   "A smart speaker is a device that can answer spoken questions.",
+   "gadget"
+  ],
+  [
+   "install",
+   "安裝",
+   "to put equipment or software in place so that it is ready to use",
+   "install software",
+   "It only takes a few minutes to install the app on your phone.",
+   "set up"
+  ],
+  [
+   "innovation",
+   "創新；新發明",
+   "a new idea, method or invention",
+   "technological innovation",
+   "The smartphone was one of the most important innovations of the century.",
+   "new development"
+  ],
+  [
+   "automate",
+   "使自動化",
+   "to make a process work by machine so that people do not have to do it",
+   "automate a task",
+   "Many offices now automate simple tasks such as sending reminders.",
+   "mechanise"
+  ],
+  [
+   "monitor",
+   "監測；監控",
+   "to watch or check something carefully over a period of time",
+   "monitor progress",
+   "Sensors monitor the temperature of each room in the house.",
+   "track"
+  ],
+  [
+   "efficient",
+   "有效率的；節能的",
+   "working well without wasting time, money or energy",
+   "energy-efficient",
+   "New fridges are far more efficient than older models.",
+   "economical"
+  ],
+  [
+   "upgrade",
+   "升級",
+   "to improve a machine or software, or replace it with a better version",
+   "upgrade the software",
+   "You should upgrade your phone's software whenever a new version is available.",
+   "update"
+  ],
+  [
+   "privacy",
+   "隱私",
+   "the right to keep your personal life and information to yourself",
+   "protect your privacy",
+   "Some people worry that smart speakers are a threat to their privacy.",
+   "confidentiality"
+  ]
+ ],
+ "pron": [
+  "privacy",
+  "efficient"
+ ],
+ "pronTips": {
+  "privacy": "英式唸法重音在第一音節：PRIV-a-cy，第一個 i 是短音 /ɪ/（像 give），不是美式的 PRAI-",
+  "efficient": "重音在第二音節：e-FFI-cient，結尾 -cient 唸 /ʃənt/（像 shunt），不要唸成 see-ent"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 1
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "reading": {
+  "title": "Living in a Smart Home",
+  "paras": [
+   [
+    "A",
+    "Twenty years ago, the idea of a house that could switch on its own lights or warm itself before its owners came home belonged to science fiction. Today, many ordinary homes contain at least one 'smart' device. A smart device is any household object that is connected to the internet and can be controlled from a phone or by voice. The most common examples are speakers that answer spoken questions, heating systems that can be turned on from a distance, and doorbells with built-in cameras. According to one industry estimate, the number of smart devices in homes around the world has more than doubled in the past five years."
+   ],
+   [
+    "B",
+    "Most smart devices work in a similar way. Each one contains small sensors that collect information, such as the temperature of a room or whether someone has walked past a door. This information is sent through the home's wireless network to an app, where the owner can check it at any time. Many systems can also automate simple tasks. For example, a smart heating system can learn when a family usually gets up and warm the house half an hour before. In the same way, lights can be set to switch off when everyone has left. Owners who are not confident with technology can pay a technician to install the equipment, although many products are designed to be set up in less than an hour."
+   ],
+   [
+    "C",
+    "One of the main reasons people give for buying smart devices is to save energy. Because a smart thermostat only heats rooms when they are being used, it can make a home more efficient. Some energy companies claim that customers can reduce their heating bills by around ten per cent. Smart meters, which show how much electricity is being used at every moment, can also change behaviour. When people can see the cost of leaving a television on standby, they are more likely to switch it off. However, the savings depend on how the devices are used, and households that already turn off unused lights and heaters may notice little difference."
+   ],
+   [
+    "D",
+    "Smart technology may also help older people to live independently for longer. Sensors can monitor daily routines and send a message to a relative if something unusual happens, for instance if the kitchen has not been used all morning. Voice-controlled speakers allow people with poor eyesight or limited movement to make phone calls, play music or set reminders to take medicine without having to press small buttons. In one small trial, most of the older participants said they felt safer at home, and their families said they worried less."
+   ],
+   [
+    "E",
+    "Not everyone is enthusiastic about smart homes, however. The biggest concern is privacy. Speakers that listen for spoken commands are always switched on, and doorbell cameras record everyone who comes to the door, including neighbours and delivery drivers. Many users do not know where this information is stored or who is able to see it. There is also a risk that criminals could break into devices that are poorly protected. Experts advise owners to change the password that comes with a new device and to upgrade its software whenever a new version is available, because updates often fix security problems."
+   ],
+   [
+    "F",
+    "Cost and compatibility are other problems. Devices made by different companies do not always work together, so owners may need several apps to control one house. In addition, some products stop receiving updates after a few years, which means they have to be replaced even though they still work. Engineers are now developing shared standards so that any device can connect to any system. If this innovation succeeds, smart homes may become simpler and cheaper to run. For now, however, most people seem to prefer a few useful devices rather than a home in which everything is connected."
+   ]
+  ],
+  "glossary": [
+   [
+    "thermostat",
+    "a device that controls the temperature of a room or heating system"
+   ],
+   [
+    "standby",
+    "a state in which a machine is switched on but not being actively used"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "matchinfo",
+    "start": 1,
+    "instructions": "The reading passage has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F. NB You may use any letter more than once.",
+    "items": [
+     {
+      "q": "an example of a device learning a family's daily routine",
+      "a": "B",
+      "why": "B 段：a smart heating system can learn when a family usually gets up and warm the house half an hour before。"
+     },
+     {
+      "q": "a reason why some devices have to be replaced while they are still working",
+      "a": "F",
+      "why": "F 段：some products stop receiving updates … have to be replaced even though they still work。"
+     },
+     {
+      "q": "a description of how people who cannot see well can benefit",
+      "a": "D",
+      "why": "D 段：people with poor eyesight（＝cannot see well）可以用語音喇叭打電話、設提醒。"
+     },
+     {
+      "q": "advice on how to protect devices from criminals",
+      "a": "E",
+      "why": "E 段：criminals could break into devices … Experts advise owners to change the password … and to upgrade its software。"
+     }
+    ]
+   },
+   {
+    "type": "tfng",
+    "start": 5,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "It is estimated that the number of smart devices in homes worldwide has more than doubled in the last five years.",
+      "a": "TRUE",
+      "why": "A 段最後一句：According to one industry estimate … has more than doubled in the past five years。"
+     },
+     {
+      "q": "Owners must pay a technician to install smart devices.",
+      "a": "FALSE",
+      "why": "B 段：不熟科技的人「可以」請技術人員安裝，但很多產品一小時內就能自己設定好，所以不是「必須」。"
+     },
+     {
+      "q": "Households that already switch off unused lights save the most money with smart devices.",
+      "a": "FALSE",
+      "why": "C 段最後：households that already turn off unused lights and heaters may notice little difference，和「省最多」相反。"
+     },
+     {
+      "q": "Smart speakers are more popular with older people than with younger people.",
+      "a": "NOT GIVEN",
+      "why": "D 段只說語音喇叭對視力差、行動不便的人有幫助，沒有比較不同年齡層的使用率。"
+     },
+     {
+      "q": "Speakers that respond to voice commands are switched on all the time.",
+      "a": "TRUE",
+      "why": "E 段：Speakers that listen for spoken commands are always switched on。always ＝ all the time。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 10,
+    "limit": "ONE WORD ONLY",
+    "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+    "items": [
+     {
+      "q": "Smart meters show the amount of ______ that is being used at every moment.",
+      "a": [
+       "electricity"
+      ],
+      "why": "C 段：Smart meters, which show how much electricity is being used at every moment。"
+     },
+     {
+      "q": "Sensors can send a message to a ______ if an older person's routine changes unexpectedly.",
+      "a": [
+       "relative"
+      ],
+      "why": "D 段：send a message to a relative if something unusual happens。"
+     },
+     {
+      "q": "Experts recommend changing the ______ that is supplied with a new device.",
+      "a": [
+       "password"
+      ],
+      "why": "E 段：change the password that comes with a new device。comes with ＝ is supplied with。"
+     },
+     {
+      "q": "Engineers are working on shared ______ so that any device can connect to any system.",
+      "a": [
+       "standards"
+      ],
+      "why": "F 段：Engineers are now developing shared standards so that any device can connect to any system。"
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "part": 1,
+  "title": "Booking a laptop repair",
+  "zh": "預約筆電維修",
+  "intro": "You will hear a woman phoning a computer repair shop to book a repair for her laptop.",
+  "roles": [
+   "Shop assistant",
+   "Customer"
+  ],
+  "script": [
+   [
+    0,
+    "Good morning, Northgate Computer Repairs. How can I help you?"
+   ],
+   [
+    1,
+    "Hi. I'd like to book a repair for my laptop, please."
+   ],
+   [
+    0,
+    "Certainly. What seems to be the problem?"
+   ],
+   [
+    1,
+    "I dropped it last weekend and now the screen is cracked. Everything else seems fine. The keyboard works and it still turns on."
+   ],
+   [
+    0,
+    "OK, so it's just the screen. Is it a touch screen?"
+   ],
+   [
+    1,
+    "No, it's a normal one."
+   ],
+   [
+    0,
+    "Good, that makes things a bit simpler. Can I take your name, please?"
+   ],
+   [
+    1,
+    "Yes, it's Sarah Hatherley."
+   ],
+   [
+    0,
+    "Could you spell your surname for me?"
+   ],
+   [
+    1,
+    "Sure. H, A, T, H, E, R, L, E, Y."
+   ],
+   [
+    0,
+    "Thank you. And how old is the laptop?"
+   ],
+   [
+    1,
+    "About two years old, I think. Actually, no. I bought it just before I started university, so it must be three years now."
+   ],
+   [
+    0,
+    "Three years. That's fine. We can still get parts for that model."
+   ],
+   [
+    1,
+    "How much will the repair cost?"
+   ],
+   [
+    0,
+    "A new screen for a touch screen model costs a hundred and twenty pounds, but for a standard screen like yours it's ninety-five pounds. That includes fitting."
+   ],
+   [
+    1,
+    "Ninety-five. That's less than I expected."
+   ],
+   [
+    0,
+    "While it's here, we could also upgrade the memory, which would make it run faster. That would be an extra forty pounds."
+   ],
+   [
+    1,
+    "I think I'll leave that for now. Just the screen, please."
+   ],
+   [
+    0,
+    "No problem. Oh, and are you still a student? We give a ten per cent discount to students."
+   ],
+   [
+    1,
+    "Yes, I'm in my final year."
+   ],
+   [
+    0,
+    "Then just show your student card when you pay."
+   ],
+   [
+    1,
+    "Brilliant. So when will it be ready?"
+   ],
+   [
+    0,
+    "We'll need to order the part. It usually arrives in two days, so the laptop would be ready on Wednesday. Oh, wait. Our supplier has told us that deliveries are slow this week, so let's say Thursday to be safe."
+   ],
+   [
+    1,
+    "Thursday is fine. What time do you close?"
+   ],
+   [
+    0,
+    "Normally at six, but on Thursdays we stay open until eight in the evening."
+   ],
+   [
+    1,
+    "Great, I can come after work, then. Is there anything I should bring when I drop it off tomorrow?"
+   ],
+   [
+    0,
+    "Yes, please bring the charger as well, so we can test the laptop properly before we give it back."
+   ],
+   [
+    1,
+    "OK. And do I need to tell you my password?"
+   ],
+   [
+    0,
+    "No, you don't. We respect our customers' privacy, so we never ask for passwords. But I'd strongly advise you to back up your files before you bring it in. Screen repairs are usually safe, but it's always better to have a copy of your work."
+   ],
+   [
+    1,
+    "Good idea. All my essays are on it, so I'll copy everything onto a memory stick tonight."
+   ],
+   [
+    0,
+    "Perfect. While we have the laptop, we'll also install any security updates that are waiting, free of charge. Is that OK?"
+   ],
+   [
+    1,
+    "Yes, please. That's really helpful. How will you let me know when it's ready?"
+   ],
+   [
+    0,
+    "We normally send an email."
+   ],
+   [
+    1,
+    "To be honest, I don't check my emails very often. Could you send me a text message instead?"
+   ],
+   [
+    0,
+    "Of course. I'll make a note to text you. What's your mobile number?"
+   ],
+   [
+    1,
+    "It's 0 7 9 1 1, 2 5 6 8 0 4."
+   ],
+   [
+    0,
+    "Thank you. So we'll see you tomorrow with the laptop and the charger, and it should be ready on Thursday."
+   ],
+   [
+    1,
+    "Thank you very much. Bye."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "complete",
+    "start": 1,
+    "title": "Northgate Computer Repairs · Repair booking",
+    "limit": "ONE WORD AND/OR A NUMBER",
+    "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "items": [
+     {
+      "q": "Problem: cracked ______",
+      "a": [
+       "screen"
+      ]
+     },
+     {
+      "q": "Customer's surname: ______",
+      "a": [
+       "Hatherley"
+      ]
+     },
+     {
+      "q": "Age of laptop: ______ years",
+      "a": [
+       "3",
+       "three"
+      ],
+      "why": "先說大約兩年（two），馬上改口：上大學前買的，所以是三年。改口陷阱。"
+     },
+     {
+      "q": "Cost of repair: £ ______",
+      "a": [
+       "95",
+       "ninety-five",
+       "ninety five",
+       "95.00"
+      ],
+      "why": "£120 是觸控螢幕的價格，£40 是加購記憶體升級（她沒有要），一般螢幕是 £95。"
+     },
+     {
+      "q": "Discount: 10% with a ______ card",
+      "a": [
+       "student"
+      ],
+      "why": "show your student card when you pay。"
+     },
+     {
+      "q": "Laptop ready on: ______",
+      "a": [
+       "Thursday",
+       "Thu",
+       "Thurs"
+      ],
+      "why": "先說星期三（Wednesday），因為零件送貨慢，改成星期四。"
+     },
+     {
+      "q": "Shop open until ______ pm on that day",
+      "a": [
+       "8",
+       "eight",
+       "8.00",
+       "8:00"
+      ],
+      "why": "平常六點（six）關門，星期四開到晚上八點。"
+     },
+     {
+      "q": "Bring: laptop and ______",
+      "a": [
+       "charger"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "start": 9,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "What does the shop assistant advise the customer to do before bringing in the laptop?",
+      "opts": [
+       "write down her password",
+       "make a copy of her files",
+       "install the latest updates"
+      ],
+      "a": "make a copy of her files",
+      "why": "back up your files ＝ make a copy of her files。店家不會問密碼；更新是店家免費幫她裝，不是她自己要做。"
+     },
+     {
+      "q": "How will the shop tell the customer that the laptop is ready?",
+      "opts": [
+       "by email",
+       "by phone call",
+       "by text message"
+      ],
+      "a": "by text message",
+      "why": "店家平常寄 email，但她不常看信，改成傳簡訊（text）。"
+     }
+    ]
+   }
+  ]
+ }
+}
