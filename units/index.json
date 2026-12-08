@@ -231,5 +231,30 @@
     "id": "r"
    }
   ]
+ },
+ {
+  "n": 10,
+  "date": "2026-12-10",
+  "week": 2,
+  "theme": {
+   "en": "Technology",
+   "zh": "科技"
+  },
+  "title": "Paying Without Cash",
+  "zh": "不用現金的付款方式",
+  "band": 5,
+  "file": "unit-0010.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "w",
+    "part": 1
+   },
+   {
+    "id": "s"
+   }
+  ]
  }
 ]

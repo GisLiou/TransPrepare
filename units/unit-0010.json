@@ -1,0 +1,77 @@
+{
+ "n": 10,
+ "date": "2026-12-10",
+ "week": 2,
+ "band": 5,
+ "theme": { "en": "Technology", "zh": "科技" },
+ "plan": [{ "id": "v" }, { "id": "w", "part": 1 }, { "id": "s" }],
+ "title": "Paying Without Cash",
+ "zh": "不用現金的付款方式",
+ "words": [
+  ["transaction", "交易；一筆付款", "a single act of buying or selling something, or of paying money", "a cash transaction", "Almost half of all transactions in shops are now made with a mobile phone.", "payment"],
+  ["adopt", "採用（新方法、新技術）", "to start using a new method, idea or piece of technology", "adopt a new technology", "Young people were the first to adopt mobile payments.", "take up"],
+  ["gradual", "逐漸的；緩慢的", "happening slowly over a long period of time", "a gradual decline", "There was a gradual rise in card payments between 2010 and 2019.", "slow"],
+  ["overtake", "超越；趕過", "to become greater in number or amount than something else", "overtake cash", "Experts expected mobile payments to overtake cash within a few years.", "surpass"],
+  ["digital", "數位的", "using computer technology, especially the internet", "digital payments", "Digital payments have become part of everyday life.", "electronic"],
+  ["peak", "達到高峰；高峰", "to reach the highest point or level", "peak at", "Card payments peaked at 47% in 2019.", "reach a high"],
+  ["secure", "安全的", "protected so that it cannot be stolen, damaged or attacked", "a secure payment", "Many people believe that paying by phone is more secure than carrying cash.", "safe"],
+  ["generation", "世代；同一代人", "all the people of about the same age in a society", "the older generation", "The older generation still prefers to pay with cash.", "age group"]
+ ],
+ "pron": ["overtake", "generation"],
+ "pronTips": {
+  "overtake": "動詞重音在後面：o-ver-TAKE，take 唸 /teɪk/，不要把重音放在 O",
+  "generation": "重音在第三音節：ge-ne-RA-tion，開頭 ge 唸 /dʒe/，ra 唸 /reɪ/"
+ },
+ "writing": {
+  "task": 1,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>overtook</b>.",
+    "quote": "In 2022, more purchases were paid for by mobile phone than in cash.",
+    "must": ["overtook"],
+    "model": "In 2022, mobile phone payments overtook cash.",
+    "tip": "比較兩條線交叉時，用 A overtook B 比 more … than … 簡潔，也是 Task 1 常用的趨勢動詞。"
+   },
+   {
+    "kind": "Rewrite · 動詞改名詞",
+    "prompt": "Rewrite the sentence starting with <b>There was a gradual decline in</b>.",
+    "quote": "The share of payments made in cash fell slowly over the period.",
+    "must": ["there was a gradual decline in"],
+    "model": "There was a gradual decline in the share of payments made in cash over the period.",
+    "tip": "fell slowly（動詞＋副詞）改成 a gradual decline in（形容詞＋名詞），讓描述趨勢的句型更多變。"
+   }
+  ],
+  "prompt": "The graph below shows the percentage of purchases in shops in one country that were paid for by cash, bank card and mobile phone between 2010 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "kind": "line",
+   "title": "Methods of payment for purchases in shops, 2010–2025",
+   "unit": "%",
+   "labels": ["2010", "2013", "2016", "2019", "2022", "2025"],
+   "series": [
+    { "name": "Cash", "values": [60, 54, 45, 33, 20, 12] },
+    { "name": "Bank card", "values": [38, 42, 46, 47, 45, 41] },
+    { "name": "Mobile phone", "values": [2, 4, 9, 20, 35, 47] }
+   ]
+  },
+  "model": "The line graph shows how shoppers in one country paid for their purchases in shops between 2010 and 2025, comparing cash, bank cards and mobile phones.\n\nOverall, cash went from being the most common method of payment to the least common, while mobile phone payments rose dramatically and became the most popular method by the end of the period. The use of bank cards changed relatively little.\n\nIn 2010, cash was used for 60% of transactions, compared with 38% for bank cards and only 2% for mobile phones. Over the next fifteen years, the share of cash payments fell steadily, reaching just 12% in 2025.\n\nIn contrast, mobile payments grew slowly at first, to 9% in 2016, but then rose rapidly to 20% in 2019 and 35% in 2022, when they overtook cash. By 2025, almost half of all purchases (47%) were paid for by phone. Card payments saw a gradual increase to a peak of 47% in 2019, before falling slightly to 41% in 2025, which meant that mobile phones overtook cards in the final year."
+ },
+ "speaking": {
+  "p1": [
+   { "topic": "mobile phones", "qs": ["How often do you use your mobile phone?", "What do you mainly use your phone for?", "Would you find it difficult to live without your phone for a day?"] },
+   { "topic": "shopping", "qs": ["Do you enjoy going shopping?", "Do you prefer shopping online or in shops?", "How do you usually pay when you go shopping?"] }
+  ],
+  "cue": {
+   "title": "Describe an app or a piece of technology that you use every day.",
+   "points": ["what it is", "when you started using it", "how often and what you use it for"],
+   "end": "and explain why it is important to you.",
+   "followup": "Do your friends use the same app or technology?"
+  },
+  "p3": [
+   ["Why do many people prefer digital payments to cash?", "They are fast and convenient, you do not need to carry coins, and it is easy to keep a record of what you spend."],
+   ["Is it difficult for the older generation to adopt new technology?", "Some older people find it confusing at first, but with help from family or simple designs, many of them learn quickly."],
+   ["Do you think cash will disappear completely in the future?", "Probably not soon, because some people still need cash and it works when the internet or power fails; but it will become less common."],
+   ["Are digital payments more secure than cash?", "In some ways yes, because a lost phone can be locked; however, online fraud and data leaks are new risks that people need to be careful about."]
+  ]
+ }
+}
