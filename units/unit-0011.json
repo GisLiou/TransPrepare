@@ -1,0 +1,480 @@
+{
+ "n": 11,
+ "date": "2026-12-11",
+ "week": 2,
+ "band": 5,
+ "theme": {
+  "en": "Technology",
+  "zh": "科技"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 2
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "title": "Finding Our Way",
+ "zh": "數位時代的方向感",
+ "words": [
+  [
+   "navigate",
+   "導航；找路",
+   "to find your way to a place, especially when travelling",
+   "navigate a city",
+   "Many tourists use their phones to navigate an unfamiliar city.",
+   "find your way"
+  ],
+  [
+   "rely",
+   "依賴；仰賴",
+   "to need someone or something in order to do something",
+   "rely on technology",
+   "Many drivers rely on apps to find the fastest route.",
+   "depend"
+  ],
+  [
+   "landmark",
+   "地標",
+   "a building or place that is easy to see and helps you know where you are",
+   "a famous landmark",
+   "The old clock tower is a useful landmark for visitors.",
+   "point of reference"
+  ],
+  [
+   "accurate",
+   "準確的",
+   "correct in every detail; exact",
+   "accurate information",
+   "A phone outdoors can give an accurate position within a few metres.",
+   "precise"
+  ],
+  [
+   "signal",
+   "訊號",
+   "a radio wave or sound that carries information",
+   "receive a signal",
+   "The phone lost its signal inside the tunnel.",
+   "transmission"
+  ],
+  [
+   "spatial",
+   "空間的",
+   "connected with the size, shape and position of things in space",
+   "spatial memory",
+   "Taxi drivers need very good spatial memory.",
+   "space-related"
+  ],
+  [
+   "recycle",
+   "回收再利用",
+   "to treat used objects so that they can be used again",
+   "recycle old electronics",
+   "The makerspace recycles parts from broken computers.",
+   "reuse"
+  ],
+  [
+   "demonstrate",
+   "示範；展示",
+   "to show how something works or how to do something",
+   "demonstrate how something works",
+   "A volunteer will demonstrate how the 3D printer works.",
+   "show"
+  ]
+ ],
+ "pron": [
+  "spatial",
+  "accurate"
+ ],
+ "pronTips": {
+  "spatial": "重音在第一音節：SPAY-shəl，-tial 唸 /ʃəl/，不是 /tiəl/",
+  "accurate": "重音在第一音節：AC-cu-rate /ˈækjərət/，結尾 -rate 輕讀成 /rət/，不要唸成 /reɪt/"
+ },
+ "listening": {
+  "part": 2,
+  "title": "An open day at a community makerspace",
+  "zh": "社區創客空間開放日介紹",
+  "intro": "You will hear a volunteer organiser giving a talk to visitors at the open day of a community makerspace.",
+  "roles": [
+   "Volunteer organiser"
+  ],
+  "script": [
+   [
+    0,
+    "Hello, everyone, and thank you for coming to our open day here at the Riverside Makerspace. I'm Sam Ellis, and I'm one of the volunteer organisers. For the next few minutes, I'll tell you a little about what we do, show you where everything is on the plan, and explain some of the regular sessions you can join."
+   ],
+   [
+    0,
+    "So, what exactly is a makerspace? Well, a lot of visitors think we're a shop, because we do sell a few second-hand computer parts at reception. And some people know us because local companies sometimes rent our rooms for meetings in the evenings. But neither of those is our main purpose. We're a charity, and what we're really here for is to teach local people practical skills with technology, whether that's building a simple robot or fixing a broken lamp. We also try to recycle as much as we can. In fact, most of the computers you'll see today were rebuilt from parts that people had thrown away."
+   ],
+   [
+    0,
+    "Now, membership. When we opened, a monthly membership cost twenty pounds, but I'm afraid our rent went up this year, so it's now twenty-five pounds a month. If you're a student or over sixty-five, you pay fifteen pounds. Members can come in at any time during opening hours and use all the equipment once they've done a short safety session."
+   ],
+   [
+    0,
+    "Right, let's look at the plan of the building. You came in through the main entrance at the bottom of the plan, and reception is just on your right as you come in. If you walk straight ahead, you'll reach the main corridor, which goes right across the building from west to east. A short corridor also continues straight on, on the other side of the main corridor, towards the back of the building."
+   ],
+   [
+    0,
+    "The first room you'll probably want to see is the electronics lab. That's the room immediately on your left as you come in through the entrance, so it's directly opposite reception, in the south-west corner of the building. That's where we build robots and small computers."
+   ],
+   [
+    0,
+    "Next, the woodwork room. Some of the old plans show it behind reception, but that's not right any more, because we moved it last month. It's now next to reception, on its east side, in the south-east corner of the building. It can be quite noisy in there, so please wear the ear protection you'll find by the door."
+   ],
+   [
+    0,
+    "If you're more interested in making clothes, the sewing and textiles room is the place for you. Turn left into the main corridor and walk towards the west end. The sewing room is on your right, just before you reach the end of the corridor. The café is directly north of it, in the north-west corner, so you can't miss it."
+   ],
+   [
+    0,
+    "Now, the 3D printing room. Go back to the point where you joined the main corridor, cross it, and carry on straight ahead along the short corridor towards the back of the building. The 3D printing room is the first room on your right. Please don't go into the room opposite it, on your left. That's our storeroom, and it's for staff only."
+   ],
+   [
+    0,
+    "And finally, the repair workshop. Turn right into the main corridor and walk all the way to the far east end. The repair workshop is the last room on your left, in the north-east corner of the building."
+   ],
+   [
+    0,
+    "Let me tell you about three of our regular sessions. Every Thursday evening, we hold a repair evening in that workshop. You bring along anything that's broken, like a toaster, a radio or a bike light, and we'll help you fix it. The session is led by Tom Hale, who worked as an electrician for over thirty years, so you'll be in very good hands. You don't need to book. Just turn up any time between six and nine."
+   ],
+   [
+    0,
+    "On Tuesday evenings, there's the coding club, where you can learn to write simple programs. It's run by volunteers, mostly students from the local college, and it's open to anyone over eighteen. We have a few computers, but not nearly enough for everyone, so you'll need to bring your own laptop. Again, there's no need to book."
+   ],
+   [
+    0,
+    "Last of all, there's our introduction to 3D printing on Saturday mornings. A lot of people think it's only for experienced members, but in fact it's designed for complete beginners. One of our volunteers will demonstrate how the printers work, and then you'll print a small object of your own. Because we only have six printers, places are limited, so you must reserve a place on our website before you come. And I'm sorry, but for safety reasons, children can't attend this one."
+   ],
+   [
+    0,
+    "OK, that's everything from me. Please feel free to look around, and if you have any questions, just ask anyone wearing a green T-shirt."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "mcq",
+    "start": 1,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "What is the main purpose of the Riverside Makerspace?",
+      "opts": [
+       "to sell second-hand computer parts",
+       "to rent rooms to local companies",
+       "to teach local people practical technology skills"
+      ],
+      "a": "to teach local people practical technology skills",
+      "why": "what we're really here for is to teach local people practical skills with technology。賣二手零件、租會議室都有提到，但說 neither of those is our main purpose。"
+     },
+     {
+      "q": "How much does a standard monthly membership cost now?",
+      "opts": [
+       "£15",
+       "£20",
+       "£25"
+      ],
+      "a": "£25",
+      "why": "剛開幕時 20 鎊（干擾），今年房租上漲後 now twenty-five pounds；15 鎊是學生和 65 歲以上的價格。"
+     }
+    ]
+   },
+   {
+    "type": "map",
+    "start": 3,
+    "instructions": "Label the plan below. Write the correct letter, A–F, next to Questions 3–7.",
+    "map": {
+     "roads": [
+      [
+       6,
+       35,
+       94,
+       35
+      ],
+      [
+       50,
+       8,
+       50,
+       62
+      ]
+     ],
+     "places": [
+      {
+       "name": "Reception",
+       "x": 58,
+       "y": 50,
+       "w": 18,
+       "h": 10
+      },
+      {
+       "name": "Café",
+       "x": 6,
+       "y": 5,
+       "w": 22,
+       "h": 12
+      }
+     ],
+     "entrance": {
+      "x": 50,
+      "y": 64,
+      "label": "Main entrance"
+     },
+     "letters": [
+      {
+       "l": "A",
+       "x": 20,
+       "y": 52
+      },
+      {
+       "l": "B",
+       "x": 87,
+       "y": 55
+      },
+      {
+       "l": "C",
+       "x": 17,
+       "y": 25
+      },
+      {
+       "l": "D",
+       "x": 38,
+       "y": 20
+      },
+      {
+       "l": "E",
+       "x": 64,
+       "y": 20
+      },
+      {
+       "l": "F",
+       "x": 87,
+       "y": 20
+      }
+     ]
+    },
+    "items": [
+     {
+      "q": "Electronics lab",
+      "a": "A",
+      "why": "一進門左手邊、正對接待處，south-west corner。"
+     },
+     {
+      "q": "Woodwork room",
+      "a": "B",
+      "why": "舊平面圖畫在接待處後面（干擾），上個月搬到接待處東側，south-east corner。"
+     },
+     {
+      "q": "Sewing and textiles room",
+      "a": "C",
+      "why": "主走廊左轉往西走，右手邊（北側）快到盡頭的那間；咖啡廳就在它正北方。"
+     },
+     {
+      "q": "3D printing room",
+      "a": "E",
+      "why": "穿過主走廊，沿短走廊往北走，第一間在右手邊（東側）。對面左手邊的 D 是員工儲藏室，是干擾。"
+     },
+     {
+      "q": "Repair workshop",
+      "a": "F",
+      "why": "主走廊右轉走到最東端，左手邊（北側）最後一間，north-east corner。"
+     }
+    ]
+   },
+   {
+    "type": "matching",
+    "start": 8,
+    "instructions": "What does the speaker say about each of the following sessions? Choose THREE answers from the box and write the correct letter, A–E, next to Questions 8–10.",
+    "options": [
+     [
+      "A",
+      "Participants must book a place online."
+     ],
+     [
+      "B",
+      "Children may attend with an adult."
+     ],
+     [
+      "C",
+      "It is led by someone with professional experience."
+     ],
+     [
+      "D",
+      "Participants need to bring their own laptop."
+     ],
+     [
+      "E",
+      "It is only for experienced members."
+     ]
+    ],
+    "items": [
+     {
+      "q": "Repair evening",
+      "a": "C",
+      "why": "led by Tom Hale, who worked as an electrician for over thirty years（有專業經驗）；不用預約。"
+     },
+     {
+      "q": "Coding club",
+      "a": "D",
+      "why": "not nearly enough computers … bring your own laptop；只限 18 歲以上，也不用預約。"
+     },
+     {
+      "q": "Introduction to 3D printing",
+      "a": "A",
+      "why": "you must reserve a place on our website（reserve ＝ book）。以為只給有經驗的會員（E）是誤解，其實是給新手；兒童不能參加（B 錯）。"
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "title": "Finding Our Way in the Age of Apps",
+  "paras": [
+   [
+    "A",
+    "Not long ago, drivers who were visiting a new city had to use a paper map or stop and ask strangers for directions. Today, most of us simply take out a phone. Satellite navigation apps tell us exactly where we are and which way to turn, and they are now used by billions of people every day. They are fast, accurate and usually free. However, some scientists have started to ask an important question: if we rely on our phones to navigate, what happens to our own sense of direction?"
+   ],
+   [
+    "B",
+    "The technology behind these apps is surprisingly simple. A group of satellites travels around the Earth at a height of about 20,000 kilometres, and each one sends out a radio signal all the time. A phone receives signals from at least four of these satellites and measures how long each signal takes to arrive. From this information, it can calculate its position. The first satellite in the American system was launched in 1978, and the system was originally built for military use. Ordinary people were later allowed to use it, but until 2000 the position shown to them could be wrong by as much as 100 metres. Today, a phone outdoors is usually accurate to within a few metres."
+   ],
+   [
+    "C",
+    "Long before these apps appeared, researchers were already interested in how people find their way. One famous study looked at taxi drivers in London. To get a licence, these drivers must learn about 25,000 streets and thousands of landmarks, and this usually takes them several years. Brain scans showed that the hippocampus, a part of the brain that is important for spatial memory, was larger in the taxi drivers than in other people. It was also larger in drivers who had done the job for longer. In a later study, bus drivers, who follow the same fixed routes every day, did not show the same difference. This suggested that it was the daily work of planning new routes that changed the taxi drivers' brains."
+   ],
+   [
+    "D",
+    "So what happens in the brain when we follow an app instead? In one experiment, volunteers moved through a computer version of the streets of central London while their brains were scanned. In some parts of the test, they had to plan their own route. In others, they simply followed instructions telling them where to turn. When the volunteers were planning routes themselves, activity in the hippocampus went up, especially at busy junctions with many possible streets. When they were following instructions, this extra activity did not appear. In other words, the brain was doing much less work."
+   ],
+   [
+    "E",
+    "This may explain a common experience. Many people who use navigation apps find that they cannot remember a route afterwards, even if they have driven it several times. Because they are looking at the screen, they pay less attention to the streets and landmarks around them. A study that followed a group of adults over a period of three years found that those who used satellite navigation more often had a poorer spatial memory at the end. The researchers also found that people did not start using the apps more because they had a bad sense of direction. It seemed to be the other way round."
+   ],
+   [
+    "F",
+    "None of this means that we should throw away our phones. Navigation apps are extremely useful. They help people who have always found it difficult to find their way, and they make travelling in unfamiliar places much less stressful. They also find routes that avoid traffic jams, which saves drivers both time and fuel. Delivery companies and emergency services depend on them every day. However, the apps are not perfect. In tunnels, inside large buildings or between very tall buildings, the signal can become weak, and the app may show the wrong position or give wrong directions."
+   ],
+   [
+    "G",
+    "For this reason, experts say that it is worth keeping our own navigation skills active, and they suggest a few simple habits. Before you leave, look at the route on a map and try to remember the main turns. On journeys you know well, switch the app off completely, or only use it if you get lost. While you are walking or driving, pay attention to landmarks such as churches, bridges or tall towers. Researchers believe that the brain can continue to change throughout our lives, so it is never too late to improve your sense of direction."
+   ]
+  ],
+  "glossary": [
+   [
+    "hippocampus",
+    "a part of the brain that helps us remember places and events"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "headings",
+    "start": 1,
+    "instructions": "The reading passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. Write the correct number, i–viii.",
+    "headings": [
+     "How the system calculates a location",
+     "Evidence that a job can change the brain",
+     "Why satellite systems are expensive to run",
+     "Planning a route compared with following directions",
+     "The effect of heavy app use on memory",
+     "The advantages of navigation apps",
+     "Simple ways to stay in practice",
+     "Why taxi drivers refuse to use apps"
+    ],
+    "items": [
+     {
+      "para": "B",
+      "a": "i",
+      "why": "B 段說明手機接收至少四顆衛星的訊號、計算訊號抵達時間來算出位置（calculate its position）。費用完全沒提，iii 是干擾。"
+     },
+     {
+      "para": "C",
+      "a": "ii",
+      "why": "C 段：計程車司機的 hippocampus 比較大，且開越久越大，代表「工作」改變了大腦。段落有提計程車司機，但沒說他們拒用 App（viii 是干擾）。"
+     },
+     {
+      "para": "D",
+      "a": "iv",
+      "why": "D 段比較自己規劃路線（plan their own route）與照指示走（followed instructions）時大腦活動的差異。"
+     },
+     {
+      "para": "E",
+      "a": "v",
+      "why": "E 段：記不住走過的路線；三年追蹤研究發現較常用導航的人空間記憶較差。"
+     },
+     {
+      "para": "F",
+      "a": "vi",
+      "why": "F 段主旨是 Navigation apps are extremely useful，列出減少壓力、省時省油、物流與緊急救護依賴等優點。"
+     },
+     {
+      "para": "G",
+      "a": "vii",
+      "why": "G 段列出保持方向感的簡單習慣（a few simple habits）：出發前看地圖、熟路關掉 App、注意地標。"
+     }
+    ]
+   },
+   {
+    "type": "tfng",
+    "start": 7,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "The first satellite in the American system was launched in the 1980s.",
+      "a": "FALSE",
+      "why": "B 段：The first satellite in the American system was launched in 1978，是 1970 年代，不是 1980 年代。"
+     },
+     {
+      "q": "The American satellite system was first designed for the armed forces.",
+      "a": "TRUE",
+      "why": "B 段：the system was originally built for military use；originally ＝ first，military use ＝ the armed forces。"
+     },
+     {
+      "q": "Most of the volunteers in the computer experiment had visited London before.",
+      "a": "NOT GIVEN",
+      "why": "D 段只說受試者在電腦版的倫敦街道中移動，完全沒提他們是否去過倫敦。"
+     },
+     {
+      "q": "Adults who used navigation apps more often had better spatial memory after three years.",
+      "a": "FALSE",
+      "why": "E 段：those who used satellite navigation more often had a poorer spatial memory at the end，是「較差」不是「較好」。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 11,
+    "title": "Navigation apps: benefits, problems and advice",
+    "limit": "ONE WORD ONLY",
+    "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+    "items": [
+     {
+      "q": "By avoiding traffic jams, apps help drivers to save time and ______.",
+      "a": [
+       "fuel"
+      ],
+      "why": "F 段：find routes that avoid traffic jams, which saves drivers both time and fuel。"
+     },
+     {
+      "q": "Between very tall buildings, the ______ may become weak, so the app can show the wrong position.",
+      "a": [
+       "signal"
+      ],
+      "why": "F 段：between very tall buildings, the signal can become weak, and the app may show the wrong position。"
+     },
+     {
+      "q": "Before a journey, look at the ______ on a map and try to remember the main turns.",
+      "a": [
+       "route"
+      ],
+      "why": "G 段：Before you leave, look at the route on a map and try to remember the main turns；before you leave ＝ before a journey。"
+     }
+    ]
+   }
+  ]
+ }
+}

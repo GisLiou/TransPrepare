@@ -256,5 +256,30 @@
     "id": "s"
    }
   ]
+ },
+ {
+  "n": 11,
+  "date": "2026-12-11",
+  "week": 2,
+  "theme": {
+   "en": "Technology",
+   "zh": "科技"
+  },
+  "title": "Finding Our Way",
+  "zh": "數位時代的方向感",
+  "band": 5,
+  "file": "unit-0011.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 2
+   },
+   {
+    "id": "r"
+   }
+  ]
  }
 ]
