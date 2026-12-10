@@ -1,0 +1,174 @@
+{
+ "n": 12,
+ "date": "2026-12-12",
+ "week": 2,
+ "band": 5,
+ "theme": {
+  "en": "Technology",
+  "zh": "科技"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "w",
+   "part": 2
+  },
+  {
+   "id": "s"
+  }
+ ],
+ "title": "Shopping from the Sofa",
+ "zh": "在沙發上購物：網購的利與弊",
+ "words": [
+  [
+   "purchase",
+   "購買；購買的東西",
+   "to buy something, or a thing that you have bought",
+   "make a purchase",
+   "More than half of my purchases last year were made on my phone.",
+   "buy"
+  ],
+  [
+   "delivery",
+   "送貨；遞送",
+   "the act of taking goods to the place where someone wants them",
+   "free delivery",
+   "Many online shops offer free delivery if you spend more than a certain amount.",
+   "shipping"
+  ],
+  [
+   "browse",
+   "瀏覽；隨意看看",
+   "to look at things in a shop or on a website without a clear plan to buy",
+   "browse online",
+   "I often browse online for clothes in the evening, but I rarely buy anything.",
+   "look around"
+  ],
+  [
+   "compare",
+   "比較",
+   "to look at two or more things to see how they are similar or different",
+   "compare prices",
+   "Shopping websites make it easy to compare prices from different sellers.",
+   "weigh up"
+  ],
+  [
+   "refund",
+   "退款",
+   "money that is given back to you because you returned something or were not happy with it",
+   "get a refund",
+   "If the shoes do not fit, you can send them back and get a refund.",
+   "money back"
+  ],
+  [
+   "fraud",
+   "詐騙；詐欺",
+   "the crime of tricking people in order to get money",
+   "online fraud",
+   "Using a secure payment method can protect you from online fraud.",
+   "scam"
+  ],
+  [
+   "packaging",
+   "包裝材料",
+   "the boxes, plastic and paper used to wrap goods",
+   "plastic packaging",
+   "Online orders often arrive with far too much plastic packaging.",
+   "wrapping"
+  ],
+  [
+   "impact",
+   "影響；衝擊",
+   "a strong effect that something has on a person, place or situation",
+   "have an impact on",
+   "Online shopping has had a huge impact on small shops in town centres.",
+   "effect"
+  ]
+ ],
+ "pron": [
+  "purchase",
+  "fraud"
+ ],
+ "pronTips": {
+  "purchase": "重音在第一音節：PUR-chase，第二音節 -chase 唸成輕的 /tʃəs/，不要唸成 chase /tʃeɪs/",
+  "fraud": "au 唸長音 /ɔː/（英式），像 \"frawd\"，不要唸成 /fraʊd/；結尾 d 要輕輕發出來"
+ },
+ "writing": {
+  "task": 2,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>compare</b>.",
+    "quote": "On shopping websites, it is easy to see which seller has the lowest price.",
+    "must": [
+     "compar(e|ing)"
+    ],
+    "model": "On shopping websites, it is easy to compare prices from different sellers.",
+    "tip": "see which is cheaper 很口語；compare prices 是談網購優點時最常用的搭配詞，Task 2 可以直接用。"
+   },
+   {
+    "kind": "Combine · 讓步句",
+    "prompt": "Join the two sentences using <b>Although</b>.",
+    "quote": "Online shopping saves time. It has a negative impact on small local shops.",
+    "must": [
+     "^although",
+     "impact"
+    ],
+    "model": "Although online shopping saves time, it has a negative impact on small local shops.",
+    "tip": "Although 放句首，兩個子句之間用逗號，不要再加 but。Advantages and disadvantages 題型同時講優缺點時很好用。"
+   }
+  ],
+  "prompt": "In many countries, more and more people are buying goods online instead of going to shops. Do the advantages of this development outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "model": "Over the past twenty years, online shopping has grown rapidly, and in many countries people now buy everything from food to furniture on their phones. Although this trend causes some problems, I believe that its advantages outweigh its disadvantages.\n\nThe main benefit of shopping online is convenience. Customers can browse thousands of products at any time of day without leaving home, which is especially helpful for busy workers, parents with young children and people who live far from a town. In addition, it is very easy to compare prices from different sellers, so shoppers often pay less than they would in a shop. Many websites also offer free delivery and allow customers to get a refund if a product is not suitable, so making a purchase online carries little risk.\n\nHowever, there are also clear drawbacks. Firstly, online shopping has had a serious impact on small local shops, and some high streets now have many empty buildings. Secondly, every order usually arrives with plastic packaging and is carried by a delivery van, which creates waste and pollution. Finally, some people worry about online fraud, as criminals sometimes create fake websites to steal card details.\n\nIn my opinion, these problems are real but can be reduced. Governments could require companies to use less packaging and to combine deliveries, while banks already provide secure payment systems that protect customers. Local shops can also sell their own products online, as many small businesses in my city have done successfully.\n\nIn conclusion, online shopping harms local businesses and the environment to some extent, but it saves people time and money. Since its disadvantages can be managed, I believe that the benefits are greater."
+ },
+ "speaking": {
+  "p1": [
+   {
+    "topic": "shopping",
+    "qs": [
+     "Do you enjoy going shopping?",
+     "Do you prefer to shop in shops or online? Why?",
+     "Is there a shop near your home that you often visit?"
+    ]
+   },
+   {
+    "topic": "mobile apps",
+    "qs": [
+     "Which apps do you use most often on your phone?",
+     "Have you ever deleted an app? Why?",
+     "Do you think you spend too much time on your phone?"
+    ]
+   }
+  ],
+  "cue": {
+   "title": "Describe something you bought online that you were happy with.",
+   "points": [
+    "what you bought",
+    "which website or app you used",
+    "how long the delivery took"
+   ],
+   "end": "and explain why you were happy with it.",
+   "followup": "Do you often buy things online?"
+  },
+  "p3": [
+   [
+    "Why do many people prefer to shop online nowadays?",
+    "It saves time, there is more choice, and it is easy to compare prices and read other customers' comments."
+   ],
+   [
+    "What kinds of products do people still prefer to buy in shops?",
+    "Clothes, shoes and fresh food, because people want to try them on, touch them or check the quality first."
+   ],
+   [
+    "How has online shopping affected town centres?",
+    "Many small shops have closed, but some centres have become places for cafés, restaurants and services instead."
+   ],
+   [
+    "Do you think shops will disappear in the future?",
+    "Probably not completely — shops may become smaller showrooms where people see products and then order them online."
+   ]
+  ]
+ }
+}

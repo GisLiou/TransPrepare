@@ -281,5 +281,30 @@
     "id": "r"
    }
   ]
+ },
+ {
+  "n": 12,
+  "date": "2026-12-12",
+  "week": 2,
+  "theme": {
+   "en": "Technology",
+   "zh": "科技"
+  },
+  "title": "Shopping from the Sofa",
+  "zh": "在沙發上購物：網購的利與弊",
+  "band": 5,
+  "file": "unit-0012.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "w",
+    "part": 2
+   },
+   {
+    "id": "s"
+   }
+  ]
  }
 ]
