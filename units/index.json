@@ -306,5 +306,30 @@
     "id": "s"
    }
   ]
+ },
+ {
+  "n": 13,
+  "date": "2026-12-13",
+  "week": 2,
+  "theme": {
+   "en": "Technology",
+   "zh": "科技"
+  },
+  "title": "Screens at Bedtime",
+  "zh": "睡前滑手機：螢幕與睡眠",
+  "band": 5,
+  "file": "unit-0013.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 3
+   },
+   {
+    "id": "r"
+   }
+  ]
  }
 ]

@@ -1,0 +1,497 @@
+{
+ "n": 13,
+ "date": "2026-12-13",
+ "week": 2,
+ "band": 5,
+ "theme": {
+  "en": "Technology",
+  "zh": "科技"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 3
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "title": "Screens at Bedtime",
+ "zh": "睡前滑手機：螢幕與睡眠",
+ "words": [
+  [
+   "disrupt",
+   "打擾；擾亂",
+   "to stop something from continuing in the normal way",
+   "disrupt sleep",
+   "A notification sound in the night can disrupt your sleep.",
+   "interrupt"
+  ],
+  [
+   "exposure",
+   "暴露；接觸",
+   "the state of being in a situation where something, such as light, can affect you",
+   "exposure to light",
+   "Exposure to bright light in the evening can make you feel less sleepy.",
+   "contact"
+  ],
+  [
+   "alert",
+   "警覺的；頭腦清醒的",
+   "awake and able to think quickly and clearly",
+   "feel alert",
+   "Exciting games make the brain feel alert just before bed.",
+   "wide awake"
+  ],
+  [
+   "routine",
+   "固定作息；例行程序",
+   "the usual order and way in which you do things every day",
+   "a bedtime routine",
+   "A regular bedtime routine helps your body know when it is time to sleep.",
+   "schedule"
+  ],
+  [
+   "restrict",
+   "限制",
+   "to limit the amount, size or use of something",
+   "restrict screen time",
+   "Some parents restrict screen time in the evening.",
+   "limit"
+  ],
+  [
+   "notification",
+   "（手機、電腦的）通知",
+   "a message on a phone or computer that tells you something new has happened",
+   "turn off notifications",
+   "Turn off notifications before you go to sleep.",
+   "alert message"
+  ],
+  [
+   "evidence",
+   "證據",
+   "facts or information that show whether something is true",
+   "evidence suggests that",
+   "There is some evidence that screens affect sleep, but it is not very strong.",
+   "proof"
+  ],
+  [
+   "recommend",
+   "建議；推薦",
+   "to advise someone that something is a good idea",
+   "recommend that",
+   "Doctors recommend that adults sleep for seven to nine hours a night.",
+   "advise"
+  ]
+ ],
+ "pron": [
+  "routine",
+  "evidence"
+ ],
+ "pronTips": {
+  "routine": "重音在第二音節：rou-TINE，結尾唸 /tiːn/（像 teen），不要唸成 /raʊ/ 或 -tine /taɪn/",
+  "evidence": "重音在第一音節：EV-i-dence，開頭 /ˈev/，中間的 i 輕輕帶過，不要重讀 -dence"
+ },
+ "reading": {
+  "title": "Why Screens Keep Us Awake",
+  "paras": [
+   [
+    "A",
+    "Most people now take a phone, tablet or laptop to bed with them. For many, checking messages or watching a short video is the last thing they do before they close their eyes, and the first thing they do when they wake up. At the same time, doctors report that more and more people, especially teenagers, complain that they do not get enough sleep. Health experts generally recommend that adults sleep for seven to nine hours a night and say that teenagers need even more, but many people regularly sleep for much less. Not surprisingly, researchers have started to ask whether our screens are part of the problem."
+   ],
+   [
+    "B",
+    "The first explanation is about light. Our bodies have a natural clock that tells us when to feel sleepy. When it gets dark in the evening, the brain starts to produce a hormone called melatonin, which helps us fall asleep. However, the screens of phones and tablets give off a lot of blue light, which is similar to daylight. Exposure to this light in the evening can tell the brain that it is still daytime, so it produces melatonin later. As a result, people may lie in bed for a long time before they finally fall asleep. Screens are not the only cause: bright lamps in the home can have a similar effect, although they usually produce less blue light."
+   ],
+   [
+    "C",
+    "Light is not the whole story, however. Many scientists believe that what we do on our screens matters just as much. Games, social media and exciting films keep the brain busy and make us feel alert, which is the opposite of what we need before sleep. Reading worrying news or an unpleasant message from a colleague can also make it hard to relax. In addition, many apps are designed to keep users watching: one video automatically follows another, and there is always something new to look at. Because of this, people often stay up much later than they planned. Researchers call this 'bedtime procrastination'."
+   ],
+   [
+    "D",
+    "Phones can also disrupt sleep after we have fallen asleep. If a phone is left on next to the bed, a notification sound or a flashing light during the night can wake the owner up, even if only for a few seconds. Many people do not remember these short wake-ups the next morning, but they still reduce the quality of sleep. In one survey of secondary school students, about a third said they sometimes woke up to answer messages during the night. Students who did this were more likely to say that they felt tired at school the next day."
+   ],
+   [
+    "E",
+    "Not all the evidence points in the same direction. Some studies have found only a small link between screen use and sleep, and it is often difficult to know which comes first. For example, people who already have trouble sleeping may pick up their phones because they are bored lying awake in the dark. In this case, poor sleep leads to screen use, not the other way round. Other researchers point out that a relaxing activity on a screen, such as listening to calm music or reading an e-book with a dim display, may cause few problems."
+   ],
+   [
+    "F",
+    "Even so, most sleep experts agree on some simple advice. The most common recommendation is to stop using screens around an hour before going to bed and to keep phones out of the bedroom if possible. People who use their phone as an alarm can buy a cheap traditional clock instead. Many devices now have a 'night mode', which reduces blue light in the evening, and this may help a little. However, experts say that the most important thing is a regular routine: going to bed and getting up at the same time every day, even at weekends. Some families have also decided to restrict screen time in the evening for both parents and children, so that the rules feel fair to everyone."
+   ]
+  ],
+  "glossary": [
+   [
+    "melatonin",
+    "a hormone that helps the body prepare for sleep"
+   ],
+   [
+    "bedtime procrastination",
+    "going to bed later than planned without a good reason"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "matchinfo",
+    "start": 1,
+    "instructions": "The reading passage has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F. NB You may use any letter more than once.",
+    "items": [
+     {
+      "q": "an example of how poor sleep might cause people to use their phones",
+      "a": "E",
+      "why": "E 段：people who already have trouble sleeping may pick up their phones because they are bored … poor sleep leads to screen use（睡不好導致用手機，而不是反過來）。"
+     },
+     {
+      "q": "a description of how sounds from a phone can affect sleep",
+      "a": "D",
+      "why": "D 段：a notification sound or a flashing light during the night can wake the owner up；sounds ＝ notification sound。"
+     },
+     {
+      "q": "the amount of sleep that adults are advised to get",
+      "a": "A",
+      "why": "A 段：experts generally recommend that adults sleep for seven to nine hours a night；advised ＝ recommend。"
+     },
+     {
+      "q": "a reason why people go to bed later than they intended",
+      "a": "C",
+      "why": "C 段：apps are designed to keep users watching … people often stay up much later than they planned；intended ＝ planned。B 段是「躺很久才睡著」，不是晚上床。"
+     }
+    ]
+   },
+   {
+    "type": "tfng",
+    "start": 5,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "The brain begins to produce melatonin as it becomes dark in the evening.",
+      "a": "TRUE",
+      "why": "B 段：When it gets dark in the evening, the brain starts to produce a hormone called melatonin；becomes dark ＝ gets dark。"
+     },
+     {
+      "q": "Lamps in the home usually give off more blue light than phone screens.",
+      "a": "FALSE",
+      "why": "B 段：bright lamps … can have a similar effect, although they usually produce less blue light（比較少），與「比較多」相反。"
+     },
+     {
+      "q": "Waking up for a few seconds during the night does not affect the quality of sleep.",
+      "a": "FALSE",
+      "why": "D 段：Many people do not remember these short wake-ups … but they still reduce the quality of sleep，與「沒有影響」相反。"
+     },
+     {
+      "q": "Students who woke up to answer messages got lower marks at school.",
+      "a": "NOT GIVEN",
+      "why": "D 段只說這些學生比較常覺得隔天上課很累（felt tired at school），完全沒提成績。"
+     },
+     {
+      "q": "Experts believe a regular sleep routine is more important than using night mode.",
+      "a": "TRUE",
+      "why": "F 段：night mode … may help a little. However, experts say that the most important thing is a regular routine。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 10,
+    "title": "Advice for better sleep",
+    "limit": "ONE WORD ONLY",
+    "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+    "items": [
+     {
+      "q": "Stop using screens about an ______ before going to bed.",
+      "a": [
+       "hour"
+      ],
+      "why": "F 段：stop using screens around an hour before going to bed；about ＝ around。"
+     },
+     {
+      "q": "If you use your phone as an alarm, buy a traditional ______ instead.",
+      "a": [
+       "clock"
+      ],
+      "why": "F 段：People who use their phone as an alarm can buy a cheap traditional clock instead。"
+     },
+     {
+      "q": "Go to bed and get up at the same time every day, including at ______.",
+      "a": [
+       "weekends"
+      ],
+      "why": "F 段：going to bed and getting up at the same time every day, even at weekends；including ＝ even。"
+     },
+     {
+      "q": "Some families ______ evening screen time for both adults and children.",
+      "a": [
+       "restrict"
+      ],
+      "why": "F 段：Some families have also decided to restrict screen time in the evening for both parents and children；adults ＝ parents。"
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "part": 3,
+  "title": "A student project on phones and sleep",
+  "zh": "學生專題：睡前用手機與睡眠",
+  "intro": "You will hear two students, Lena and Sam, talking to their tutor about a project on how using a phone before bed affects sleep.",
+  "roles": [
+   "Tutor",
+   "Lena",
+   "Sam"
+  ],
+  "script": [
+   [
+    0,
+    "Come in, Lena. Hi, Sam. So, you've finished collecting data for your project on phones and sleep. Tell me how it went."
+   ],
+   [
+    1,
+    "Well, we did two things. First we ran an online survey about how students use their phones before bed, and we got over a hundred replies, which was great."
+   ],
+   [
+    0,
+    "That's a good number. And then you did an experiment as well. Was that because I asked you to? I remember I mentioned it in our first meeting."
+   ],
+   [
+    2,
+    "You did mention it, but that wasn't really the reason. When we looked at the survey answers, we weren't sure we could trust them. Lots of people said they stopped using their phone an hour before bed, and we just didn't believe that. People don't always remember what they do, or they give the answer they think is right."
+   ],
+   [
+    1,
+    "So we decided to see what actually happens. We asked volunteers to stop using their phones for one hour before bed, every night for a week, and to keep a sleep diary."
+   ],
+   [
+    0,
+    "Good thinking. How many people took part?"
+   ],
+   [
+    2,
+    "Twenty people signed up at the start. But eight of them gave up after two or three nights, so in the end twelve people completed the whole week."
+   ],
+   [
+    0,
+    "That's quite a common problem with experiments like this. What did people find hardest?"
+   ],
+   [
+    1,
+    "We expected the biggest problem to be the alarm, because most students use their phone as an alarm clock. But we lent everyone a cheap clock, so that was fine."
+   ],
+   [
+    2,
+    "And a couple of people said they forgot and checked a notification without thinking, but that only happened once or twice."
+   ],
+   [
+    1,
+    "The thing almost everyone wrote in their diaries was that they didn't know what to do with that hour. They said they felt really bored without their phones."
+   ],
+   [
+    0,
+    "Interesting. And what about the results? Did the experiment make a difference?"
+   ],
+   [
+    2,
+    "Yes, the clearest result was that people fell asleep faster. On average they fell asleep about twenty minutes sooner than in the week before."
+   ],
+   [
+    0,
+    "And did they sleep for longer overall?"
+   ],
+   [
+    1,
+    "Only a little. The total was about ten minutes more each night, so not really a big change. We also hoped they'd feel more alert in morning lectures, but the diaries didn't really show that. Some said yes, some said no."
+   ],
+   [
+    0,
+    "OK. Now, I'll be honest with you about the experiment. One week is quite short, but I wouldn't ask you to make it longer, because even more people would drop out. And ideally you'd compare them with a second group who carried on as normal, but that's too much for a first-year project. My main point is that with only twelve people, you can't make strong claims. The evidence is interesting, but it's limited, and you need to say that clearly in your report."
+   ],
+   [
+    2,
+    "That's fair. Actually, that brings us to the report. Could we go through the sections we've written?"
+   ],
+   [
+    0,
+    "Of course. Let's start with the introduction."
+   ],
+   [
+    1,
+    "I thought the introduction was fine as it is, but Sam disagrees."
+   ],
+   [
+    2,
+    "It's nearly two pages long, and half of it is general information about sleep. I think we should cut it down to half a page."
+   ],
+   [
+    0,
+    "I agree with Sam. Keep it short and get to your research question quickly."
+   ],
+   [
+    1,
+    "OK, we'll shorten it. Then there's the section with the survey results. At the moment it's just a long list of percentages."
+   ],
+   [
+    0,
+    "That's very hard for a reader to follow. A chart would show the pattern much more quickly."
+   ],
+   [
+    2,
+    "Right, we'll add a chart there. What about the questionnaire itself? We've put all twenty questions in the middle of the methods section."
+   ],
+   [
+    0,
+    "Just describe it briefly there and put the full questionnaire in an appendix at the end."
+   ],
+   [
+    1,
+    "Good idea. Next is the section on the sleep diaries. We've summarised what people said in two paragraphs."
+   ],
+   [
+    0,
+    "The diaries are the most interesting part of your data. I'd like to hear the participants' own words. Could you include some more quotes from them?"
+   ],
+   [
+    2,
+    "Yes, we've got lots. We'll add more examples so the reader can see what people actually wrote."
+   ],
+   [
+    0,
+    "And finally, the conclusion."
+   ],
+   [
+    1,
+    "We say there that using phones before bed causes poor sleep and that students should restrict their phone use."
+   ],
+   [
+    0,
+    "Hmm. That's much too strong, after what we said about the size of your experiment. I don't think changing a few words will fix it. You need to start again and write something more careful."
+   ],
+   [
+    2,
+    "OK, we'll rewrite the whole conclusion, then. Thanks, that's really helpful."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "mcq",
+    "start": 1,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "Why did Lena and Sam decide to do an experiment as well as a survey?",
+      "opts": [
+       "Their tutor told them to.",
+       "They doubted that the survey answers were accurate.",
+       "The survey did not get enough replies."
+      ],
+      "a": "They doubted that the survey answers were accurate.",
+      "why": "導師以為是他建議的，Sam 說 that wasn't really the reason；真正原因是 we weren't sure we could trust them（不相信問卷答案）。問卷有一百多份，不是太少。"
+     },
+     {
+      "q": "How many students completed the experiment?",
+      "opts": [
+       "8",
+       "12",
+       "20"
+      ],
+      "a": "12",
+      "why": "20 人報名、8 人中途放棄，in the end twelve people completed the whole week。"
+     },
+     {
+      "q": "What did most participants find difficult during the experiment?",
+      "opts": [
+       "waking up without a phone alarm",
+       "not checking their notifications",
+       "knowing how to spend the free time"
+      ],
+      "a": "knowing how to spend the free time",
+      "why": "鬧鐘問題借時鐘解決了；忘記看通知 only once or twice；almost everyone … didn't know what to do with that hour。"
+     },
+     {
+      "q": "What was the clearest result of the experiment?",
+      "opts": [
+       "Participants fell asleep more quickly.",
+       "Participants slept for much longer.",
+       "Participants felt more alert in morning lectures."
+      ],
+      "a": "Participants fell asleep more quickly.",
+      "why": "the clearest result was that people fell asleep faster（平均早 20 分鐘）；總睡眠只多約 10 分鐘（not a big change）；早上的課是否較清醒，日記沒有明確顯示。"
+     },
+     {
+      "q": "What is the tutor's main criticism of the experiment?",
+      "opts": [
+       "It involved too few people to support strong claims.",
+       "It should have continued for longer than a week.",
+       "It needed a second group for comparison."
+      ],
+      "a": "It involved too few people to support strong claims.",
+      "why": "導師說不會要求延長時間，對照組對一年級專題太難；My main point is that with only twelve people, you can't make strong claims。"
+     }
+    ]
+   },
+   {
+    "type": "matching",
+    "start": 6,
+    "instructions": "What do the students decide to do with each section of their report? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 6–10.",
+    "options": [
+     [
+      "A",
+      "make it shorter"
+     ],
+     [
+      "B",
+      "add a chart"
+     ],
+     [
+      "C",
+      "move it to the end"
+     ],
+     [
+      "D",
+      "ask the tutor to check it again"
+     ],
+     [
+      "E",
+      "write it again completely"
+     ],
+     [
+      "F",
+      "add more examples"
+     ],
+     [
+      "G",
+      "leave it as it is"
+     ]
+    ],
+    "items": [
+     {
+      "q": "introduction",
+      "a": "A",
+      "why": "Lena 覺得不用改（G 是陷阱），但 Sam 想縮成半頁，導師同意：we'll shorten it。"
+     },
+     {
+      "q": "survey results",
+      "a": "B",
+      "why": "目前只是一長串百分比，A chart would show the pattern … we'll add a chart。"
+     },
+     {
+      "q": "questionnaire",
+      "a": "C",
+      "why": "put the full questionnaire in an appendix at the end；appendix at the end ＝ move it to the end。"
+     },
+     {
+      "q": "sleep diaries",
+      "a": "F",
+      "why": "include some more quotes … We'll add more examples。"
+     },
+     {
+      "q": "conclusion",
+      "a": "E",
+      "why": "導師說改幾個字不夠，You need to start again；we'll rewrite the whole conclusion。"
+     }
+    ]
+   }
+  ]
+ }
+}
