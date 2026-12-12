@@ -1,0 +1,311 @@
+{
+ "n": 14,
+ "date": "2026-12-14",
+ "week": 2,
+ "band": 5,
+ "theme": {
+  "en": "Technology",
+  "zh": "科技"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 4
+  },
+  {
+   "id": "w",
+   "part": 1
+  }
+ ],
+ "title": "Keeping in Touch",
+ "zh": "保持聯絡：通訊科技的演變",
+ "words": [
+  [
+   "invent",
+   "發明",
+   "to design or create something that has not existed before",
+   "invent a machine",
+   "The telephone was invented in 1876.",
+   "create"
+  ],
+  [
+   "transmit",
+   "傳送；傳輸",
+   "to send a signal or message from one place to another",
+   "transmit a message",
+   "The telegraph used electricity to transmit messages along a wire.",
+   "send"
+  ],
+  [
+   "instant",
+   "立即的；即時的",
+   "happening immediately, with no delay",
+   "an instant reply",
+   "Text messages were cheap and instant, so young people loved them.",
+   "immediate"
+  ],
+  [
+   "replace",
+   "取代",
+   "to take the place of something older or less useful",
+   "replace the old system",
+   "Video calls have not completely replaced ordinary phone calls.",
+   "take the place of"
+  ],
+  [
+   "network",
+   "網絡；系統",
+   "a large system of connected lines, wires or computers",
+   "a mobile network",
+   "Within a few decades, a telegraph network covered much of Europe.",
+   "system"
+  ],
+  [
+   "affordable",
+   "負擔得起的；價格合理的",
+   "cheap enough for most people to buy",
+   "an affordable price",
+   "Early mobile phones were far from affordable for ordinary families.",
+   "reasonably priced"
+  ],
+  [
+   "expand",
+   "擴大；擴展",
+   "to become larger in size or area",
+   "expand rapidly",
+   "Mobile networks continued to expand during the 1990s.",
+   "grow"
+  ],
+  [
+   "contact",
+   "聯絡",
+   "to communicate with someone by phone, letter, message, etc.",
+   "contact your family",
+   "Many grandparents learnt to contact their families by video call.",
+   "get in touch with"
+  ]
+ ],
+ "pron": [
+  "transmit",
+  "affordable"
+ ],
+ "pronTips": {
+  "transmit": "當動詞時重音在第二音節：trans-MIT，結尾 -mit 唸 /mɪt/，不要唸成 /maɪt/",
+  "affordable": "重音在第二音節：af-FOR-da-ble，開頭 a 弱化成 /ə/，-able 唸 /əbl/"
+ },
+ "listening": {
+  "part": 4,
+  "title": "A lecture on the history of keeping in touch",
+  "zh": "講座：人們保持聯絡方式的演變",
+  "intro": "You will hear part of a lecture on technology and society about how methods of long-distance communication have changed.",
+  "roles": [
+   "Lecturer"
+  ],
+  "script": [
+   [
+    0,
+    "Good afternoon, everyone. Today's lecture is part of our series on technology and society, and I'm going to look at how the ways we keep in touch with each other have changed over the last two hundred years. I'll focus on four inventions: the telegraph, the telephone, the mobile phone and, finally, the video call. As we go, I'd like you to think about one question: does each new technology replace the old ones, or do they exist side by side?"
+   ],
+   [
+    0,
+    "Let's begin with the telegraph, which was developed in the 1830s and 1840s. It used electricity to transmit messages along a wire. There were no voices, of course. Instead, each letter of the alphabet was changed into a code of short and long signals, and a trained person at the other end wrote the message down. For the first time in history, a message could travel faster than a person on a horse or a train. Within a few decades, a telegraph network covered much of Europe and North America."
+   ],
+   [
+    0,
+    "The biggest challenge was the ocean. Before there was a cable under the Atlantic, news between Europe and America travelled by ship, and it usually took around ten days. The first cable was completed in 1858, and people celebrated in the streets. However, the signal was so weak that sending one short greeting took about sixteen hours. Sadly, the cable stopped working after only about three weeks. A cable that worked well was not laid until 1866, but after that, news could cross the ocean in minutes rather than days."
+   ],
+   [
+    0,
+    "Next, the telephone, which was invented in 1876. Its great advantage was that ordinary people could use it without learning a code. They could simply talk. However, early telephones could not connect to each other directly. If you wanted to make a call, you picked up the phone and spoke to an operator at the local telephone exchange. The operator then connected your line to the other person's line by hand, using cables on a large board. Automatic exchanges slowly took over this work during the twentieth century. For most of that century, though, telephones were fixed to the wall or sat on a table at home, and calls to other countries were very expensive."
+   ],
+   [
+    0,
+    "That brings us to the mobile phone. The first handheld mobile phone went on sale in the United States in 1983. It was about twenty-five centimetres long and weighed nearly eight hundred grams, so people called it 'the brick'. Its battery gave you about thirty minutes of conversation, and then it needed around ten hours to charge. It was also far from affordable: it cost almost four thousand dollars. Over the next twenty years, however, phones became smaller and cheaper, and mobile networks continued to expand, until most adults in many countries owned one."
+   ],
+   [
+    0,
+    "Mobile phones also gave us the text message. The first one was sent in 1992, just before Christmas, and it simply said 'Merry Christmas'. Interestingly, it wasn't sent from a phone. It was typed on a computer and sent to a phone, because phones at that time had no proper keyboard. Text messages were limited to one hundred and sixty characters. People often remember this as one hundred and sixty words, but it was characters, which means letters, numbers, spaces and punctuation. Despite this limit, texting became hugely popular, especially among young people, because it was cheap and instant, and you didn't have to interrupt anyone."
+   ],
+   [
+    0,
+    "Finally, the video call. You might think this is a recent idea, but a picture telephone was actually shown to the public in the 1960s. The picture was small and in black and white, but that wasn't the real reason it failed. The main problem was the cost. A call was so expensive that hardly anyone used it, and the service was closed within a few years. Video calls only became common much later. Faster internet had already made free video calls possible for many years, but what really changed things was 2020, when millions of people were unable to meet face to face. Grandparents who had never made a video call before suddenly learnt to contact their families this way."
+   ],
+   [
+    0,
+    "So, to return to my question: does new technology replace the old? The answer is: not completely. Very few people send telegrams today, but letters are an interesting case. Some people predict that handwritten letters will become popular again. Personally, I don't think that will happen. But they haven't disappeared either. People still send them for special occasions, such as birthdays or to say thank you, and they're valued because they take time and effort. In the next lecture, we'll look at the impact of social media on friendships."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "complete",
+    "start": 1,
+    "limit": "ONE WORD ONLY",
+    "title": "The history of keeping in touch",
+    "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+    "items": [
+     {
+      "q": "Telegraph: each letter was changed into a ______ of short and long signals",
+      "a": [
+       "code"
+      ],
+      "why": "each letter of the alphabet was changed into a code of short and long signals"
+     },
+     {
+      "q": "Before the Atlantic cable, news travelled by ______ and took about ten days",
+      "a": [
+       "ship"
+      ],
+      "why": "news between Europe and America travelled by ship, and it usually took around ten days。horse、train 是前一段提到的干擾。"
+     },
+     {
+      "q": "The first cable (1858) stopped working after about three ______",
+      "a": [
+       "weeks"
+      ],
+      "why": "陷阱：sixteen hours 是傳一則問候所花的時間；cable stopped working after only about three weeks 才是答案。"
+     },
+     {
+      "q": "Early telephones: an ______ at the local exchange connected calls by hand",
+      "a": [
+       "operator"
+      ],
+      "why": "spoke to an operator at the local telephone exchange. The operator then connected your line … by hand"
+     },
+     {
+      "q": "First handheld mobile phone (1983): nicknamed 'the ______'",
+      "a": [
+       "brick"
+      ],
+      "why": "people called it 'the brick'（nicknamed＝called）"
+     },
+     {
+      "q": "First text message (1992): typed on a ______, not on a phone",
+      "a": [
+       "computer"
+      ],
+      "why": "it wasn't sent from a phone. It was typed on a computer and sent to a phone"
+     },
+     {
+      "q": "Text messages: limited to 160 ______",
+      "a": [
+       "characters"
+      ],
+      "why": "陷阱：People often remember this as one hundred and sixty words, but it was characters。"
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "start": 8,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "Why did the picture telephone of the 1960s fail?",
+      "opts": [
+       "It was too expensive to use.",
+       "The picture quality was poor.",
+       "It was difficult to set up."
+      ],
+      "a": "It was too expensive to use.",
+      "why": "The picture was small and in black and white, but that wasn't the real reason … The main problem was the cost。畫質是講者明確否定的干擾。"
+     },
+     {
+      "q": "According to the lecturer, what made video calls common in 2020?",
+      "opts": [
+       "faster internet connections",
+       "people being unable to meet in person",
+       "cheaper mobile phones"
+      ],
+      "a": "people being unable to meet in person",
+      "why": "Faster internet had already made free video calls possible for many years, but what really changed things was 2020, when millions of people were unable to meet face to face。faster internet 是早就存在的條件，不是 2020 的轉折。"
+     },
+     {
+      "q": "What is the lecturer's view of handwritten letters?",
+      "opts": [
+       "They will soon disappear completely.",
+       "They will become popular again.",
+       "They are still used for special occasions."
+      ],
+      "a": "They are still used for special occasions.",
+      "why": "Some people predict … popular again. Personally, I don't think that will happen. But they haven't disappeared either. People still send them for special occasions。"
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task": 1,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子合併",
+    "prompt": "Combine the two sentences using <b>whereas</b>.",
+    "quote": "In 2005, 85% of adults made landline calls every week. Only 2% made video calls.",
+    "must": [
+     "whereas"
+    ],
+    "model": "In 2005, 85% of adults made landline calls every week, whereas only 2% made video calls.",
+    "tip": "whereas 用來對比兩個差很多的數字，放在兩個子句中間，前面通常加逗號。"
+   },
+   {
+    "kind": "Rewrite · 換句型",
+    "prompt": "Rewrite the sentence using <b>rose from</b> … <b>to</b> ….",
+    "quote": "The percentage of adults who sent text messages was 35% in 2005 and 88% in 2025.",
+    "must": [
+     "rose from",
+     "\\bto\\b"
+    ],
+    "model": "The percentage of adults who sent text messages rose from 35% in 2005 to 88% in 2025.",
+    "tip": "rise from A to B 是 Task 1 描述變化最基本的句型；rise 的過去式是 rose，過去分詞是 risen。"
+   }
+  ],
+  "prompt": "The chart below shows the percentage of adults in one country who used five different methods to contact family members at least once a week in 2005, 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "kind": "bar",
+   "title": "Adults who used each method to contact family at least once a week, 2005–2025",
+   "unit": "%",
+   "labels": [
+    "Letters",
+    "Landline calls",
+    "Mobile calls",
+    "Text messages",
+    "Video calls"
+   ],
+   "series": [
+    {
+     "name": "2005",
+     "values": [
+      18,
+      85,
+      60,
+      35,
+      2
+     ]
+    },
+    {
+     "name": "2015",
+     "values": [
+      8,
+      55,
+      82,
+      75,
+      25
+     ]
+    },
+    {
+     "name": "2025",
+     "values": [
+      3,
+      20,
+      78,
+      88,
+      64
+     ]
+    }
+   ]
+  },
+  "model": "The bar chart compares the proportions of adults in one country who used five methods to contact their families at least once a week in 2005, 2015 and 2025.\n\nOverall, traditional methods such as letters and landline calls became much less common over the period, while text messages and video calls grew rapidly. By 2025, text messages had become the most popular method, replacing landline calls, which had been the top choice in 2005.\n\nIn 2005, 85% of adults made landline calls every week, whereas 60% used mobile phones and 35% sent text messages. Letters were used by 18%, and video calls by only 2%. Over the next twenty years, landline calls fell sharply to just 20%, and the figure for letters dropped to only 3%.\n\nIn contrast, the percentage of adults who sent text messages rose from 35% to 88%. Video calls showed the most dramatic increase, climbing from 2% to 25% in 2015 and then to 64% in 2025. Mobile calls rose to 82% in 2015 but then fell slightly to 78% in the final year."
+ }
+}

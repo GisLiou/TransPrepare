@@ -331,5 +331,31 @@
     "id": "r"
    }
   ]
+ },
+ {
+  "n": 14,
+  "date": "2026-12-14",
+  "week": 2,
+  "theme": {
+   "en": "Technology",
+   "zh": "科技"
+  },
+  "title": "Keeping in Touch",
+  "zh": "保持聯絡：通訊科技的演變",
+  "band": 5,
+  "file": "unit-0014.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 4
+   },
+   {
+    "id": "w",
+    "part": 1
+   }
+  ]
  }
 ]
