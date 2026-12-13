@@ -357,5 +357,30 @@
     "part": 1
    }
   ]
+ },
+ {
+  "n": 15,
+  "date": "2026-12-15",
+  "week": 2,
+  "theme": {
+   "en": "Technology",
+   "zh": "科技"
+  },
+  "title": "Older People Online",
+  "zh": "長者與科技：跨越數位落差",
+  "band": 5,
+  "file": "unit-0015.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "w",
+    "part": 2
+   },
+   {
+    "id": "s"
+   }
+  ]
  }
 ]

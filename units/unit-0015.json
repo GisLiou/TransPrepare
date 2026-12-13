@@ -1,0 +1,174 @@
+{
+ "n": 15,
+ "date": "2026-12-15",
+ "week": 2,
+ "band": 5,
+ "theme": {
+  "en": "Technology",
+  "zh": "科技"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "w",
+   "part": 2
+  },
+  {
+   "id": "s"
+  }
+ ],
+ "title": "Older People Online",
+ "zh": "長者與科技：跨越數位落差",
+ "words": [
+  [
+   "elderly",
+   "年長的；長者",
+   "old, used as a polite word for people who are old",
+   "elderly people",
+   "Many elderly people use video calls to see their grandchildren.",
+   "older"
+  ],
+  [
+   "barrier",
+   "障礙；隔閡",
+   "a problem or situation that stops someone from doing something",
+   "a barrier to",
+   "Poor eyesight can be a barrier to using a small phone screen.",
+   "obstacle"
+  ],
+  [
+   "struggle",
+   "努力應付；吃力",
+   "to try very hard to do something that is difficult",
+   "struggle to do something",
+   "My grandfather struggles to remember all his passwords.",
+   "find it hard"
+  ],
+  [
+   "complicated",
+   "複雜的",
+   "difficult to understand or use because it has many parts or steps",
+   "a complicated process",
+   "Booking a train ticket online can be a complicated process for beginners.",
+   "complex"
+  ],
+  [
+   "confidence",
+   "信心；自信",
+   "the feeling that you are able to do something well",
+   "gain confidence",
+   "After a few lessons, she gained the confidence to shop online by herself.",
+   "self-belief"
+  ],
+  [
+   "assist",
+   "協助；幫助",
+   "to help someone do something",
+   "assist someone with something",
+   "Staff at the library can assist visitors with their mobile phones.",
+   "help"
+  ],
+  [
+   "volunteer",
+   "志工；自願做",
+   "a person who does work without being paid, or to offer to do something",
+   "work as a volunteer",
+   "Every Saturday, my sister works as a volunteer at a computer class for older people.",
+   "helper"
+  ],
+  [
+   "patient",
+   "有耐心的",
+   "able to wait calmly or deal with problems without getting angry",
+   "be patient with",
+   "Good teachers are patient with learners who need to hear instructions twice.",
+   "calm"
+  ]
+ ],
+ "pron": [
+  "volunteer",
+  "complicated"
+ ],
+ "pronTips": {
+  "volunteer": "重音在最後一個音節：vol-un-TEER /ˌvɒl.ənˈtɪə/，結尾英式不捲舌，像 \"teer\" 拉長；不要把重音放在開頭",
+  "complicated": "重音在第一音節：COM-pli-cat-ed /ˈkɒm.plɪ.keɪ.tɪd/；-cated 的 a 唸 /eɪ/，結尾 -ed 唸 /ɪd/"
+ },
+ "writing": {
+  "task": 2,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>struggle</b>.",
+    "quote": "A lot of older people find it hard to use online banking.",
+    "must": [
+     "struggl(e|es|ing)"
+    ],
+    "model": "A lot of older people struggle to use online banking.",
+    "tip": "find it hard to 很常見，struggle to do something 更精簡，也是 Problem and solution 題型描述問題時好用的動詞。注意 struggle 後面接 to＋原形動詞。"
+   },
+   {
+    "kind": "Combine · 目的句",
+    "prompt": "Join the two sentences using <b>so that</b>.",
+    "quote": "Libraries could offer free classes. Elderly people would gain confidence with smartphones.",
+    "must": [
+     "so that",
+     "confidence"
+    ],
+    "model": "Libraries could offer free classes so that elderly people can gain confidence with smartphones.",
+    "tip": "so that＋子句（常搭配 can／could）表示目的，寫「解決方法」段落時可以清楚說明每個方法要達到什麼效果。"
+   }
+  ],
+  "prompt": "Many older people find it difficult to use modern technology, such as smartphones and online services. What problems does this cause? What can be done to solve these problems? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "model": "Today, many everyday tasks, from paying bills to booking a doctor's appointment, are done on a smartphone or a website. However, a large number of elderly people struggle to use this technology. This essay will discuss the problems this causes and suggest some possible solutions.\n\nThe most serious problem is that older people may lose access to important services. When banks close their branches and government offices move their forms online, people who cannot use the internet find it difficult to manage their money or apply for help. A second problem is loneliness. Younger family members often share news and photos on social media, so grandparents who are not online can feel left out. Finally, older people who lack experience are more likely to be tricked by fake messages and lose their savings.\n\nThere are several ways to deal with these issues. Firstly, companies should design apps that are less complicated, with larger text and fewer steps, because small screens and confusing menus are a real barrier for many older users. Secondly, free classes could be offered in libraries and community centres so that elderly people can learn basic skills step by step. These classes work best when the teachers are patient and allow learners to practise slowly. In my city, for example, university students work as volunteers and assist older residents with their phones every weekend, and many learners say they have gained a lot of confidence. Lastly, banks and public services should continue to offer a telephone or face-to-face option for people who still cannot go online.\n\nIn conclusion, difficulty with technology can cut older people off from services and from their families, and it can also make them targets for criminals. Simpler design, free local training and offline alternatives could help solve these problems."
+ },
+ "speaking": {
+  "p1": [
+   {
+    "topic": "your phone",
+    "qs": [
+     "How long have you had your current phone?",
+     "What do you mainly use your phone for?",
+     "Would you like to buy a new phone soon? Why or why not?"
+    ]
+   },
+   {
+    "topic": "learning new things",
+    "qs": [
+     "Do you enjoy learning new skills?",
+     "What was the last new thing you learned?",
+     "Do you prefer to learn by yourself or with a teacher?"
+    ]
+   }
+  ],
+  "cue": {
+   "title": "Describe a time when you helped someone use a piece of technology.",
+   "points": [
+    "who you helped",
+    "what technology it was",
+    "how you helped them"
+   ],
+   "end": "and explain how you felt about helping this person.",
+   "followup": "Do people often ask you for help with technology?"
+  },
+  "p3": [
+   [
+    "Why do some older people find new technology difficult to use?",
+    "They did not grow up with computers, some apps are complicated, and problems with eyesight or memory can make small screens hard to use."
+   ],
+   [
+    "Who should be responsible for teaching older people to use technology?",
+    "Families can help at home, but local governments and companies should also provide free classes and simple guides."
+   ],
+   [
+    "Is it fair that more and more services are only available online?",
+    "It is efficient, but it is unfair if there is no other option, so services should keep a phone or face-to-face choice."
+   ],
+   [
+    "Do you think the gap between young and old people in technology skills will disappear in the future?",
+    "Partly — future older people will already know computers, but technology changes so fast that there will probably always be a gap."
+   ]
+  ]
+ }
+}
