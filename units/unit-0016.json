@@ -1,0 +1,501 @@
+{
+ "n": 16,
+ "date": "2026-12-16",
+ "week": 3,
+ "band": 5,
+ "theme": {
+  "en": "Health",
+  "zh": "健康"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 1
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "title": "Walking Your Way to Health",
+ "zh": "走出健康：步行的好處",
+ "words": [
+  [
+   "moderate",
+   "適度的；中等的",
+   "neither very large nor very small; not extreme",
+   "moderate exercise",
+   "Doctors recommend at least 30 minutes of moderate exercise on most days.",
+   "medium"
+  ],
+  [
+   "prevent",
+   "預防；防止",
+   "to stop something from happening",
+   "prevent illness",
+   "Washing your hands regularly can help to prevent colds.",
+   "avoid"
+  ],
+  [
+   "boost",
+   "提升；增強",
+   "to increase or improve something",
+   "boost your mood",
+   "A short walk in the sunshine can boost your energy levels.",
+   "increase"
+  ],
+  [
+   "symptom",
+   "症狀",
+   "a change in the body or mind that shows someone may have an illness",
+   "mild symptoms",
+   "A high temperature is a common symptom of flu.",
+   "sign"
+  ],
+  [
+   "obesity",
+   "肥胖（症）",
+   "the condition of being extremely overweight in a way that is dangerous for health",
+   "childhood obesity",
+   "Too much sugar and too little exercise can lead to obesity.",
+   "being seriously overweight"
+  ],
+  [
+   "stamina",
+   "耐力；體力",
+   "the physical strength to continue doing something for a long time",
+   "build up stamina",
+   "Swimming three times a week helped her build up her stamina.",
+   "endurance"
+  ],
+  [
+   "posture",
+   "姿勢；體態",
+   "the position in which you hold your body when you stand or sit",
+   "good posture",
+   "Sitting at a computer all day can give you poor posture.",
+   "body position"
+  ],
+  [
+   "circulation",
+   "血液循環",
+   "the movement of blood around the body",
+   "improve circulation",
+   "Gentle exercise improves the circulation in your legs.",
+   "blood flow"
+  ]
+ ],
+ "pron": [
+  "posture",
+  "stamina"
+ ],
+ "pronTips": {
+  "posture": "重音在第一音節：POS-ture，-ture 唸 /tʃə/（像 cher），英式 o 是短音 /ɒ/，不要唸成 post-YOUR",
+  "stamina": "重音在第一音節：STAM-i-na，a 是 /æ/（像 cat），中間的 i 輕讀，不要唸成 sta-MI-na"
+ },
+ "listening": {
+  "part": 1,
+  "title": "Joining a leisure centre",
+  "zh": "加入運動中心會員",
+  "intro": "You will hear a man phoning a leisure centre to ask about joining the gym.",
+  "roles": [
+   "Receptionist",
+   "Caller"
+  ],
+  "script": [
+   [
+    0,
+    "Good morning, Riverside Leisure Centre. Emma speaking. How can I help you?"
+   ],
+   [
+    1,
+    "Hello. I'm thinking about joining the gym, and I wanted to ask a few questions about membership."
+   ],
+   [
+    0,
+    "Of course. I'll take a few details first, if that's all right. Can I have your name, please?"
+   ],
+   [
+    1,
+    "Yes, it's Daniel Cartwright."
+   ],
+   [
+    0,
+    "Could you spell your surname for me?"
+   ],
+   [
+    1,
+    "Sure. C, A, R, T, W, R, I, G, H, T."
+   ],
+   [
+    0,
+    "Thank you, Mr Cartwright. And can I ask why you'd like to join? It helps us to suggest the right activities."
+   ],
+   [
+    1,
+    "Well, I started a new office job last year, and I sit at a desk for most of the day. I've put on a bit of weight, but that's not really the main thing. What bothers me is that I get out of breath very quickly. I'd really like to improve my stamina, so I can keep up with my children when we play football in the park."
+   ],
+   [
+    0,
+    "That's a very good reason, and it's one we hear a lot. Now, we have three types of membership. There's family membership, which is sixty pounds a month."
+   ],
+   [
+    1,
+    "I think that's more than I need. My children are a bit young for the gym."
+   ],
+   [
+    0,
+    "Then there's off-peak membership, which is twenty-four pounds a month, but you can only use the centre before four o'clock on weekdays."
+   ],
+   [
+    1,
+    "Ah, that won't work. I'm at work until half past five."
+   ],
+   [
+    0,
+    "In that case, the best option is standard membership. That lets you come in at any time, seven days a week."
+   ],
+   [
+    1,
+    "And how much is that?"
+   ],
+   [
+    0,
+    "It's thirty-eight pounds a month. Oh, sorry, I'm looking at last year's price list. It's actually thirty-five pounds now. We reduced it in September."
+   ],
+   [
+    1,
+    "Thirty-five. That's not bad at all."
+   ],
+   [
+    0,
+    "Before you start using the equipment, every new member has a free induction with one of our trainers. They show you how to use the machines safely and help you plan a routine. We have one on Tuesday evening at seven."
+   ],
+   [
+    1,
+    "Tuesday's difficult, I'm afraid. I take my son to his swimming lessons then. Is there anything at the weekend?"
+   ],
+   [
+    0,
+    "Let me check. Yes, there's a space on Saturday morning."
+   ],
+   [
+    1,
+    "That's perfect. What time?"
+   ],
+   [
+    0,
+    "It starts at nine. No, wait, sorry, the nine o'clock session is full. The next one is at ten."
+   ],
+   [
+    1,
+    "Ten is fine. Is there anything I need to bring?"
+   ],
+   [
+    0,
+    "Just your sports clothes and a padlock for the lockers. We don't provide locks, I'm afraid."
+   ],
+   [
+    1,
+    "OK, I'll remember that. Do you run any classes as well? My doctor said my posture isn't very good because of all the sitting."
+   ],
+   [
+    0,
+    "Yes, we have lots of classes, and they're all included in standard membership. Yoga is very popular, but it's fully booked until next month. There's also indoor cycling, but I'd say that's quite hard if you're just starting out. For posture, I'd really recommend our Pilates class on Thursday evenings. It's designed to strengthen the back and the muscles that support your spine."
+   ],
+   [
+    1,
+    "Pilates. I've never tried it, but I'm happy to give it a go."
+   ],
+   [
+    0,
+    "Great. Oh, one more thing. Before your induction, you'll need to fill in a short health questionnaire on our website."
+   ],
+   [
+    1,
+    "Do I need a letter from my doctor as well?"
+   ],
+   [
+    0,
+    "No, we only ask for that if you have a heart condition or you've had an operation recently. And you don't need to send us a photo for your membership card. We'll take one at reception when you arrive."
+   ],
+   [
+    1,
+    "That's easy, then. And what about parking? I was planning to drive."
+   ],
+   [
+    0,
+    "We do have a car park, but it's usually full on Saturday mornings, and it costs three pounds. There's a bus stop just outside, or if you have a bicycle, there's a covered bike rack right next to the entrance."
+   ],
+   [
+    1,
+    "Actually, I live quite close, so I'll cycle. It'll be a good warm-up anyway."
+   ],
+   [
+    0,
+    "Good idea. So that's Saturday at ten. We'll send you an email to confirm."
+   ],
+   [
+    1,
+    "Thanks very much for your help."
+   ],
+   [
+    0,
+    "You're welcome. See you on Saturday."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "complete",
+    "start": 1,
+    "title": "Riverside Leisure Centre · New member details",
+    "limit": "ONE WORD AND/OR A NUMBER",
+    "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "items": [
+     {
+      "q": "Surname: ______",
+      "a": [
+       "Cartwright"
+      ]
+     },
+     {
+      "q": "Main reason for joining: to improve his ______",
+      "a": [
+       "stamina"
+      ],
+      "why": "他提到變胖了，但說 that's not really the main thing；主要原因是 improve my stamina。"
+     },
+     {
+      "q": "Type of membership: ______",
+      "a": [
+       "standard"
+      ],
+      "why": "family 太多、off-peak 只能平日四點前用，他上班到五點半，所以選 standard。"
+     },
+     {
+      "q": "Monthly cost: £ ______",
+      "a": [
+       "35",
+       "thirty-five",
+       "thirty five",
+       "35.00"
+      ],
+      "why": "先說 £38，馬上更正是去年的價目表，現在是 £35。£60、£24 是其他方案。"
+     },
+     {
+      "q": "Free induction on: ______ morning",
+      "a": [
+       "Saturday",
+       "Sat"
+      ],
+      "why": "星期二晚上七點他要帶兒子上游泳課，改成星期六早上。"
+     },
+     {
+      "q": "Induction time: ______ am",
+      "a": [
+       "10",
+       "ten",
+       "10.00",
+       "10:00"
+      ],
+      "why": "先說九點，但九點的場次已滿，改成十點。"
+     },
+     {
+      "q": "Bring: sports clothes and a ______ for the lockers",
+      "a": [
+       "padlock"
+      ],
+      "why": "中心不提供鎖（We don't provide locks）。"
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "start": 8,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "Which class does the receptionist recommend for the caller?",
+      "opts": [
+       "yoga",
+       "indoor cycling",
+       "Pilates"
+      ],
+      "a": "Pilates",
+      "why": "瑜伽額滿到下個月、飛輪對初學者太難；改善姿勢推薦週四晚上的 Pilates。"
+     },
+     {
+      "q": "What must the caller do before his induction?",
+      "opts": [
+       "get a letter from his doctor",
+       "complete a health questionnaire",
+       "send a photo for his card"
+      ],
+      "a": "complete a health questionnaire",
+      "why": "fill in a short health questionnaire ＝ complete a health questionnaire。醫生證明只有心臟病或剛開過刀才要；照片在櫃台現場拍。"
+     },
+     {
+      "q": "How will the caller travel to the centre?",
+      "opts": [
+       "by car",
+       "by bus",
+       "by bicycle"
+      ],
+      "a": "by bicycle",
+      "why": "他原本想開車，但停車場週六早上常滿又要收費；他住得近，決定騎腳踏車（I'll cycle）。"
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "title": "Walking Your Way to Health",
+  "paras": [
+   [
+    "A",
+    "For most of human history, walking was simply the way people got from one place to another. Today, however, many of us spend most of the day sitting down: at a desk, in a car or in front of a screen. Health experts are increasingly worried about this change, and they are encouraging people to return to the simplest form of exercise there is. Walking needs no special equipment apart from a pair of comfortable shoes, it costs nothing, and almost anyone can do it, whatever their age or level of fitness."
+   ],
+   [
+    "B",
+    "The benefits for the heart are well known. When we walk at a brisk pace, the heart beats faster and pumps more blood around the body. Over time, this improves circulation and makes the heart stronger. Research suggests that people who walk for about 30 minutes on most days are less likely to suffer from heart disease than people who do very little activity. Walking also helps to control blood pressure, which is one of the main causes of heart attacks and strokes."
+   ],
+   [
+    "C",
+    "Walking can also help people to manage their weight. A person who weighs around 70 kilograms burns roughly 150 calories during half an hour of walking at a moderate speed. This may not sound like much, but over weeks and months the effect adds up. Doctors say that walking, together with a healthy diet, is one of the most realistic ways to prevent obesity, because it is easy to fit into daily life. Unlike many sports, it does not require people to join a club or travel to a gym."
+   ],
+   [
+    "D",
+    "The mind benefits too. Several studies have found that even a short walk can boost a person's mood and reduce feelings of stress. Walking outdoors, especially in parks or near trees, seems to be particularly effective. In one experiment, volunteers who walked for 50 minutes in a park felt calmer and performed better on a memory test than those who walked for the same length of time next to a busy road. Some doctors now suggest regular walks to patients who have mild symptoms of anxiety or depression, alongside other kinds of treatment."
+   ],
+   [
+    "E",
+    "Older people have a great deal to gain. As we age, our muscles become weaker and our bones become thinner, which increases the risk of falls. Regular walking keeps the leg muscles strong and improves balance. It also builds stamina, so that everyday activities such as climbing stairs or carrying shopping become less tiring. Many towns now organise free group walks for older residents. These walks have an added benefit: they give people the chance to meet others and make new friends."
+   ],
+   [
+    "F",
+    "How much walking is enough? A popular target is 10,000 steps a day, but this number did not come from scientific research. It was first used in Japan in the 1960s to advertise one of the earliest step counters, probably because it was a round number that was easy to remember. More recent studies suggest that people can gain clear health benefits from fewer steps than this, and that adding even a few hundred extra steps a day is better than doing nothing."
+   ],
+   [
+    "G",
+    "Finally, the way people walk matters as well as the distance they cover. Experts recommend keeping a good posture: the head should be up, the shoulders relaxed and the arms swinging naturally. Looking down at a phone while walking can cause neck pain and makes accidents more likely. For people who find it hard to get started, the advice is simple: begin with short walks, gradually increase the distance, and choose a route that is pleasant enough to look forward to."
+   ]
+  ],
+  "glossary": [
+   [
+    "brisk",
+    "quick and full of energy"
+   ],
+   [
+    "stroke",
+    "a sudden illness in which blood stops flowing to part of the brain"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "headings",
+    "start": 1,
+    "instructions": "The reading passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–G from the list of headings below. Write the correct number, i–viii.",
+    "headings": [
+     "The effect of walking on mental health",
+     "Why walking in cities is more dangerous than in the countryside",
+     "Benefits for people in later life",
+     "Why walking is good for the heart",
+     "Choosing the right shoes for walking",
+     "The origin of a well-known daily target",
+     "A realistic way to control weight",
+     "Advice on walking in the correct way"
+    ],
+    "items": [
+     {
+      "para": "B",
+      "a": "iv",
+      "why": "B 段：快走讓心跳加快、改善血液循環、降低心臟病風險、幫助控制血壓，主旨是對心臟的好處。"
+     },
+     {
+      "para": "C",
+      "a": "vii",
+      "why": "C 段：manage their weight、burns roughly 150 calories、one of the most realistic ways to prevent obesity。"
+     },
+     {
+      "para": "D",
+      "a": "i",
+      "why": "D 段：The mind benefits too，走路能提振心情、減輕壓力，醫生建議有焦慮、憂鬱症狀的病人走路。段落比較了公園與大馬路旁散步，但講的是心情與記憶，不是危險（ii 是干擾）。"
+     },
+     {
+      "para": "E",
+      "a": "iii",
+      "why": "E 段開頭 Older people have a great deal to gain，later life ＝ older people。"
+     },
+     {
+      "para": "F",
+      "a": "vi",
+      "why": "F 段說明一天一萬步的由來：1960 年代日本計步器的廣告，不是來自科學研究。well-known daily target ＝ popular target of 10,000 steps a day。"
+     },
+     {
+      "para": "G",
+      "a": "viii",
+      "why": "G 段：建議保持良好姿勢、走路別低頭看手機、從短距離開始。A 段只順帶提到舒適的鞋子，沒有談怎麼挑鞋（v 是干擾）。"
+     }
+    ]
+   },
+   {
+    "type": "tfng",
+    "start": 7,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "People who walk for half an hour on most days have a lower risk of heart disease than very inactive people.",
+      "a": "TRUE",
+      "why": "B 段：people who walk for about 30 minutes on most days are less likely to suffer from heart disease than people who do very little activity。half an hour ＝ 30 minutes。"
+     },
+     {
+      "q": "Walking at a moderate speed for 30 minutes burns more calories than swimming for the same length of time.",
+      "a": "NOT GIVEN",
+      "why": "C 段只說走路半小時約消耗 150 大卡，完全沒有和游泳比較。"
+     },
+     {
+      "q": "In one experiment, people who walked beside a busy road did better on a memory test than people who walked in a park.",
+      "a": "FALSE",
+      "why": "D 段：在公園走的人 felt calmer and performed better on a memory test，表現較好的是公園組，和題目相反。"
+     },
+     {
+      "q": "Some towns offer group walks for older residents without charging them.",
+      "a": "TRUE",
+      "why": "E 段：Many towns now organise free group walks for older residents。free ＝ without charging。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 11,
+    "limit": "ONE WORD ONLY",
+    "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+    "items": [
+     {
+      "q": "Walking helps to control blood ______, which is a main cause of heart attacks.",
+      "a": [
+       "pressure"
+      ],
+      "why": "B 段：Walking also helps to control blood pressure, which is one of the main causes of heart attacks and strokes。"
+     },
+     {
+      "q": "Weaker muscles and thinner bones make ______ more likely as people get older.",
+      "a": [
+       "falls"
+      ],
+      "why": "E 段：our muscles become weaker and our bones become thinner, which increases the risk of falls。increases the risk ＝ make … more likely。"
+     },
+     {
+      "q": "Looking at a ______ while walking may lead to neck pain.",
+      "a": [
+       "phone"
+      ],
+      "why": "G 段：Looking down at a phone while walking can cause neck pain。cause ＝ lead to。"
+     }
+    ]
+   }
+  ]
+ }
+}
