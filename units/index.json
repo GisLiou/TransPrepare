@@ -407,5 +407,30 @@
     "id": "r"
    }
   ]
+ },
+ {
+  "n": 17,
+  "date": "2026-12-17",
+  "week": 3,
+  "theme": {
+   "en": "Health",
+   "zh": "健康"
+  },
+  "title": "What's on Our Plates?",
+  "zh": "餐盤裡的變化：現代人的飲食習慣",
+  "band": 5,
+  "file": "unit-0017.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "w",
+    "part": 1
+   },
+   {
+    "id": "s"
+   }
+  ]
  }
 ]

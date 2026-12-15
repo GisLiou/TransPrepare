@@ -1,0 +1,205 @@
+{
+ "n": 17,
+ "date": "2026-12-17",
+ "week": 3,
+ "theme": {
+  "en": "Health",
+  "zh": "健康"
+ },
+ "title": "What's on Our Plates?",
+ "zh": "餐盤裡的變化：現代人的飲食習慣",
+ "band": 5,
+ "words": [
+  [
+   "diet",
+   "飲食；日常吃的食物",
+   "the food that a person usually eats",
+   "a healthy diet",
+   "Fruit and vegetables are an important part of a healthy diet.",
+   "eating habits"
+  ],
+  [
+   "nutrition",
+   "營養",
+   "the process of getting the food that your body needs to grow and stay healthy",
+   "good nutrition",
+   "Good nutrition helps children grow and do well at school.",
+   "nourishment"
+  ],
+  [
+   "ingredient",
+   "食材；成分",
+   "one of the foods that you use to make a dish",
+   "fresh ingredients",
+   "The soup is made with only five fresh ingredients.",
+   "component"
+  ],
+  [
+   "consume",
+   "吃；喝；消耗",
+   "to eat or drink something",
+   "consume too much sugar",
+   "Many teenagers consume too much sugar every day.",
+   "eat or drink"
+  ],
+  [
+   "portion",
+   "一份（食物）的量",
+   "the amount of food that is given to one person",
+   "a large portion",
+   "The restaurant serves large portions, so we often share a dish.",
+   "serving"
+  ],
+  [
+   "balanced",
+   "均衡的",
+   "having the right amounts of different things",
+   "a balanced meal",
+   "A balanced meal includes vegetables, protein and grains.",
+   "well-proportioned"
+  ],
+  [
+   "processed",
+   "加工的（食品）",
+   "changed or treated in a factory before it is sold",
+   "processed food",
+   "Processed food often contains a lot of salt and fat.",
+   "factory-made"
+  ],
+  [
+   "appetite",
+   "食慾；胃口",
+   "the feeling that you want to eat",
+   "lose your appetite",
+   "Eating snacks in the afternoon can spoil your appetite for dinner.",
+   "hunger"
+  ]
+ ],
+ "pron": [
+  "ingredient",
+  "appetite"
+ ],
+ "pronTips": {
+  "ingredient": "重音在第二音節：in-GRE-di-ent，gre 唸 /ɡriː/（長音，像 green 去掉 n），共四個音節，不要漏掉 di",
+  "appetite": "重音在第一音節：AP-pe-tite，結尾 -tite 唸 /taɪt/（像 tight），不要唸成 /tiːt/"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "w",
+   "part": 1
+  },
+  {
+   "id": "s"
+  }
+ ],
+ "writing": {
+  "task": 1,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>more than doubled</b>.",
+    "quote": "The share of spending on ready meals rose from 12% to 27%.",
+    "must": [
+     "more than doubled"
+    ],
+    "model": "The share of spending on ready meals more than doubled, from 12% to 27%.",
+    "tip": "12% 的兩倍是 24%，27% 超過兩倍，所以用 more than doubled。用倍數描述變化，比只寫 rose 更能凸顯重點。"
+   },
+   {
+    "kind": "Rewrite · 比例的說法",
+    "prompt": "Rewrite the sentence using <b>accounted for</b>.",
+    "quote": "In 2025, 25% of the money was spent on meat and fish.",
+    "must": [
+     "accounted for",
+     "25 ?%|25 per ?cent|a quarter|one quarter|twenty-five per ?cent"
+    ],
+    "model": "In 2025, meat and fish accounted for a quarter of the money spent.",
+    "tip": "圓餅圖常用 A accounted for＋比例，意思是「A 占了多少」。25% 也可以寫成 a quarter，避免一直重複數字。"
+   }
+  ],
+  "prompt": "The charts below show how households in one country divided their spending between four types of food in 1995 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "kind": "pie",
+   "title": "Household spending on four types of food, 1995 and 2025",
+   "unit": "%",
+   "labels": [
+    "Fruit and vegetables",
+    "Meat and fish",
+    "Bread and cereals",
+    "Ready meals"
+   ],
+   "series": [
+    {
+     "name": "1995",
+     "values": [
+      24,
+      34,
+      30,
+      12
+     ]
+    },
+    {
+     "name": "2025",
+     "values": [
+      28,
+      25,
+      20,
+      27
+     ]
+    }
+   ]
+  },
+  "model": "The two pie charts compare how households in one country divided their spending between four types of food in 1995 and 2025.\n\nOverall, the share spent on ready meals grew sharply, while meat and fish, and bread and cereals, both became less important. Spending was also divided more evenly between the four groups at the end of the period than at the beginning.\n\nIn 1995, meat and fish made up the largest share of spending, at 34%, followed by bread and cereals, at 30%. Together, these two groups accounted for almost two thirds of the total. By 2025, however, the figure for meat and fish had fallen to 25%, and bread and cereals had dropped by ten percentage points to 20%, which was the smallest share in that year.\n\nIn contrast, the proportion of money spent on ready meals more than doubled, from 12% to 27%. As a result, this type of processed food went from being the smallest category to the second largest. Fruit and vegetables saw a smaller rise, from 24% to 28%, but this was enough to make them the largest group in 2025, just ahead of ready meals."
+ },
+ "speaking": {
+  "p1": [
+   {
+    "topic": "food",
+    "qs": [
+     "What kind of food do you like most?",
+     "Is there any food that you disliked as a child but like now?",
+     "Do you usually eat breakfast?"
+    ]
+   },
+   {
+    "topic": "eating out",
+    "qs": [
+     "How often do you eat in restaurants or cafés?",
+     "Do you prefer eating out with friends or with your family?",
+     "What kind of restaurants are popular in your area?"
+    ]
+   }
+  ],
+  "cue": {
+   "title": "Describe a healthy meal that you enjoyed.",
+   "points": [
+    "what you ate",
+    "where and when you had it",
+    "who you ate it with"
+   ],
+   "end": "and explain why you enjoyed this healthy meal.",
+   "followup": "Would you like to have this meal again?"
+  },
+  "p3": [
+   [
+    "Why do many people find it difficult to eat a balanced diet?",
+    "They are busy and tired after work, fast food is cheap and easy to find, and fresh ingredients take time to prepare."
+   ],
+   [
+    "How have people's eating habits changed in your country in recent years?",
+    "People eat out or order deliveries more often and cook less; on the other hand, many pay more attention to what is in their food."
+   ],
+   [
+    "Who should teach children about good nutrition: parents or schools?",
+    "Both: parents set an example at home every day, while schools can explain the facts and serve healthy lunches."
+   ],
+   [
+    "Do you think people will consume more processed food in the future?",
+    "Probably yes, because life is busy and these products are convenient; however, clearer food labels may lead some people to choose fresh food."
+   ]
+  ]
+ }
+}
