@@ -432,5 +432,30 @@
     "id": "s"
    }
   ]
+ },
+ {
+  "n": 18,
+  "date": "2026-12-18",
+  "week": 3,
+  "theme": {
+   "en": "Health",
+   "zh": "健康"
+  },
+  "title": "The Power of Sleep",
+  "zh": "睡眠的力量：睡得好才健康",
+  "band": 5,
+  "file": "unit-0018.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 2
+   },
+   {
+    "id": "r"
+   }
+  ]
  }
 ]

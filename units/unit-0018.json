@@ -1,0 +1,503 @@
+{
+ "n": 18,
+ "date": "2026-12-18",
+ "week": 3,
+ "band": 5,
+ "theme": {
+  "en": "Health",
+  "zh": "健康"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 2
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "title": "The Power of Sleep",
+ "zh": "睡眠的力量：睡得好才健康",
+ "words": [
+  [
+   "exhausted",
+   "精疲力盡的",
+   "extremely tired",
+   "feel completely exhausted",
+   "After working all night, the nurse was completely exhausted.",
+   "very tired"
+  ],
+  [
+   "recover",
+   "恢復；康復",
+   "to become healthy or strong again after an illness or hard work",
+   "recover from an illness",
+   "It took him two weeks to recover from the flu.",
+   "get better"
+  ],
+  [
+   "adolescent",
+   "青少年",
+   "a young person who is changing from a child into an adult",
+   "a healthy adolescent",
+   "An adolescent usually needs more sleep than an adult.",
+   "teenager"
+  ],
+  [
+   "nap",
+   "小睡；午睡",
+   "a short sleep, especially during the day",
+   "take a short nap",
+   "She often takes a nap for twenty minutes after lunch.",
+   "short sleep"
+  ],
+  [
+   "duration",
+   "持續時間",
+   "the length of time that something lasts",
+   "the duration of sleep",
+   "The duration of the course is six weeks.",
+   "length of time"
+  ],
+  [
+   "temperature",
+   "溫度；體溫",
+   "how hot or cold a place, an object or a person is",
+   "room temperature",
+   "Keep the temperature of your bedroom fairly low at night.",
+   "level of heat"
+  ],
+  [
+   "appointment",
+   "預約；約診",
+   "an arrangement to see someone at a fixed time",
+   "make an appointment",
+   "I have an appointment with the doctor at ten o'clock.",
+   "arranged meeting"
+  ],
+  [
+   "treatment",
+   "治療",
+   "something that is done to cure an illness or a health problem",
+   "receive medical treatment",
+   "The clinic offers treatment for people who cannot sleep.",
+   "medical care"
+  ]
+ ],
+ "pron": [
+  "adolescent",
+  "temperature"
+ ],
+ "pronTips": {
+  "adolescent": "重音在第三音節：ad-o-LES-cent /ˌædəˈlesnt/，sc 只唸 /s/，c 不發 /k/",
+  "temperature": "重音在第一音節：TEM-pruh-chuh /ˈtemprətʃə/，中間的 e 常省略，-ture 唸 /tʃə/"
+ },
+ "listening": {
+  "part": 2,
+  "title": "A tour of a new health and wellbeing centre",
+  "zh": "新健康園區導覽介紹",
+  "intro": "You will hear a manager talking to a group of local residents about a new health and wellbeing centre.",
+  "roles": [
+   "Centre manager"
+  ],
+  "script": [
+   [
+    0,
+    "Good morning, everyone, and welcome to the Oakfield Health and Wellbeing Centre. My name's Helen Marsh, and I'm the centre manager. We only opened three weeks ago, so I'd like to tell you a bit about the place, explain where everything is on the plan, and then say something about our classes."
+   ],
+   [
+    0,
+    "First, a little history. People often ask me if this was once a hospital, because the main building looks rather old. Well, it wasn't. And it wasn't part of the shoe factory either. That was on the other side of the road. In fact, for almost eighty years this was a primary school. Some of you may even have studied here! When the school moved to a larger site, the town council bought the land, and the work took about two years."
+   ],
+   [
+    0,
+    "Now, many of you will want to see one of our doctors or nurses, so let me explain how to make an appointment. We're building a new website, and one day you'll be able to book online, but it won't be ready until the spring. And please don't come and queue at the reception desk, because the staff there are busy with patients who are arriving. So for now, the thing to do is to ring us. The telephone lines are open from eight in the morning, Monday to Friday."
+   ],
+   [
+    0,
+    "Right, let's look at the plan of the site. North is at the top. You came in through the main gate, at the bottom of the plan, and the main path goes straight up from there to the north. About halfway up, it crosses another path, which runs from west to east. You can see two places already marked: the pond and the medical centre."
+   ],
+   [
+    0,
+    "Let's begin with the pharmacy, where you can collect your medicine. A lot of people look for it inside the medical centre, but it actually has its own building. As you come in through the main gate, it's immediately on your right. The little building opposite it, on your left as you come in, is just a shelter for bicycles."
+   ],
+   [
+    0,
+    "Next, the community garden, where local people grow fruit and vegetables together. From the main gate, walk up to the place where the two paths cross, and turn left. Go along towards the west end of the path. You'll see the pond on your left, and the garden is on your right, directly across the path from the pond."
+   ],
+   [
+    0,
+    "Then there's the fitness studio. This time, when you come from the gate and reach the point where the paths cross, turn right, not left. Walk all the way to the east end of that path. The fitness studio is on your right, in the south-east corner of the site."
+   ],
+   [
+    0,
+    "Now, something we're very proud of, the sleep clinic. It offers treatment for people who have had trouble sleeping for a long time. From the main gate, go straight on, past the place where the paths cross. You'll have the medical centre on your right, and the sleep clinic is opposite it, on the left-hand side of the main path. Please don't confuse it with the building on the far side of the medical centre, in the east. Those are staff offices, and they're not open to the public."
+   ],
+   [
+    0,
+    "And finally, the café. If you're exhausted after all that walking, just follow the main path as far as it goes. The café is right at the top, at the northern end of the path. It does very good soup, and there are tables outside in the summer."
+   ],
+   [
+    0,
+    "OK, let me finish with three of our classes. The first is the Better Sleep course. It's on Tuesday evenings, its duration is six weeks, and it costs twenty pounds. We still have several places, but you can't simply sign up for this one. You need a letter from your doctor first, so that we know the course is right for you."
+   ],
+   [
+    0,
+    "Then there's the Healthy Cooking class. That's on Saturday mornings, as it has been from the start. There's a small charge of four pounds for the food you use. You don't need any experience, and it's not only for adults. Parents are welcome to bring their children, and there are easy jobs for the little ones, such as washing and mixing. There are a few places left for this month."
+   ],
+   [
+    0,
+    "The last one is the Walking Group, which is for adults only. Now, if you've picked up one of our leaflets, please be careful, because it says the group meets on Mondays. It did at first, but so many people were working that day that we now meet on Wednesdays instead, at half past ten. It's free for members, and visitors pay two pounds. You don't have to book, as there's always room for more."
+   ],
+   [
+    0,
+    "Right, that's all from me. Does anyone have any questions before we start walking round?"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "mcq",
+    "start": 1,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "What was the site used for in the past?",
+      "opts": [
+       "a hospital",
+       "a school",
+       "a factory"
+      ],
+      "a": "a school",
+      "why": "for almost eighty years this was a primary school。hospital 是大家的誤會（it wasn't）；鞋廠在馬路對面，也不是這裡。"
+     },
+     {
+      "q": "At the moment, how should people make an appointment?",
+      "opts": [
+       "by telephone",
+       "on the website",
+       "at the reception desk"
+      ],
+      "a": "by telephone",
+      "why": "for now, the thing to do is to ring us（ring ＝ telephone）。網站要到春天才好；也請大家不要到櫃台排隊。"
+     }
+    ]
+   },
+   {
+    "type": "map",
+    "start": 3,
+    "instructions": "Label the plan below. Write the correct letter, A–G, next to Questions 3–7.",
+    "map": {
+     "roads": [
+      [
+       50,
+       14,
+       50,
+       57
+      ],
+      [
+       6,
+       40,
+       94,
+       40
+      ]
+     ],
+     "places": [
+      {
+       "name": "Medical centre",
+       "x": 56,
+       "y": 20,
+       "w": 24,
+       "h": 12
+      },
+      {
+       "name": "Pond",
+       "x": 10,
+       "y": 46,
+       "w": 20,
+       "h": 10
+      }
+     ],
+     "entrance": {
+      "x": 50,
+      "y": 61,
+      "label": "Main gate"
+     },
+     "letters": [
+      {
+       "l": "A",
+       "x": 40,
+       "y": 54
+      },
+      {
+       "l": "B",
+       "x": 60,
+       "y": 54
+      },
+      {
+       "l": "C",
+       "x": 88,
+       "y": 50
+      },
+      {
+       "l": "D",
+       "x": 20,
+       "y": 30
+      },
+      {
+       "l": "E",
+       "x": 50,
+       "y": 8
+      },
+      {
+       "l": "F",
+       "x": 89,
+       "y": 26
+      },
+      {
+       "l": "G",
+       "x": 40,
+       "y": 26
+      }
+     ]
+    },
+    "items": [
+     {
+      "q": "Pharmacy",
+      "a": "B",
+      "why": "一進大門就在右手邊（immediately on your right）。對面左手邊的 A 是腳踏車棚；藥局也不在 medical centre 裡面（干擾）。"
+     },
+     {
+      "q": "Community garden",
+      "a": "D",
+      "why": "在路口左轉往西走，池塘在左手邊，花園在右手邊（北側），隔著小路正對池塘。"
+     },
+     {
+      "q": "Fitness studio",
+      "a": "C",
+      "why": "在路口右轉走到最東端，右手邊（南側），south-east corner。"
+     },
+     {
+      "q": "Sleep clinic",
+      "a": "G",
+      "why": "直走過路口，medical centre 在右手邊，睡眠診所在它對面、主路的左側。F 是員工辦公室，是干擾。"
+     },
+     {
+      "q": "Café",
+      "a": "E",
+      "why": "沿主路走到底，right at the top, at the northern end of the path。"
+     }
+    ]
+   },
+   {
+    "type": "matching",
+    "start": 8,
+    "instructions": "What does the speaker say about each of the following classes? Choose THREE answers from the box and write the correct letter, A–E, next to Questions 8–10.",
+    "options": [
+     [
+      "A",
+      "It is suitable for families."
+     ],
+     [
+      "B",
+      "It is free for everyone."
+     ],
+     [
+      "C",
+      "It now takes place on a different day."
+     ],
+     [
+      "D",
+      "It is already full."
+     ],
+     [
+      "E",
+      "People need a doctor's letter to join."
+     ]
+    ],
+    "items": [
+     {
+      "q": "Better Sleep course",
+      "a": "E",
+      "why": "You need a letter from your doctor first。費用 20 鎊（不是 B），還有名額（不是 D）。"
+     },
+     {
+      "q": "Healthy Cooking class",
+      "a": "A",
+      "why": "Parents are welcome to bring their children ＝ suitable for families。時間一直是星期六（不是 C），材料費 4 鎊（不是 B）。"
+     },
+     {
+      "q": "Walking Group",
+      "a": "C",
+      "why": "傳單寫星期一，但 we now meet on Wednesdays instead。只有會員免費，訪客付 2 鎊（不是 B）；只限成人（不是 A）。"
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "title": "Why a Good Night's Sleep Matters",
+  "paras": [
+   [
+    "A",
+    "Most people spend about a third of their lives asleep, but for a long time scientists knew very little about what happens during those hours. Many of them believed that the brain simply switched off at night, like a lamp, and did nothing until morning. This idea began to change in the 1950s, when researchers started to record the electrical activity of the brain while volunteers slept. They found that a sleeping brain is often very busy. Today, sleep is seen as one of the most important things we can do for our health, together with eating well and taking exercise."
+   ],
+   [
+    "B",
+    "We do not sleep in the same way all night. Instead, we pass through several stages, which together form a cycle of about 90 minutes. Adults usually complete four to six of these cycles each night. In deep sleep, the heart slows down, the muscles relax and the body repairs itself. This stage is longest in the first part of the night. In another stage, called REM sleep, the eyes move quickly and the brain is almost as active as it is during the day. This is when we have our clearest dreams. REM sleep becomes longer towards the morning, so people who get up very early may lose a large part of it."
+   ],
+   [
+    "C",
+    "The amount of sleep we need depends on our age. Newborn babies may sleep for up to 17 hours a day, while children at primary school need between nine and twelve hours. Most experts say that adults should sleep for at least seven hours a night. It is often said that older people need much less sleep than this, but that is not correct. They need about the same amount as other adults. The difference is that their sleep is lighter, and they wake up more often during the night. Duration is not the only thing that matters, therefore. The quality of sleep is important too."
+   ],
+   [
+    "D",
+    "Teenagers are a special case. An adolescent needs eight to ten hours, but many get far less. Parents often blame mobile phones or too much homework, and these can certainly make the problem worse. However, the main reason is a natural one. During the teenage years, the body clock moves, and the chemical that makes us feel sleepy is released later in the evening. This means that many teenagers cannot easily fall asleep before eleven o'clock, although they still have to get up early for lessons. In 2016, the American city of Seattle decided to start the day at its high schools almost an hour later. Researchers found that students then slept for about half an hour longer on school nights, and that their marks in one subject were higher than before."
+   ],
+   [
+    "E",
+    "What happens when we do not get enough sleep? The first effects are on the brain. We find it harder to concentrate, we forget things and we react more slowly. Studies have shown that a person who has been awake for 17 hours may perform some tasks as badly as someone who has drunk alcohol. This is why it is so dangerous to drive when we are exhausted. The body suffers as well. In one experiment, 153 healthy adults first reported how long they slept each night. They were then given a cold virus. Those who usually slept for less than seven hours were almost three times more likely to catch a cold than those who slept for eight hours or more."
+   ],
+   [
+    "F",
+    "Can we recover the sleep that we have lost? A short nap may help. In a well-known study, pilots on long flights were allowed to rest in their seats while another pilot flew the plane. They slept for only about 26 minutes, but they were more alert during landing than pilots who had not slept. However, timing is important. People who sleep for too long in the day, or who lie down late in the afternoon, often find it difficult to fall asleep at night. Many workers also try to solve the problem by staying in bed until midday at the weekend. Research suggests that this helps only a little, and it can make it harder to get up on Monday."
+   ],
+   [
+    "G",
+    "Fortunately, simple changes can make a big difference. Experts advise us to go to bed and get up at the same time every day. The bedroom should be dark, quiet and cool, and a temperature of around 18 degrees is comfortable for most people. It is also a good idea to avoid caffeine after lunch, because it can stay in the body for many hours. It is found not only in coffee but also in tea and some soft drinks. Anyone who has slept badly for more than a few weeks should make an appointment with a doctor. Before the visit, it is useful to keep a diary of sleeping times for two weeks. This helps the doctor to find the cause and choose the right treatment."
+   ]
+  ],
+  "glossary": [
+   [
+    "REM sleep",
+    "rapid eye movement sleep, a stage of sleep in which the eyes move quickly"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "matchinfo",
+    "start": 1,
+    "instructions": "The reading passage has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G.",
+    "items": [
+     {
+      "q": "a comparison between the effects of tiredness and the effects of alcohol",
+      "a": "E",
+      "why": "E 段：a person who has been awake for 17 hours may perform some tasks as badly as someone who has drunk alcohol。"
+     },
+     {
+      "q": "a description of an old belief about the brain during sleep",
+      "a": "A",
+      "why": "A 段：Many of them believed that the brain simply switched off at night，後來才被推翻，是「舊觀念」。"
+     },
+     {
+      "q": "an example of a place where students were allowed to start school later",
+      "a": "D",
+      "why": "D 段：Seattle 讓高中上課時間延後將近一小時。"
+     },
+     {
+      "q": "a warning about sleeping at the wrong time of day",
+      "a": "F",
+      "why": "F 段：timing is important，白天睡太久或傍晚才躺下，晚上會睡不著。"
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "start": 5,
+    "instructions": "Choose the correct letter, A, B, C or D.",
+    "items": [
+     {
+      "q": "According to paragraph B, what happens during deep sleep?",
+      "opts": [
+       "People have their clearest dreams.",
+       "The eyes move quickly.",
+       "The body repairs itself.",
+       "The brain is almost as active as in the day."
+      ],
+      "a": "The body repairs itself.",
+      "why": "B 段：In deep sleep, … the body repairs itself。其他三項都是 REM sleep 的特徵。"
+     },
+     {
+      "q": "What does the writer say about older people in paragraph C?",
+      "opts": [
+       "They need much less sleep than other adults.",
+       "They wake more frequently at night.",
+       "They sleep more deeply than other adults.",
+       "They should sleep longer than children."
+      ],
+      "a": "They wake more frequently at night.",
+      "why": "C 段：they wake up more often during the night（more often ＝ more frequently）。需要較少睡眠是 not correct 的說法；睡得較淺（lighter），不是較深。"
+     },
+     {
+      "q": "What is the main reason why many teenagers go to sleep late?",
+      "opts": [
+       "Their bodies become ready for sleep later.",
+       "They have too much homework.",
+       "They use their phones at night.",
+       "They do not need to get up early."
+      ],
+      "a": "Their bodies become ready for sleep later.",
+      "why": "D 段：the main reason is a natural one，讓人想睡的化學物質較晚分泌。手機與作業只是讓情況更糟，不是主因。"
+     },
+     {
+      "q": "The experiment described in paragraph E showed that",
+      "opts": [
+       "having a cold makes people sleep for longer.",
+       "people who slept for eight hours never became ill.",
+       "most of the 153 adults slept badly.",
+       "people who slept less were more likely to become ill."
+      ],
+      "a": "people who slept less were more likely to become ill.",
+      "why": "E 段：睡不到七小時的人感冒機率幾乎是三倍。文章沒說睡滿八小時的人「從不」生病，也沒說多數受試者睡不好。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 9,
+    "title": "How to deal with lost sleep",
+    "limit": "ONE WORD ONLY",
+    "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+    "items": [
+     {
+      "q": "Pilots who had a short sleep were more alert during ______.",
+      "a": [
+       "landing"
+      ],
+      "why": "F 段：they were more alert during landing than pilots who had not slept。"
+     },
+     {
+      "q": "Staying in bed until midday at the ______ helps only a little.",
+      "a": [
+       "weekend"
+      ],
+      "why": "F 段：staying in bed until midday at the weekend … helps only a little。"
+     },
+     {
+      "q": "A good bedroom is dark, quiet and ______.",
+      "a": [
+       "cool"
+      ],
+      "why": "G 段：The bedroom should be dark, quiet and cool。"
+     },
+     {
+      "q": "In the afternoon, do not have drinks that contain ______.",
+      "a": [
+       "caffeine"
+      ],
+      "why": "G 段：avoid caffeine after lunch；after lunch ＝ in the afternoon，咖啡、茶和部分汽水都含有它。"
+     },
+     {
+      "q": "Before seeing a doctor, write down your sleeping times in a ______.",
+      "a": [
+       "diary"
+      ],
+      "why": "G 段：Before the visit, it is useful to keep a diary of sleeping times；keep a diary ＝ write down。"
+     }
+    ]
+   }
+  ]
+ }
+}
