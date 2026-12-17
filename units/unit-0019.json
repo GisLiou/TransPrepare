@@ -1,0 +1,175 @@
+{
+ "n": 19,
+ "date": "2026-12-19",
+ "week": 3,
+ "band": 5,
+ "theme": {
+  "en": "Health",
+  "zh": "健康"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "w",
+   "part": 2
+  },
+  {
+   "id": "s"
+  }
+ ],
+ "title": "Looking After Your Mind",
+ "zh": "照顧你的心：愈來愈受重視的心理健康",
+ "words": [
+  [
+   "wellbeing",
+   "身心健康；幸福安康",
+   "the state of feeling healthy, comfortable and happy",
+   "improve your wellbeing",
+   "Spending time with friends is good for your wellbeing.",
+   "health and happiness"
+  ],
+  [
+   "anxious",
+   "焦慮的；擔心的",
+   "worried or nervous about something",
+   "feel anxious about",
+   "Many students feel anxious about their exam results.",
+   "worried"
+  ],
+  [
+   "cope",
+   "應付；處理（困難）",
+   "to deal successfully with a difficult situation",
+   "cope with stress",
+   "Talking to a friend helps me cope with stress at work.",
+   "manage"
+  ],
+  [
+   "relieve",
+   "減輕；緩解",
+   "to make pain, stress or another bad feeling less strong",
+   "relieve stress",
+   "A short walk after lunch can relieve stress.",
+   "reduce"
+  ],
+  [
+   "awareness",
+   "意識；認識",
+   "knowledge or understanding of a subject or problem",
+   "raise awareness of",
+   "The school held a special week to raise awareness of mental health.",
+   "understanding"
+  ],
+  [
+   "mood",
+   "心情；情緒",
+   "the way you feel at a particular time",
+   "be in a good mood",
+   "Listening to music in the morning puts me in a good mood.",
+   "state of mind"
+  ],
+  [
+   "counsellor",
+   "諮商師；輔導老師",
+   "a person whose job is to listen to people and give them advice about their problems",
+   "speak to a counsellor",
+   "She decided to speak to a counsellor about her worries.",
+   "adviser"
+  ],
+  [
+   "ashamed",
+   "感到羞愧的；難為情的",
+   "feeling embarrassed or guilty about something",
+   "feel ashamed of",
+   "Nobody should feel ashamed of asking for help.",
+   "embarrassed"
+  ]
+ ],
+ "pron": [
+  "anxious",
+  "counsellor"
+ ],
+ "pronTips": {
+  "anxious": "重音在第一音節：ANK-shus /ˈæŋk.ʃəs/；x 在這裡唸 /kʃ/，不是 /ks/，結尾 -ious 只唸輕輕的 /əs/",
+  "counsellor": "重音在第一音節：COUN-sel-lor /ˈkaʊn.səl.ə/；開頭唸 /kaʊn/，和 \"count\" 的母音一樣，結尾英式不捲舌"
+ },
+ "writing": {
+  "task": 2,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>awareness</b>.",
+    "quote": "People know more about mental health than they did in the past.",
+    "must": [
+     "awareness of",
+     "mental health"
+    ],
+    "model": "There is greater awareness of mental health than there was in the past.",
+    "tip": "awareness of＋名詞，把動詞 know about 改成名詞，語氣更正式。常見搭配：greater awareness of、raise awareness of。"
+   },
+   {
+    "kind": "Combine · 原因句",
+    "prompt": "Join the two sentences using <b>because</b>.",
+    "quote": "Many people feel anxious. They work long hours and have little time to rest.",
+    "must": [
+     "because",
+     "anxious"
+    ],
+    "model": "Many people feel anxious because they work long hours and have little time to rest.",
+    "tip": "because＋子句（主詞＋動詞）說明原因；because of 後面只能接名詞，例如 because of long working hours。題目問 Why 時，這兩種句型可以交替使用。"
+   }
+  ],
+  "prompt": "In many countries, people are paying more attention to their mental health than they did in the past. Why is this happening? Do you think this is a positive or negative development? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "model": "In the past, most people only thought about their physical health. Today, however, mental health is discussed much more openly in many countries. This essay will explain why this change has happened and argue that it is a positive development.\n\nThere are two main reasons for this trend. The first is that modern life can be very stressful. Many employees work long hours and answer messages in the evening, while students have to compete for good grades. As a result, more people feel anxious and start to look for ways to cope. The second reason is that there is greater awareness of the topic. Schools, companies and the media now give people useful information about mental health, so it is easier to recognise a problem and to know where to find help.\n\nIn my opinion, this is clearly a positive change. Firstly, people are less likely to feel ashamed when they need support. For example, at my old university, students could speak to a counsellor free of charge, and many of them said that this helped them to continue their studies. Secondly, small changes in daily life can prevent bigger problems later. When people understand that exercise, sleep and time with friends can relieve stress and improve their mood, they are more likely to make time for these activities. It is true that some advice on the internet is not reliable, and this may worry people who are actually healthy. However, this problem can be reduced if people get their information from doctors and other trained experts.\n\nIn conclusion, people are paying more attention to mental health because life has become more stressful and because more information is available. I believe this is a positive development, as it encourages people to ask for help early and to take care of their own wellbeing."
+ },
+ "speaking": {
+  "p1": [
+   {
+    "topic": "relaxing",
+    "qs": [
+     "What do you usually do to relax after a busy day?",
+     "Do you prefer to relax alone or with other people?",
+     "Do you think you have enough time to relax? Why or why not?"
+    ]
+   },
+   {
+    "topic": "music",
+    "qs": [
+     "What kind of music do you like?",
+     "When do you usually listen to music?",
+     "Does music change the way you feel?"
+    ]
+   }
+  ],
+  "cue": {
+   "title": "Describe an activity that helps you feel better when you are stressed.",
+   "points": [
+    "what the activity is",
+    "when and where you do it",
+    "how you started doing it"
+   ],
+   "end": "and explain why this activity helps you feel better.",
+   "followup": "Would you recommend this activity to your friends?"
+  },
+  "p3": [
+   [
+    "Why do many people feel stressed nowadays?",
+    "Long working hours, money worries and constant messages on their phones mean that people find it hard to switch off and rest."
+   ],
+   [
+    "What can companies do to look after the wellbeing of their employees?",
+    "They can offer flexible hours, avoid sending messages after work, and give staff the chance to speak to a counsellor."
+   ],
+   [
+    "Do you think schools should teach children how to cope with stress?",
+    "Yes — children also feel anxious about exams and friendships, and skills they learn early can help them for the rest of their lives."
+   ],
+   [
+    "Is life today more stressful than it was for our grandparents?",
+    "It depends — our grandparents often had harder physical work and less money, but today people face more information, more choice and less quiet time."
+   ]
+  ]
+ }
+}
