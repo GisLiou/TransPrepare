@@ -482,5 +482,30 @@
     "id": "s"
    }
   ]
+ },
+ {
+  "n": 20,
+  "date": "2026-12-20",
+  "week": 3,
+  "theme": {
+   "en": "Health",
+   "zh": "健康"
+  },
+  "title": "Clean Hands, Fewer Germs",
+  "zh": "洗手的學問：最簡單的防病方法",
+  "band": 5,
+  "file": "unit-0020.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 3
+   },
+   {
+    "id": "r"
+   }
+  ]
  }
 ]

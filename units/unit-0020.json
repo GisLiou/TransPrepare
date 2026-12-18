@@ -1,0 +1,524 @@
+{
+ "n": 20,
+ "date": "2026-12-20",
+ "week": 3,
+ "band": 5,
+ "theme": {
+  "en": "Health",
+  "zh": "健康"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 3
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "title": "Clean Hands, Fewer Germs",
+ "zh": "洗手的學問：最簡單的防病方法",
+ "words": [
+  [
+   "hygiene",
+   "衛生",
+   "the practice of keeping yourself and the things around you clean in order to stay healthy",
+   "good hygiene",
+   "Good hygiene in the kitchen helps to keep food safe.",
+   "cleanliness"
+  ],
+  [
+   "infection",
+   "感染；傳染病",
+   "an illness that is caused by very small living things entering the body",
+   "prevent infection",
+   "Doctors wash their hands to prevent infection.",
+   "disease"
+  ],
+  [
+   "germ",
+   "細菌；病菌",
+   "a very small living thing that can make you ill",
+   "a harmful germ",
+   "You cannot see a germ without a microscope.",
+   "microbe"
+  ],
+  [
+   "spread",
+   "傳播；蔓延",
+   "to move from one person or place to others",
+   "spread quickly",
+   "Colds spread quickly in crowded classrooms.",
+   "pass from person to person"
+  ],
+  [
+   "thorough",
+   "徹底的；仔細的",
+   "done carefully and completely, with nothing missed",
+   "a thorough wash",
+   "Give your hands a thorough wash before you cook.",
+   "careful and complete"
+  ],
+  [
+   "observe",
+   "觀察",
+   "to watch someone or something carefully in order to learn about them",
+   "observe people's behaviour",
+   "The students observed how long people spent at the washbasin.",
+   "watch"
+  ],
+  [
+   "reminder",
+   "提醒；提醒的事物",
+   "something that helps you remember to do something",
+   "a friendly reminder",
+   "There is a reminder next to the door to switch off the lights.",
+   "prompt"
+  ],
+  [
+   "surface",
+   "表面",
+   "the outside or top part of something",
+   "touch a surface",
+   "Clean every surface in the kitchen after you prepare meat.",
+   "outer part"
+  ]
+ ],
+ "pron": [
+  "hygiene",
+  "thorough"
+ ],
+ "pronTips": {
+  "hygiene": "重音在第一音節：HY-giene /ˈhaɪdʒiːn/，hy 唸「嗨」，g 唸 /dʒ/，結尾是長音 /iːn/",
+  "thorough": "重音在第一音節：THOR-ough，英式唸 /ˈθʌrə/；th 要輕咬舌尖，結尾的 -ough 只唸輕輕的 /ə/，不要和 through /θruː/ 搞混"
+ },
+ "reading": {
+  "title": "The Simple Power of Clean Hands",
+  "paras": [
+   [
+    "A",
+    "Washing our hands is one of the first habits we learn as children, and most of us do it without thinking. Yet health experts describe it as one of the cheapest and most effective ways to stop people becoming ill. Studies suggest that regular handwashing with soap can cut the number of stomach illnesses by about a third, and the number of colds and similar infections by around a fifth. The idea seems obvious today, but less than two hundred years ago even many doctors did not believe it."
+   ],
+   [
+    "B",
+    "In the 1840s, a young doctor was working at a large hospital in Vienna, where many women died of a fever soon after having a baby. The hospital had two wards for mothers. In the first, the women were looked after by doctors and medical students; in the second, they were cared for by midwives. The young doctor noticed something strange: far more women died in the first ward than in the second. He considered several explanations, such as crowded rooms and bad air, but they did not fit the facts. Then he realised that the doctors and students often came to the ward straight after examining dead bodies. Perhaps they were carrying something dangerous on their hands."
+   ],
+   [
+    "C",
+    "He ordered everyone to wash their hands in a strong cleaning liquid before they touched a patient. Within a few months, the number of deaths in the first ward had fallen sharply. However, many doctors refused to accept his ideas. Some were offended by the suggestion that they were making their own patients ill. In addition, he could not explain exactly why handwashing worked, because nobody had yet proved that germs cause disease. That proof only came in the following decades, and it was then that hospitals began to take hygiene seriously."
+   ],
+   [
+    "D",
+    "Today we know that germs are living things that are too small to see, and that our hands pick them up all day long. They spread when we touch a surface, such as a door handle or a phone, and then touch our eyes, nose or mouth. Soap helps mainly by lifting germs and oil off the skin, so that water can carry them away. This takes time, which is why experts advise people to rub their hands together with soap for at least twenty seconds. A thorough wash includes the backs of the hands, the thumbs and the areas under the nails, which people often forget. Perhaps surprisingly, the temperature of the water makes little difference: cold water works almost as well as warm water. Drying is important too, because germs move more easily from wet hands than from dry ones."
+   ],
+   [
+    "E",
+    "If washing our hands is so simple, why do we not do it more often? The problem is usually not a lack of knowledge. When people are asked in surveys, nearly all of them say that they wash their hands after using the toilet. When researchers observe what people actually do, however, the figure is much lower. Many people simply forget or are in a hurry. For this reason, some experts now believe that it is not enough to give people more information. It may be better to change the places where they wash."
+   ],
+   [
+    "F",
+    "Several projects have tried to do this. In one group of primary schools, colourful footprints were painted on the ground between the toilets and the washbasins. No extra lessons were given, but many more children followed the path and washed their hands. In another project, families received clear bars of soap with a small toy inside. Children could only reach the toy by using up the soap, so they washed their hands more often, and their parents reported fewer illnesses at home. A university put a short written reminder next to the mirrors in its toilets. It worked well at first, but its effect became weaker after a few weeks, as students stopped noticing it. Finally, one hospital placed bottles of hand gel beside every bed, instead of only at the entrance to each ward. Nurses used the gel far more often because they no longer had to walk across the room to get it."
+   ],
+   [
+    "G",
+    "These examples show that small changes can make a real difference. Clean hands cannot prevent every illness, of course, and they will never replace medicine. In addition, many homes and schools around the world still have no soap or clean water nearby, so good habits alone are not enough. Even so, few other health measures offer so much for so little money."
+   ]
+  ],
+  "glossary": [
+   [
+    "ward",
+    "a large room in a hospital with beds for patients"
+   ],
+   [
+    "midwife (plural: midwives)",
+    "a person who is trained to help women when they are having a baby"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "tfng",
+    "start": 1,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "Washing hands with soap reduces stomach illnesses by a greater proportion than colds.",
+      "a": "TRUE",
+      "why": "A 段：胃腸疾病減少 about a third（約三分之一），感冒類減少 around a fifth（約五分之一），三分之一比較多。"
+     },
+     {
+      "q": "At the hospital in Vienna, more women died in the ward run by midwives.",
+      "a": "FALSE",
+      "why": "B 段：far more women died in the first ward than in the second；第一病房由醫生和醫學生負責，第二病房才是助產士，所以題目說反了。"
+     },
+     {
+      "q": "The midwives in Vienna had worked at the hospital longer than the doctors.",
+      "a": "NOT GIVEN",
+      "why": "B 段只說助產士負責第二病房，完全沒有提到她們或醫生在醫院工作了多久。"
+     },
+     {
+      "q": "The young doctor decided that crowded rooms were the cause of the deaths.",
+      "a": "FALSE",
+      "why": "B 段：He considered several explanations, such as crowded rooms and bad air, but they did not fit the facts；他考慮過但排除了，後來懷疑的是手上帶的東西。"
+     },
+     {
+      "q": "Some doctors were upset by the young doctor's ideas.",
+      "a": "TRUE",
+      "why": "C 段：Some were offended by the suggestion that they were making their own patients ill；upset ＝ offended。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 6,
+    "title": "How handwashing works",
+    "limit": "ONE WORD ONLY",
+    "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+    "items": [
+     {
+      "q": "People pick up germs by touching a ______, for example a door handle, and then touching their face.",
+      "a": [
+       "surface"
+      ],
+      "why": "D 段：They spread when we touch a surface, such as a door handle or a phone, and then touch our eyes, nose or mouth；for example ＝ such as，face ＝ eyes, nose or mouth。"
+     },
+     {
+      "q": "Soap removes germs and ______ from the skin.",
+      "a": [
+       "oil"
+      ],
+      "why": "D 段：lifting germs and oil off the skin；removes … from ＝ lifting … off。"
+     },
+     {
+      "q": "People often forget to clean the backs of their hands, their thumbs and under their ______.",
+      "a": [
+       "nails"
+      ],
+      "why": "D 段：the backs of the hands, the thumbs and the areas under the nails, which people often forget。"
+     },
+     {
+      "q": "Germs are passed on more easily when hands are ______.",
+      "a": [
+       "wet"
+      ],
+      "why": "D 段：germs move more easily from wet hands than from dry ones；passed on ＝ move from。"
+     }
+    ]
+   },
+   {
+    "type": "matchfeat",
+    "start": 10,
+    "instructions": "Look at the following statements and the list of projects below. Match each statement with the correct project, A–D. NB You may use any letter more than once.",
+    "options": [
+     [
+      "A",
+      "the painted footprints"
+     ],
+     [
+      "B",
+      "the soap with a toy inside"
+     ],
+     [
+      "C",
+      "the written reminder"
+     ],
+     [
+      "D",
+      "the hand gel beside beds"
+     ]
+    ],
+    "items": [
+     {
+      "q": "It became less effective as time passed.",
+      "a": "C",
+      "why": "F 段：It worked well at first, but its effect became weaker after a few weeks；less effective ＝ effect became weaker。"
+     },
+     {
+      "q": "It made cleaning hands more convenient for people at work.",
+      "a": "D",
+      "why": "F 段：Nurses used the gel far more often because they no longer had to walk across the room to get it；people at work ＝ nurses，不用走過去拿就是更方便。"
+     },
+     {
+      "q": "People who took part were said to be ill less often.",
+      "a": "B",
+      "why": "F 段：their parents reported fewer illnesses at home；were said to ＝ reported，ill less often ＝ fewer illnesses。"
+     },
+     {
+      "q": "It showed people the way to the place where they could wash.",
+      "a": "A",
+      "why": "F 段：footprints were painted on the ground between the toilets and the washbasins … children followed the path；腳印一路帶到洗手台。"
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "part": 3,
+  "title": "A student project on handwashing",
+  "zh": "學生專題：校園裡的洗手習慣",
+  "intro": "You will hear two students, Ben and Priya, talking about a public health project on handwashing at their university.",
+  "roles": [
+   "Ben",
+   "Priya"
+  ],
+  "script": [
+   [
+    0,
+    "Hi, Priya. Have you got time to talk about our public health project? We have to give the presentation in three weeks."
+   ],
+   [
+    1,
+    "Yes, of course. I'm glad we chose handwashing in the end. I must say, I wasn't sure about it at first. I thought the topic might be too simple."
+   ],
+   [
+    0,
+    "Me too. But the lecturer seemed happy with it, and there's plenty to read."
+   ],
+   [
+    1,
+    "Almost too much! Finding articles was never the problem. No, what really changed my mind was the story about that hospital in Vienna in the 1840s. I couldn't believe that doctors once refused to wash their hands. After that, I wanted to know more."
+   ],
+   [
+    0,
+    "Yes, it's a great story. Now, let's talk about our results. We watched people at the washbasins in the library for three days. What did you think?"
+   ],
+   [
+    1,
+    "Well, only about half of the students used soap. But I'd read that it's usually something like that, so I expected it."
+   ],
+   [
+    0,
+    "Yes, so did I. And women did better than men, but nearly every study finds that. What I didn't expect was the time. Hardly anyone washed their hands for twenty seconds. The average was only about six!"
+   ],
+   [
+    1,
+    "I know! I really thought people would take longer than that. That was the big surprise for me as well."
+   ],
+   [
+    0,
+    "There's one thing that worries me, though. I'm not sure how far we can trust our results."
+   ],
+   [
+    1,
+    "Why? Because we only did it for three days?"
+   ],
+   [
+    0,
+    "No, three days is fine for a small project, and we counted more than two hundred people, so that's enough. The problem is that people could see us standing there with our notebooks. Perhaps some of them only washed their hands because they knew we were watching."
+   ],
+   [
+    1,
+    "Oh, that's a good point. So the real figure could be even lower. We should say that in the presentation."
+   ],
+   [
+    0,
+    "Definitely. Right, the next part is about ways to get students to wash their hands more often. We've got a list of ideas from other places. Shall we decide what we think of each one?"
+   ],
+   [
+    1,
+    "OK. The first one is posters. They're cheap, and they're easy to make."
+   ],
+   [
+    0,
+    "That's true, but there's been a poster by the door of our building all term, and I couldn't tell you what it says. Could you?"
+   ],
+   [
+    1,
+    "No, I couldn't! You're right. People look at a poster once or twice, and after a week they don't even see it."
+   ],
+   [
+    0,
+    "What about free hand gel at every entrance? I'm sure students would use it."
+   ],
+   [
+    1,
+    "They would, and it's easy to set up. But somebody has to keep filling the bottles. For a whole university, that would be hundreds of pounds every month."
+   ],
+   [
+    0,
+    "Hmm. The university would never pay that much. OK, not the gel. Next, there's a phone app that tells you when to wash your hands."
+   ],
+   [
+    1,
+    "I actually tried one last week. It was free, and it worked perfectly. But it sent me a message every hour, even in lectures. In the end, I got so angry with it that I deleted it."
+   ],
+   [
+    0,
+    "I'd do the same! So, no app. And the last idea is painted footprints on the floor, going from the toilets to the washbasins. They did that in some primary schools, didn't they? Isn't it a bit childish for university students?"
+   ],
+   [
+    1,
+    "I thought so too at first. But I've read about an office where they tried it. The staff said it made them smile, and they really did wash their hands more."
+   ],
+   [
+    0,
+    "Really? Adults? OK, then I've changed my mind. Out of all these ideas, I think that's the one that would work best here."
+   ],
+   [
+    1,
+    "I agree. Let's recommend the footprints, then."
+   ],
+   [
+    0,
+    "Great. Now, let's plan the presentation itself. How long have we got? Twenty minutes?"
+   ],
+   [
+    1,
+    "It was twenty, but they've changed it, because there are more groups this year. It's fifteen minutes now, and that includes questions."
+   ],
+   [
+    0,
+    "Oh, that's not long. So we start with the story about Vienna, and then we show our results. I could put them in a table."
+   ],
+   [
+    1,
+    "I think a table would be hard to read from the back of the room. A chart would be clearer."
+   ],
+   [
+    0,
+    "Fine, I'll make a chart, then. And how shall we finish? We could give everyone a quiz."
+   ],
+   [
+    1,
+    "I don't think we'll have time for a quiz. But my sister's a nurse, and she can lend us a special lamp. You put some cream on your hands and wash them, and then the lamp shows you all the parts you missed."
+   ],
+   [
+    0,
+    "Brilliant! So we'll end with that. People will remember it much better than a list of facts."
+   ],
+   [
+    1,
+    "Good. I'll ring her tonight. Shall we meet again on Thursday to practise?"
+   ],
+   [
+    0,
+    "Thursday's fine. See you then."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "mcq",
+    "start": 1,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "What made Priya become interested in the topic of handwashing?",
+      "opts": [
+       "advice from a lecturer",
+       "a story about the past",
+       "the large number of articles available"
+      ],
+      "a": "a story about the past",
+      "why": "what really changed my mind was the story about that hospital in Vienna in the 1840s；講師只是覺得題目可以，文章很多也不是原因（Finding articles was never the problem）。"
+     },
+     {
+      "q": "What surprised both students about their results?",
+      "opts": [
+       "how few students used soap",
+       "the difference between men and women",
+       "how quickly people washed their hands"
+      ],
+      "a": "how quickly people washed their hands",
+      "why": "只有一半用肥皂是預料之中（I expected it … so did I），男女差異每個研究都有；平均只洗約 6 秒才是 the big surprise for me as well。"
+     },
+     {
+      "q": "What problem does Ben see with the way they collected their results?",
+      "opts": [
+       "The students knew that they were being watched.",
+       "They did not spend enough days in the library.",
+       "They did not count enough people."
+      ],
+      "a": "The students knew that they were being watched.",
+      "why": "three days is fine，兩百多人也 that's enough；The problem is that people could see us standing there … they knew we were watching。"
+     }
+    ]
+   },
+   {
+    "type": "matching",
+    "start": 4,
+    "instructions": "What do the students say about each of the following ideas? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 4–7.",
+    "options": [
+     [
+      "A",
+      "It would cost too much."
+     ],
+     [
+      "B",
+      "It would be difficult to set up."
+     ],
+     [
+      "C",
+      "It would annoy people."
+     ],
+     [
+      "D",
+      "It would be the most successful."
+     ],
+     [
+      "E",
+      "It would only suit children."
+     ],
+     [
+      "F",
+      "It would soon be ignored."
+     ]
+    ],
+    "items": [
+     {
+      "q": "posters",
+      "a": "F",
+      "why": "after a week they don't even see it ＝ 很快就被忽略；便宜又好做，所以不是 A 或 B。"
+     },
+     {
+      "q": "free hand gel",
+      "a": "A",
+      "why": "hundreds of pounds every month … The university would never pay that much；設置很容易（easy to set up），所以不是 B。"
+     },
+     {
+      "q": "a phone app",
+      "a": "C",
+      "why": "每小時傳訊息，I got so angry with it that I deleted it；App 免費又好用，問題是很煩人。"
+     },
+     {
+      "q": "painted footprints",
+      "a": "D",
+      "why": "Ben 一開始覺得 a bit childish（E 是陷阱），聽到辦公室的例子後改變想法：that's the one that would work best here。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 8,
+    "title": "Plan for the presentation",
+    "limit": "ONE WORD AND/OR A NUMBER",
+    "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "items": [
+     {
+      "q": "Total time, including questions: ______ minutes",
+      "a": [
+       "15",
+       "fifteen"
+      ],
+      "why": "Ben 以為是 20 分鐘（干擾數字），Priya 更正：It's fifteen minutes now, and that includes questions。"
+     },
+     {
+      "q": "Show the results in a ______",
+      "a": [
+       "chart"
+      ],
+      "why": "Ben 先提議 table，Priya 說從後排看不清楚；最後決定 I'll make a chart。"
+     },
+     {
+      "q": "Finish by using a special ______ to show which parts of the hands are still dirty",
+      "a": [
+       "lamp"
+      ],
+      "why": "quiz 沒時間做；the lamp shows you all the parts you missed … we'll end with that。"
+     }
+    ]
+   }
+  ]
+ }
+}
