@@ -507,5 +507,31 @@
     "id": "r"
    }
   ]
+ },
+ {
+  "n": 21,
+  "date": "2026-12-21",
+  "week": 3,
+  "theme": {
+   "en": "Health",
+   "zh": "健康"
+  },
+  "title": "Taking Care of Your Eyes",
+  "zh": "愛護你的眼睛：近視與用眼習慣",
+  "band": 5,
+  "file": "unit-0021.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 4
+   },
+   {
+    "id": "w",
+    "part": 1
+   }
+  ]
  }
 ]

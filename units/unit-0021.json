@@ -1,0 +1,325 @@
+{
+ "n": 21,
+ "date": "2026-12-21",
+ "week": 3,
+ "band": 5,
+ "theme": {
+  "en": "Health",
+  "zh": "健康"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 4
+  },
+  {
+   "id": "w",
+   "part": 1
+  }
+ ],
+ "title": "Taking Care of Your Eyes",
+ "zh": "愛護你的眼睛：近視與用眼習慣",
+ "words": [
+  [
+   "vision",
+   "視力；視覺",
+   "the ability to see",
+   "have good vision",
+   "Good vision helps children to learn at school.",
+   "eyesight"
+  ],
+  [
+   "blurred",
+   "模糊的",
+   "not clear and difficult to see",
+   "a blurred image",
+   "Without my glasses, the words on the board look blurred.",
+   "unclear"
+  ],
+  [
+   "distance",
+   "距離；遠處",
+   "the amount of space between two places or things",
+   "in the distance",
+   "Short-sighted people cannot see objects in the distance clearly.",
+   "space between"
+  ],
+  [
+   "inherit",
+   "遺傳到；繼承",
+   "to receive a physical feature from your parents when you are born",
+   "inherit a condition from your parents",
+   "Children can inherit poor eyesight from their parents.",
+   "get from your parents"
+  ],
+  [
+   "strain",
+   "疲勞；過度使用造成的負擔",
+   "tiredness or pain caused by using part of your body too much",
+   "eye strain",
+   "Looking at a screen all day can cause eye strain.",
+   "tiredness from overuse"
+  ],
+  [
+   "blink",
+   "眨眼",
+   "to close and open your eyes very quickly",
+   "blink your eyes",
+   "We blink less often when we look at a screen.",
+   "close and open your eyes"
+  ],
+  [
+   "detect",
+   "發現；察覺",
+   "to notice or find something that is not easy to see",
+   "detect a disease early",
+   "An eye test can detect some diseases at an early stage.",
+   "discover"
+  ],
+  [
+   "regular",
+   "定期的；規律的",
+   "happening again and again, with a similar amount of time in between",
+   "have regular eye tests",
+   "Adults should have regular eye tests, even if they can see well.",
+   "at fixed intervals"
+  ]
+ ],
+ "pron": [
+  "vision",
+  "blurred"
+ ],
+ "pronTips": {
+  "vision": "重音在第一音節：VI-sion，中間的 s 唸 /ʒ/（像 television 的結尾），不要唸成 /ʃ/",
+  "blurred": "只有一個音節：/blɜːd/，結尾 -ed 只唸 /d/，不要多唸一個音節變成 blur-red"
+ },
+ "listening": {
+  "part": 4,
+  "title": "A lecture on looking after your eyes",
+  "zh": "講座：如何照顧眼睛",
+  "intro": "You will hear part of a lecture for health studies students about how to look after the eyes.",
+  "roles": [
+   "Lecturer"
+  ],
+  "script": [
+   [
+    0,
+    "Good morning, everyone. In this week's lecture on everyday health, we're going to talk about the eyes. Most of us take our vision for granted until something goes wrong. Today I'll begin with short-sightedness, then I'll look at screens and sunglasses, and after that I'll discuss two common beliefs about eyesight. I'll finish with some advice about eye tests."
+   ],
+   [
+    0,
+    "So, what does it mean to be short-sighted? A short-sighted person can see a book clearly, but things in the distance, such as a road sign, look blurred. Many people think this happens because the eye is weak. In fact, it's a question of shape. In most short-sighted people, the eyeball has grown too long. As a result, light comes together in front of the back of the eye, instead of exactly on it. Glasses or contact lenses correct this by changing the direction of the light."
+   ],
+   [
+    0,
+    "Short-sightedness is becoming more common. In the year 2000, just under a quarter of the world's population was short-sighted. Some researchers believe that by 2050 the figure will be about half. Now, children can inherit the condition from their parents, but our genes do not change that quickly. So scientists have looked at the way children live, and they have found that children who spend more time outside are less likely to become short-sighted."
+   ],
+   [
+    0,
+    "How much time do they need? Some studies have found that even forty extra minutes a day can help. However, the advice that most experts now give is two hours a day. That sounds like a lot, but it includes walking to school and playing in the park. At first, researchers thought that sport was the reason, because active children seemed to have better eyesight. But children who simply sat outside and had a picnic were protected too. So it isn't the exercise that matters. It's the light, which is much brighter outdoors than in a classroom, even on a cloudy day."
+   ],
+   [
+    0,
+    "Some schools have already used this idea. In one project in Asia, teachers didn't change the lessons at all, and they didn't give the children any extra homework. They simply turned off the classroom lights and asked all the children to go outside during every break. After one year, fewer children in that school had become short-sighted than in a similar school nearby."
+   ],
+   [
+    0,
+    "Let's move on to screens. Many office workers and students complain of eye strain. One reason is that we forget to blink. Normally, we blink about fifteen times a minute, but when we look at a screen, this can fall to only five. Blinking spreads tears across the eye, so when we do it less often, our eyes become dry. They may also feel sore or tired by the end of the day."
+   ],
+   [
+    0,
+    "Fortunately, there's a simple rule that can help. Every twenty minutes, stop and look at something far away for at least twenty seconds. How far? The original rule says twenty feet, but if you think in metres, that's about six metres. If your room is too small, just look out of the window."
+   ],
+   [
+    0,
+    "A quick word about sunglasses, because strong sunlight can also harm the eyes. People often choose the pair with the darkest lenses, or the most expensive pair in the shop. But a dark colour doesn't prove that the glasses are safe, and neither does a high price. What you should do is read the label, and make sure it says that the glasses block one hundred per cent of UV light."
+   ],
+   [
+    0,
+    "Now for those two common beliefs. Perhaps your parents told you that reading in poor light would ruin your eyes. Well, it's true that your eyes have to work harder, so you may get tired or have a headache. But after a rest, your eyes will be fine. There's no good evidence of any permanent damage, and you certainly won't go blind."
+   ],
+   [
+    0,
+    "The second belief is that carrots help you to see in the dark. Carrots do contain vitamin A, which the eyes need, but most of us already get enough from our normal diet, so eating more won't improve your sight. So why do so many people believe it? The story became popular in Britain during the Second World War. The government said that its pilots could find enemy planes at night because they ate a lot of carrots. In reality, the pilots were using a new kind of radar, and the government didn't want the enemy to know."
+   ],
+   [
+    0,
+    "Finally, eye tests. Most adults should have one about every two years. Of course, a test will tell you if you need new glasses, but for me that isn't the most important reason to go. Some serious eye diseases develop slowly and without pain, and people notice nothing until they have already lost part of their sight. A regular test can detect these diseases early, while they can still be treated. And you don't need to worry about the test itself, as it's quick and it doesn't hurt. Next week, we'll turn to the ears and look at how noise affects our hearing."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "complete",
+    "start": 1,
+    "limit": "ONE WORD AND/OR A NUMBER",
+    "title": "Looking after your eyes",
+    "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "items": [
+     {
+      "q": "Cause of short-sightedness: the eyeball is too ______",
+      "a": [
+       "long"
+      ],
+      "why": "the eyeball has grown too long。講者先否定 the eye is weak 的說法，weak 是干擾。"
+     },
+     {
+      "q": "Recommended time outdoors for children: ______ hours a day",
+      "a": [
+       "two",
+       "2"
+      ],
+      "why": "陷阱：forty extra minutes 只是部分研究的結果；However 之後的 two hours a day 才是專家建議。"
+     },
+     {
+      "q": "What protects children's eyes outdoors is the ______, not the exercise",
+      "a": [
+       "light"
+      ],
+      "why": "it isn't the exercise that matters. It's the light。sport 是研究人員一開始的想法，後來被推翻。"
+     },
+     {
+      "q": "School project in Asia: children went outside during every ______",
+      "a": [
+       "break"
+      ],
+      "why": "asked all the children to go outside during every break。lessons、homework 是沒有改變的部分。"
+     },
+     {
+      "q": "Screen users blink less, so their eyes become ______",
+      "a": [
+       "dry"
+      ],
+      "why": "when we do it less often, our eyes become dry（it＝blinking）"
+     },
+     {
+      "q": "Every 20 minutes: look at something about ______ metres away",
+      "a": [
+       "six",
+       "6"
+      ],
+      "why": "陷阱：twenty 是英尺（feet）和秒數；換成公尺是 about six metres。"
+     },
+     {
+      "q": "Sunglasses: read the ______ instead of choosing by colour or price",
+      "a": [
+       "label"
+      ],
+      "why": "a dark colour doesn't prove that the glasses are safe, and neither does a high price. What you should do is read the label"
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "start": 8,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "What does the lecturer say about reading in poor light?",
+      "opts": [
+       "It can slowly make people blind.",
+       "It has no effect on the eyes at all.",
+       "It makes the eyes tired for a short time."
+      ],
+      "a": "It makes the eyes tired for a short time.",
+      "why": "you may get tired or have a headache. But after a rest, your eyes will be fine。眼睛會累，所以「完全沒影響」錯；you certainly won't go blind 排除失明。"
+     },
+     {
+      "q": "Why did the British government say that its pilots ate a lot of carrots?",
+      "opts": [
+       "to keep new technology secret",
+       "to make people eat more healthily",
+       "to explain why pilots needed more food"
+      ],
+      "a": "to keep new technology secret",
+      "why": "the pilots were using a new kind of radar, and the government didn't want the enemy to know（new kind of radar＝new technology；didn't want … to know＝keep secret）"
+     },
+     {
+      "q": "According to the lecturer, what is the main reason for having regular eye tests?",
+      "opts": [
+       "to make sure your glasses are still suitable",
+       "to find diseases before you notice a problem",
+       "to learn how to reduce pain in the eyes"
+      ],
+      "a": "to find diseases before you notice a problem",
+      "why": "陷阱：換眼鏡有提到，但講者說 that isn't the most important reason；重點是 people notice nothing … A regular test can detect these diseases early。"
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task": 1,
+  "warmup": [
+   {
+    "kind": "Rewrite · 換句型",
+    "prompt": "Rewrite the sentence using <b>doubled</b>.",
+    "quote": "The figure for children aged 6–15 was 18% in 2005 and 36% in 2025.",
+    "must": [
+     "doubled"
+    ],
+    "model": "The figure for children aged 6–15 doubled from 18% in 2005 to 36% in 2025.",
+    "tip": "數字剛好變成兩倍時用 double（動詞），後面可接 from A to B；如果只是接近兩倍，用 almost doubled。"
+   },
+   {
+    "kind": "Rewrite · 句子合併",
+    "prompt": "Combine the two sentences using <b>while</b> and <b>remained stable</b>.",
+    "quote": "The figure for people aged 16–29 rose to 52%. The figure for the oldest group did not really change. It was about 88%.",
+    "must": [
+     "\\bwhile\\b",
+     "remained stable"
+    ],
+    "model": "The figure for people aged 16–29 rose to 52%, while the figure for the oldest group remained stable at about 88%.",
+    "tip": "remain stable at＋數字，用來描述幾乎沒有變化的數據；while 連接兩個對比的子句。"
+   }
+  ],
+  "prompt": "The table below shows the percentage of people in five age groups in one country who wore glasses or contact lenses in 2005, 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "kind": "table",
+   "title": "People who wore glasses or contact lenses, by age group, 2005–2025",
+   "unit": "%",
+   "labels": [
+    "6–15",
+    "16–29",
+    "30–44",
+    "45–64",
+    "65 and over"
+   ],
+   "series": [
+    {
+     "name": "2005",
+     "values": [
+      18,
+      34,
+      40,
+      72,
+      88
+     ]
+    },
+    {
+     "name": "2015",
+     "values": [
+      27,
+      43,
+      44,
+      74,
+      87
+     ]
+    },
+    {
+     "name": "2025",
+     "values": [
+      36,
+      52,
+      49,
+      75,
+      88
+     ]
+    }
+   ]
+  },
+  "model": "The table compares the proportions of people in five age groups in one country who wore glasses or contact lenses in 2005, 2015 and 2025.\n\nOverall, older people were much more likely to wear glasses or contact lenses than younger people throughout the period. However, the figures for the three youngest groups rose considerably, while those for the two oldest groups changed very little.\n\nIn 2005, only 18% of children aged 6–15 wore glasses or contact lenses. This figure doubled to 36% over the next twenty years. There was also a large increase among people aged 16–29, from 34% to 52%. As a result, this group overtook people aged 30–44, whose figure rose more slowly, from 40% to 49%.\n\nIn contrast, the figure for people aged 45–64 was already high in 2005, at 72%, and it increased by only three percentage points to 75%. People aged 65 and over had the highest figure in all three years. It remained stable at about 88%, although the difference between this group and the youngest one became smaller, falling from 70 to 52 percentage points."
+ }
+}
