@@ -533,5 +533,30 @@
     "part": 1
    }
   ]
+ },
+ {
+  "n": 22,
+  "date": "2026-12-22",
+  "week": 3,
+  "theme": {
+   "en": "Health",
+   "zh": "健康"
+  },
+  "title": "Prevention Is Better Than Cure",
+  "zh": "預防勝於治療：健康經費該花在哪裡",
+  "band": 5,
+  "file": "unit-0022.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "w",
+    "part": 2
+   },
+   {
+    "id": "s"
+   }
+  ]
  }
 ]

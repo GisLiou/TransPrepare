@@ -1,0 +1,175 @@
+{
+ "n": 22,
+ "date": "2026-12-22",
+ "week": 3,
+ "band": 5,
+ "theme": {
+  "en": "Health",
+  "zh": "健康"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "w",
+   "part": 2
+  },
+  {
+   "id": "s"
+  }
+ ],
+ "title": "Prevention Is Better Than Cure",
+ "zh": "預防勝於治療：健康經費該花在哪裡",
+ "words": [
+  [
+   "lifestyle",
+   "生活方式",
+   "the way in which a person lives, including what they eat and how active they are",
+   "a healthy lifestyle",
+   "Walking to work is an easy way to have a more active lifestyle.",
+   "way of life"
+  ],
+  [
+   "chronic",
+   "慢性的（疾病）",
+   "lasting for a long time or coming back again and again, used about an illness",
+   "a chronic disease",
+   "Diabetes is a chronic disease that may need treatment for many years.",
+   "long-lasting"
+  ],
+  [
+   "vaccine",
+   "疫苗",
+   "a substance given to people, usually by injection, to protect them against a disease",
+   "receive a vaccine",
+   "Most children receive a vaccine against measles when they are young.",
+   "jab"
+  ],
+  [
+   "campaign",
+   "宣導活動",
+   "a planned series of activities that tries to change people's behaviour or opinions",
+   "launch a health campaign",
+   "The city launched a campaign to encourage people to stop smoking.",
+   "organised effort"
+  ],
+  [
+   "invest",
+   "投資；投入",
+   "to spend money, time or effort on something because it will be useful later",
+   "invest in public health",
+   "The government plans to invest more money in local clinics.",
+   "put money into"
+  ],
+  [
+   "responsibility",
+   "責任",
+   "a duty to deal with something or to take care of someone",
+   "take responsibility for your health",
+   "Adults should take responsibility for their own health.",
+   "duty"
+  ],
+  [
+   "expense",
+   "費用；開支",
+   "the money that you spend on something",
+   "a huge expense",
+   "Long stays in hospital are a huge expense for the health system.",
+   "cost"
+  ],
+  [
+   "screening",
+   "篩檢",
+   "medical tests that check people for a disease before they notice any symptoms",
+   "cancer screening",
+   "Free screening helps doctors find some illnesses at an early stage.",
+   "health check"
+  ]
+ ],
+ "pron": [
+  "vaccine",
+  "chronic"
+ ],
+ "pronTips": {
+  "vaccine": "重音在第一音節：VAC-cine /ˈvæksiːn/，cc 唸 /ks/，結尾 -cine 唸長音 /siːn/，不要唸成「vac-sin」",
+  "chronic": "ch 唸 /k/，不是 /tʃ/；重音在第一音節：CHRON-ic /ˈkrɒnɪk/，o 是短音 /ɒ/"
+ },
+ "writing": {
+  "task": 2,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>responsibility</b>.",
+    "quote": "Individuals should look after their own health.",
+    "must": [
+     "responsibility",
+     "their own health"
+    ],
+    "model": "It is the responsibility of individuals to look after their own health.",
+    "tip": "It is the responsibility of＋人＋to＋動詞原形，把 should 改成名詞句型，語氣更正式。也可以寫 Individuals have a responsibility to look after their own health。"
+   },
+   {
+    "kind": "Combine · 讓步句",
+    "prompt": "Join the two sentences using <b>Although</b>.",
+    "quote": "Treatment is necessary for people who are already ill. Prevention can save more money in the long term.",
+    "must": [
+     "^although",
+     "prevention"
+    ],
+    "model": "Although treatment is necessary for people who are already ill, prevention can save more money in the long term.",
+    "tip": "Although＋子句，逗號後面接主要觀點。To what extent 題型常用這個句型：先承認另一方的道理，再說自己的立場。注意 Although 和 but 不能同時用。"
+   }
+  ],
+  "prompt": "Some people think that governments should spend more money on preventing illness, for example through health campaigns and free medical check-ups, than on treating people who are already ill. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "model": "Every year, governments spend large amounts of money on hospitals, doctors and medicine. Some people argue that a bigger share of this money should go towards preventing illness, rather than treating people who are already sick. I largely agree with this view, although I believe that treatment must still receive enough funding.\n\nThe main reason I support spending more on prevention is that it can save money in the long term. Many chronic diseases, such as heart disease and type 2 diabetes, are linked to an unhealthy lifestyle. Once people develop these conditions, they may need medicine and hospital care for many years, which is a huge expense for the health system. If governments invest in campaigns that encourage people to eat better, stop smoking and exercise regularly, fewer people will become seriously ill in the first place.\n\nPrevention also improves people's quality of life. Free screening, for example, can find some cancers at an early stage, when they are much easier to treat. Similarly, a vaccine protects not only the person who receives it but also the babies and older people around them. In many countries, children are given several vaccines free of charge, and illnesses such as measles have become much less common as a result.\n\nHowever, prevention cannot replace treatment completely. Some illnesses cannot be prevented, and people who are already ill need good care straight away. In addition, keeping healthy is not only the government's responsibility. Individuals also have to make sensible choices, and no campaign can force them to do so. Therefore, the budget for hospitals should not be cut too sharply.\n\nIn conclusion, I agree that governments should spend more money on preventing illness, because this reduces long-term costs and helps people to live healthier lives. Nevertheless, a balance is needed, so that those who are already ill still receive the treatment they need."
+ },
+ "speaking": {
+  "p1": [
+   {
+    "topic": "doctors and clinics",
+    "qs": [
+     "How often do you go to see a doctor?",
+     "Do you prefer going to a large hospital or a small local clinic? Why?",
+     "Did you like visiting the doctor when you were a child?"
+    ]
+   },
+   {
+    "topic": "advertisements",
+    "qs": [
+     "Do you often notice advertisements on TV or online?",
+     "Have you ever bought something because of an advertisement?",
+     "Do you think there are too many advertisements nowadays?"
+    ]
+   }
+  ],
+  "cue": {
+   "title": "Describe a piece of advice about health that someone gave you.",
+   "points": [
+    "who gave you the advice",
+    "what the advice was",
+    "whether you followed it"
+   ],
+   "end": "and explain how this advice affected your health.",
+   "followup": "Do you often give health advice to other people?"
+  },
+  "p3": [
+   [
+    "Why do some people find it hard to change unhealthy habits?",
+    "Old habits feel comfortable, busy people have little time to exercise, and unhealthy food is often cheaper and more convenient."
+   ],
+   [
+    "Who should be responsible for people's health: individuals or the government?",
+    "Both — individuals make the daily choices, but the government can make healthy choices easier, for example by building parks and offering free screening."
+   ],
+   [
+    "How effective are public health campaigns, such as advertisements about smoking?",
+    "They raise awareness, but they work best together with practical help, such as no-smoking areas and free services for people who want to quit."
+   ],
+   [
+    "Do you think people will be healthier in the future than they are today?",
+    "Possibly — medicine keeps improving and wearable devices can warn us early, but people are also sitting more and eating more processed food."
+   ]
+  ]
+ }
+}
