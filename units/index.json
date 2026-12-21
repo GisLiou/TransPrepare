@@ -558,5 +558,30 @@
     "id": "s"
    }
   ]
+ },
+ {
+  "n": 23,
+  "date": "2026-12-23",
+  "week": 4,
+  "theme": {
+   "en": "Work & Careers",
+   "zh": "工作與職涯"
+  },
+  "title": "Getting Your Foot in the Door",
+  "zh": "踏入職場的第一步：實習與兼職",
+  "band": 5.5,
+  "file": "unit-0023.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 1
+   },
+   {
+    "id": "r"
+   }
+  ]
  }
 ]

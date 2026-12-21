@@ -1,0 +1,505 @@
+{
+ "n": 23,
+ "date": "2026-12-23",
+ "week": 4,
+ "band": 5.5,
+ "theme": {
+  "en": "Work & Careers",
+  "zh": "工作與職涯"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 1
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "title": "Getting Your Foot in the Door",
+ "zh": "踏入職場的第一步：實習與兼職",
+ "words": [
+  [
+   "applicant",
+   "申請人；應徵者",
+   "a person who formally asks for a job, a place on a course, etc.",
+   "job applicant",
+   "There were over 200 applicants for the job.",
+   "candidate"
+  ],
+  [
+   "vacancy",
+   "職缺；空缺",
+   "a job that is available for someone to do",
+   "fill a vacancy",
+   "The hotel has a vacancy for a receptionist.",
+   "open position"
+  ],
+  [
+   "colleague",
+   "同事",
+   "a person that you work with",
+   "a close colleague",
+   "I often have lunch with my colleagues on Fridays.",
+   "co-worker"
+  ],
+  [
+   "internship",
+   "實習",
+   "a short period of work, often for students, to gain experience of a job",
+   "do an internship",
+   "She did a three-month internship at a design company.",
+   "work placement"
+  ],
+  [
+   "recruit",
+   "招募；聘用",
+   "to find new people to join a company or organisation",
+   "recruit staff",
+   "The company plans to recruit fifty new staff this year.",
+   "hire"
+  ],
+  [
+   "mentor",
+   "導師；職場指導者",
+   "an experienced person who gives advice and help to someone with less experience",
+   "act as a mentor",
+   "My mentor helped me prepare for my first presentation.",
+   "adviser"
+  ],
+  [
+   "salary",
+   "薪水（固定月薪、年薪）",
+   "a fixed amount of money paid to an employee, usually every month",
+   "a starting salary",
+   "Her starting salary was higher than she expected.",
+   "pay"
+  ],
+  [
+   "punctual",
+   "準時的",
+   "arriving or doing something at the agreed time, not late",
+   "be punctual",
+   "Please be punctual for the interview.",
+   "on time"
+  ]
+ ],
+ "pron": [
+  "colleague",
+  "punctual"
+ ],
+ "pronTips": {
+  "colleague": "重音在第一音節：COL-league /ˈkɒliːɡ/，英式 o 是短音 /ɒ/，結尾 -league 唸 /liːɡ/，最後的 ue 不發音，不要唸成 col-LEAGUE",
+  "punctual": "重音在第一音節：PUNC-tu-al /ˈpʌŋktʃuəl/，三個音節，-ctu- 唸 /ktʃu/（像 k＋chew），c 的 /k/ 不要省略"
+ },
+ "listening": {
+  "part": 1,
+  "title": "Registering with a recruitment agency",
+  "zh": "到人力仲介登記找兼職",
+  "intro": "You will hear a university student phoning a recruitment agency to register for part-time work.",
+  "roles": [
+   "Adviser",
+   "Student"
+  ],
+  "script": [
+   [
+    0,
+    "Good afternoon, Kingsway Recruitment. This is Martin speaking. How can I help?"
+   ],
+   [
+    1,
+    "Hi. I'm a university student, and I'm looking for a part-time job. A friend told me your agency could help."
+   ],
+   [
+    0,
+    "Yes, we work with lots of students. I'll need to register you first. Could I have your full name, please?"
+   ],
+   [
+    1,
+    "It's Laura Pemberton."
+   ],
+   [
+    0,
+    "How do you spell your surname?"
+   ],
+   [
+    1,
+    "P, E, M, B, E, R, T, O, N."
+   ],
+   [
+    0,
+    "Thank you. And what are you studying, Laura?"
+   ],
+   [
+    1,
+    "Chemistry. I'm in my second year."
+   ],
+   [
+    0,
+    "Lovely. So what kind of work are you looking for?"
+   ],
+   [
+    1,
+    "Well, I've worked in a café before, and I did some waitressing last summer. But this time I'd really like to get some office work. I think it would look better on my CV when I apply for an internship next year."
+   ],
+   [
+    0,
+    "That makes sense. We often have vacancies for office assistants, so that shouldn't be a problem. Now, which days are you available?"
+   ],
+   [
+    1,
+    "Mondays and Wednesdays are best, because I don't have any lectures then."
+   ],
+   [
+    0,
+    "Mondays and Wednesdays. OK."
+   ],
+   [
+    1,
+    "Oh, sorry, I've just remembered. I've got lab sessions on Wednesday afternoons this term. Can you change that to Thursdays?"
+   ],
+   [
+    0,
+    "No problem. Mondays and Thursdays. And how many hours a week would you like to work?"
+   ],
+   [
+    1,
+    "I was thinking about twenty."
+   ],
+   [
+    0,
+    "Hmm. Does your university have any rules about that? Many of them do."
+   ],
+   [
+    1,
+    "Oh, yes, actually. My tutor said students shouldn't work more than fifteen hours a week during term."
+   ],
+   [
+    0,
+    "Then I'll put down fifteen as the maximum. Employers are usually happy with that."
+   ],
+   [
+    1,
+    "And how much do these jobs usually pay?"
+   ],
+   [
+    0,
+    "It depends. For café and restaurant work, it's usually around eleven pounds fifty an hour. For office jobs, you can normally expect twelve pounds an hour, and sometimes a bit more if you have experience."
+   ],
+   [
+    1,
+    "Twelve pounds is fine."
+   ],
+   [
+    0,
+    "Right. Before we can send you to any employers, you'll need to come into the office with some documents. First, we need to see your passport, to check that you're allowed to work."
+   ],
+   [
+    1,
+    "Is my student card enough?"
+   ],
+   [
+    0,
+    "I'm afraid not. It has to be a passport. And could you also bring a reference from a previous employer? A letter from the manager of the café would be perfect."
+   ],
+   [
+    1,
+    "OK. I'm sure she'll write one for me."
+   ],
+   [
+    0,
+    "Great. Now, can I give you some advice? Employers ask us about a lot of things. Computer skills are useful, of course, and a foreign language is a bonus. But the thing they complain about most is applicants who arrive late. So being punctual is the most important thing, especially in your first week."
+   ],
+   [
+    1,
+    "That's good to know. I'm usually early for everything."
+   ],
+   [
+    0,
+    "Excellent. Have you got a CV ready?"
+   ],
+   [
+    1,
+    "Yes, I have. Should I add a photo to it? My friend said it helps."
+   ],
+   [
+    0,
+    "Not in this country. Most employers here prefer CVs without photos."
+   ],
+   [
+    1,
+    "And is two pages too long?"
+   ],
+   [
+    0,
+    "No, two pages is fine. But I noticed on your form that you help at a children's reading club on Saturdays. You should definitely include that voluntary work. It shows employers that you're reliable and good with people."
+   ],
+   [
+    1,
+    "Oh, I didn't think it was important. I'll add it."
+   ],
+   [
+    0,
+    "Good. And finally, how would you like us to contact you? We usually send details of jobs by email."
+   ],
+   [
+    1,
+    "Email is fine."
+   ],
+   [
+    0,
+    "Actually, there's a vacancy at an accountancy firm near the university that starts next week. The manager wants to recruit someone quickly, so I'll phone you tomorrow instead, once I've spoken to her."
+   ],
+   [
+    1,
+    "That would be great. My number's on the form."
+   ],
+   [
+    0,
+    "Perfect. Thanks, Laura. Speak to you tomorrow."
+   ],
+   [
+    1,
+    "Thanks very much. Bye."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "complete",
+    "start": 1,
+    "title": "Kingsway Recruitment · Registration form",
+    "limit": "ONE WORD AND/OR A NUMBER",
+    "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "items": [
+     {
+      "q": "Surname: ______",
+      "a": [
+       "Pemberton"
+      ]
+     },
+     {
+      "q": "Subject studied: ______",
+      "a": [
+       "Chemistry"
+      ]
+     },
+     {
+      "q": "Type of work wanted: ______ work",
+      "a": [
+       "office"
+      ],
+      "why": "她以前在咖啡店打工、當過服務生，這次想找 office work（咖啡店、餐廳是干擾）。"
+     },
+     {
+      "q": "Available days: Mondays and ______",
+      "a": [
+       "Thursdays",
+       "Thursday"
+      ],
+      "why": "先說星期一和星期三，後來想起星期三下午有實驗課，改成星期四。"
+     },
+     {
+      "q": "Maximum hours per week: ______",
+      "a": [
+       "15",
+       "fifteen"
+      ],
+      "why": "她原本想做 20 小時，但導師說學期中每週不要超過 15 小時。"
+     },
+     {
+      "q": "Expected pay: £ ______ per hour",
+      "a": [
+       "12",
+       "twelve",
+       "12.00"
+      ],
+      "why": "£11.50 是咖啡店、餐廳的時薪；辦公室工作通常是 £12。"
+     },
+     {
+      "q": "Documents to bring: passport and a ______ from a previous employer",
+      "a": [
+       "reference"
+      ],
+      "why": "學生證不行，一定要護照；另外帶前雇主的 reference（推薦信）。"
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "start": 8,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "According to the adviser, what do employers think is most important?",
+      "opts": [
+       "computer skills",
+       "speaking a foreign language",
+       "being punctual"
+      ],
+      "a": "being punctual",
+      "why": "電腦能力有用、外語是加分，但雇主最常抱怨遲到，所以準時最重要。"
+     },
+     {
+      "q": "What does the adviser tell Laura to do with her CV?",
+      "opts": [
+       "add a photo",
+       "make it shorter",
+       "include her voluntary work"
+      ],
+      "a": "include her voluntary work",
+      "why": "這裡的雇主不喜歡附照片；兩頁長度可以；要加上週六兒童閱讀社的志工經驗。"
+     },
+     {
+      "q": "How will the adviser contact Laura about the accountancy job?",
+      "opts": [
+       "by email",
+       "by phone",
+       "in person at the office"
+      ],
+      "a": "by phone",
+      "why": "平常用 email，但會計事務所急著找人，所以他明天改打電話（I'll phone you tomorrow instead）。"
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "title": "Internships: A First Step on the Career Ladder",
+  "paras": [
+   [
+    "A",
+    "For many young people, the move from education to the world of work is not easy. Employers often say they want applicants with experience, but it is difficult to gain experience without first having a job. One way that many students and graduates try to solve this problem is by doing an internship: a short period of work, usually between one and twelve months, in which a person learns about a job by actually doing it. Internships have existed in some form for a long time, but they have become much more common over the last thirty years."
+   ],
+   [
+    "B",
+    "The main attraction of an internship is the chance to see what a job is really like. A university course in marketing or engineering can teach theory, but it cannot show students how a real company organises its day, how decisions are made or how colleagues work together under pressure. Many interns say that the experience helped them to decide which career they wanted to follow. Just as importantly, some discover that a job they had dreamed about does not suit them at all, which saves them from making an expensive mistake later."
+   ],
+   [
+    "C",
+    "Internships can also lead directly to employment. Some companies use them as a kind of long interview: instead of judging a candidate on a forty-minute conversation, they can watch how the person works over several months. When a vacancy appears, a successful intern is often the first person to be offered it. According to one survey of large employers in the UK, around a third of the graduates they recruited had previously completed an internship with the same organisation."
+   ],
+   [
+    "D",
+    "Even when an internship does not end in a job offer, it can strengthen a person's CV. Interns learn practical skills, such as writing professional emails, using specialist software and giving presentations. They also build contacts. A manager who has worked with an intern can write a reference for future applications, and the people an intern meets may later tell them about opportunities that are never advertised. A good mentor, an experienced employee who gives advice and support, can make a particularly big difference."
+   ],
+   [
+    "E",
+    "However, internships have also been criticised. The most serious complaint is about pay. Some internships offer a full salary, but many pay very little, and some pay nothing at all. Critics argue that unpaid internships are unfair, because only young people whose families can support them are able to work for free. This is especially true in large cities, where rent and travel are expensive. As a result, people from poorer backgrounds may miss out on careers in fields such as media and fashion, where unpaid internships are common."
+   ],
+   [
+    "F",
+    "The quality of internships also varies widely. In the best programmes, interns are given real tasks, regular feedback and clear goals, and they finish with a much better understanding of the industry. In the worst, they spend most of their time making coffee, photocopying documents or doing work that nobody else wants to do. Some young people complete one internship after another without ever being offered a permanent position."
+   ],
+   [
+    "G",
+    "Several countries have introduced rules to protect interns. In some places, an internship that lasts longer than a certain number of months must be paid, and companies must give interns a written agreement explaining what they will learn. Universities are also trying to help, for example by offering grants to students who accept unpaid placements. Career advisers suggest that anyone thinking about an internship should ask a few questions first. Will I be paid? Who will supervise me? And what will I be able to do at the end that I cannot do now? An internship can be an excellent first step on the career ladder, but only if it is the right one."
+   ]
+  ],
+  "glossary": [
+   [
+    "CV",
+    "curriculum vitae: a document describing your education and work experience, used when applying for jobs"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "tfng",
+    "start": 1,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "Internships usually last for more than two years.",
+      "a": "FALSE",
+      "why": "A 段：usually between one and twelve months，通常一到十二個月，和「超過兩年」相反。"
+     },
+     {
+      "q": "Some interns realise that the career they had hoped for is not right for them.",
+      "a": "TRUE",
+      "why": "B 段：some discover that a job they had dreamed about does not suit them at all。hoped for ＝ dreamed about；not right for ＝ does not suit。"
+     },
+     {
+      "q": "Interns in engineering are usually paid more than interns in marketing.",
+      "a": "NOT GIVEN",
+      "why": "B 段只用 marketing、engineering 舉例說明大學課程教理論，完全沒有比較兩者實習的薪水。"
+     },
+     {
+      "q": "In one survey, most of the graduates recruited by large UK employers had done an internship with the same organisation.",
+      "a": "FALSE",
+      "why": "C 段：around a third of the graduates，大約三分之一，不是 most（大多數）。"
+     },
+     {
+      "q": "Interns who have a mentor are more likely to be offered a permanent job.",
+      "a": "NOT GIVEN",
+      "why": "D 段只說好的 mentor can make a particularly big difference，沒有說有導師的實習生比較容易拿到正職。"
+     }
+    ]
+   },
+   {
+    "type": "matchinfo",
+    "start": 6,
+    "instructions": "The reading passage has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
+    "items": [
+     {
+      "q": "examples of practical skills that interns can learn",
+      "a": "D",
+      "why": "D 段：practical skills, such as writing professional emails, using specialist software and giving presentations。"
+     },
+     {
+      "q": "a reason why unpaid internships are a bigger problem in large cities",
+      "a": "E",
+      "why": "E 段：This is especially true in large cities, where rent and travel are expensive。"
+     },
+     {
+      "q": "examples of unrewarding tasks that some interns are asked to do",
+      "a": "F",
+      "why": "F 段：making coffee, photocopying documents or doing work that nobody else wants to do。"
+     },
+     {
+      "q": "a comparison between a short conversation and a longer period of observation",
+      "a": "C",
+      "why": "C 段：instead of judging a candidate on a forty-minute conversation, they can watch how the person works over several months。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 10,
+    "limit": "ONE WORD ONLY",
+    "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+    "items": [
+     {
+      "q": "A university course can teach ______, but it cannot show how a real company works.",
+      "a": [
+       "theory"
+      ],
+      "why": "B 段：A university course in marketing or engineering can teach theory, but it cannot show students how a real company organises its day。"
+     },
+     {
+      "q": "A manager who has worked with an intern can provide a ______ for future job applications.",
+      "a": [
+       "reference"
+      ],
+      "why": "D 段：A manager who has worked with an intern can write a reference for future applications。"
+     },
+     {
+      "q": "In the best programmes, interns receive regular ______ and have clear goals.",
+      "a": [
+       "feedback"
+      ],
+      "why": "F 段：interns are given real tasks, regular feedback and clear goals。"
+     },
+     {
+      "q": "Some universities offer ______ to students who take unpaid placements.",
+      "a": [
+       "grants"
+      ],
+      "why": "G 段：offering grants to students who accept unpaid placements。take ＝ accept。"
+     }
+    ]
+   }
+  ]
+ }
+}
