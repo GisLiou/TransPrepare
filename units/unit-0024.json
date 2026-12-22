@@ -1,0 +1,222 @@
+{
+ "n": 24,
+ "date": "2026-12-24",
+ "week": 4,
+ "band": 5.5,
+ "theme": {
+  "en": "Work & Careers",
+  "zh": "工作與職涯"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "w",
+   "part": 1
+  },
+  {
+   "id": "s"
+  }
+ ],
+ "title": "Working from Home: Here to Stay?",
+ "zh": "在家工作：會成為常態嗎？",
+ "words": [
+  [
+   "remote",
+   "遠端的；遠距的",
+   "done from a place away from the office, usually using the internet",
+   "remote working",
+   "Remote working allows staff to do their jobs from home.",
+   "working from home"
+  ],
+  [
+   "commute",
+   "通勤",
+   "to travel regularly between your home and your place of work",
+   "a long commute",
+   "She has to commute for an hour every morning by train.",
+   "travel to work"
+  ],
+  [
+   "employer",
+   "雇主",
+   "a person or company that pays people to work for them",
+   "a large employer",
+   "The hospital is the largest employer in the town.",
+   "company"
+  ],
+  [
+   "overtime",
+   "加班；加班時數",
+   "time that you spend working after your usual working hours",
+   "work overtime",
+   "He often works overtime when the shop is busy before Christmas.",
+   "extra hours"
+  ],
+  [
+   "workload",
+   "工作量",
+   "the amount of work that a person has to do",
+   "a heavy workload",
+   "Teachers often complain about their heavy workload.",
+   "amount of work"
+  ],
+  [
+   "productive",
+   "有生產力的；有效率的",
+   "doing or achieving a lot",
+   "a productive day",
+   "I feel more productive in the morning than in the afternoon.",
+   "efficient"
+  ],
+  [
+   "promotion",
+   "升遷",
+   "a move to a more important job in the same company",
+   "get a promotion",
+   "After three years, she got a promotion to team manager.",
+   "advancement"
+  ],
+  [
+   "schedule",
+   "時間表；行程",
+   "a plan that lists the times when things will happen",
+   "a busy schedule",
+   "My schedule is very busy this week, so let's meet next Monday.",
+   "timetable"
+  ]
+ ],
+ "pron": [
+  "employer",
+  "schedule"
+ ],
+ "pronTips": {
+  "employer": "重音在第二音節：em-PLOY-er，ploy 唸 /plɔɪ/（像 boy 的母音），不要把重音放在第一音節",
+  "schedule": "英式常唸 /ˈʃedjuːl/（SHED-yool），美式唸 /ˈskedʒuːl/（SKED-jool），兩種都正確；重音都在第一音節，同一段話裡選一種唸法就好"
+ },
+ "writing": {
+  "task": 1,
+  "warmup": [
+   {
+    "kind": "Rewrite · 最高點的說法",
+    "prompt": "Rewrite the sentence using <b>peaked at</b>.",
+    "quote": "The figure for workers aged 30–49 reached its highest point, 45%, in 2020.",
+    "must": [
+     "peaked at",
+     "45 ?%|45 per ?cent|forty-five per ?cent"
+    ],
+    "model": "The figure for workers aged 30–49 peaked at 45% in 2020.",
+    "tip": "peak at＋數字＝「達到最高點」，後面直接接數值，不用再寫 its highest point。折線圖描述最高點時非常常用。"
+   },
+   {
+    "kind": "Rewrite · 倍數變化",
+    "prompt": "Rewrite the sentence using <b>tripled</b>.",
+    "quote": "The percentage of workers aged 18–29 rose from 10% in 2010 to 30% in 2025.",
+    "must": [
+     "tripled"
+    ],
+    "model": "The percentage of workers aged 18–29 tripled between 2010 and 2025, from 10% to 30%.",
+    "tip": "10% 變成 30% 剛好是三倍，用 tripled 比 rose 更精準。類似說法：doubled（兩倍）、halved（減半）。"
+   }
+  ],
+  "prompt": "The graph below shows the percentage of workers in three age groups in one country who worked from home at least one day a week between 2000 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "kind": "line",
+   "title": "Workers who worked from home at least one day a week, by age group, 2000–2025",
+   "unit": "%",
+   "labels": [
+    "2000",
+    "2005",
+    "2010",
+    "2015",
+    "2020",
+    "2025"
+   ],
+   "series": [
+    {
+     "name": "Aged 18–29",
+     "values": [
+      5,
+      7,
+      10,
+      14,
+      38,
+      30
+     ]
+    },
+    {
+     "name": "Aged 30–49",
+     "values": [
+      8,
+      10,
+      13,
+      18,
+      45,
+      41
+     ]
+    },
+    {
+     "name": "Aged 50 and over",
+     "values": [
+      6,
+      7,
+      8,
+      10,
+      30,
+      22
+     ]
+    }
+   ]
+  },
+  "model": "The line graph shows the proportion of workers in three age groups in one country who worked from home at least one day a week from 2000 to 2025.\n\nOverall, working from home became much more common in all three age groups, with a sudden jump in 2020 followed by a fall. Throughout the period, people aged 30 to 49 were the most likely to work remotely, while those aged 50 and over were usually the least likely.\n\nBetween 2000 and 2015, the figures rose slowly. The percentage of workers aged 30 to 49 increased from 8% to 18%, and the figure for the youngest group went up from 5% to 14%. In contrast, the proportion of older workers changed very little, rising from 6% to only 10%.\n\nIn 2020, all three groups saw a dramatic increase. The figure for 30- to 49-year-olds peaked at 45%, compared with 38% for the youngest workers and 30% for the oldest. By 2025, however, all three percentages had fallen. The drop was smallest for the 30 to 49 group, which still stood at 41%, whereas the figures for the 18 to 29 group and the over-50s fell to 30% and 22% respectively. Even so, the youngest group's figure in 2025 was three times higher than in 2010."
+ },
+ "speaking": {
+  "p1": [
+   {
+    "topic": "work or studies",
+    "qs": [
+     "Do you work or are you a student?",
+     "What do you like most about your job or your studies?",
+     "Would you like to change anything about your daily schedule?"
+    ]
+   },
+   {
+    "topic": "travelling to work or school",
+    "qs": [
+     "How do you usually get to work or school?",
+     "How long does your journey take?",
+     "What do you usually do during your commute?"
+    ]
+   }
+  ],
+  "cue": {
+   "title": "Describe a job you would like to do in the future.",
+   "points": [
+    "what the job is",
+    "what skills or qualifications it needs",
+    "how you could get this job"
+   ],
+   "end": "and explain why you would like to do this job.",
+   "followup": "Do you know anyone who does this job now?"
+  },
+  "p3": [
+   [
+    "What are the advantages and disadvantages of working from home?",
+    "You save time and money because you don't have to commute, but it can be lonely and harder to separate work from home life."
+   ],
+   [
+    "Why do some people work overtime even when they are not paid for it?",
+    "They may want a promotion, worry about losing their job, or simply have too heavy a workload to finish in normal hours."
+   ],
+   [
+    "What can employers do to keep their staff happy?",
+    "Offer fair pay, flexible hours and chances to learn new skills, and listen to what employees say."
+   ],
+   [
+    "Do you think more people will work remotely in the future?",
+    "Probably for some jobs, such as office work, because technology keeps improving; but jobs like nursing or building still need people on site."
+   ]
+  ]
+ }
+}

@@ -583,5 +583,30 @@
     "id": "r"
    }
   ]
+ },
+ {
+  "n": 24,
+  "date": "2026-12-24",
+  "week": 4,
+  "theme": {
+   "en": "Work & Careers",
+   "zh": "工作與職涯"
+  },
+  "title": "Working from Home: Here to Stay?",
+  "zh": "在家工作：會成為常態嗎？",
+  "band": 5.5,
+  "file": "unit-0024.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "w",
+    "part": 1
+   },
+   {
+    "id": "s"
+   }
+  ]
  }
 ]
