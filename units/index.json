@@ -608,5 +608,30 @@
     "id": "s"
    }
   ]
+ },
+ {
+  "n": 25,
+  "date": "2026-12-25",
+  "week": 4,
+  "theme": {
+   "en": "Work & Careers",
+   "zh": "工作與職涯"
+  },
+  "title": "Time for a Change: Switching Careers",
+  "zh": "轉換跑道：中途轉職",
+  "band": 5.5,
+  "file": "unit-0025.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 2
+   },
+   {
+    "id": "r"
+   }
+  ]
  }
 ]

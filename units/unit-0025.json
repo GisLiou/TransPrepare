@@ -1,0 +1,486 @@
+{
+ "n": 25,
+ "date": "2026-12-25",
+ "week": 4,
+ "band": 5.5,
+ "theme": {
+  "en": "Work & Careers",
+  "zh": "工作與職涯"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 2
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "title": "Time for a Change: Switching Careers",
+ "zh": "轉換跑道：中途轉職",
+ "words": [
+  [
+   "occupation",
+   "職業",
+   "a job or profession",
+   "a professional occupation",
+   "Please write your name, age and occupation on the form.",
+   "profession"
+  ],
+  [
+   "pension",
+   "退休金；養老金",
+   "money paid regularly to someone who has stopped working because of their age",
+   "receive a pension",
+   "My grandfather retired at sixty-five and now lives on his pension.",
+   "retirement income"
+  ],
+  [
+   "satisfaction",
+   "滿足感；滿意",
+   "a pleasant feeling you get when you do or achieve something you wanted",
+   "job satisfaction",
+   "Many nurses say they get great satisfaction from helping patients.",
+   "fulfilment"
+  ],
+  [
+   "ambition",
+   "抱負；志向",
+   "something that you want very much to do or achieve",
+   "achieve an ambition",
+   "Her ambition is to open her own restaurant.",
+   "aspiration"
+  ],
+  [
+   "redundant",
+   "被裁員的；多餘的",
+   "having lost your job because your employer no longer needs you",
+   "be made redundant",
+   "Two hundred workers were made redundant when the factory closed.",
+   "laid off"
+  ],
+  [
+   "transferable",
+   "可轉移的；可通用的",
+   "able to be used in a different job or situation",
+   "transferable skills",
+   "Communication is a transferable skill that every employer values.",
+   "portable"
+  ],
+  [
+   "retrain",
+   "重新培訓；再進修",
+   "to learn new skills so that you can do a different job",
+   "retrain as a teacher",
+   "After ten years in banking, he decided to retrain as a nurse.",
+   "learn new skills"
+  ],
+  [
+   "resign",
+   "辭職",
+   "to officially tell your employer that you are leaving your job",
+   "resign from a job",
+   "She resigned from her job to look after her new baby.",
+   "quit"
+  ]
+ ],
+ "pron": [
+  "occupation",
+  "redundant"
+ ],
+ "pronTips": {
+  "occupation": "重音在第三音節：oc-cu-PA-tion /ˌɒkjuˈpeɪʃn/，英式開頭是短音 /ɒ/，-pa- 唸 /peɪ/，結尾 -tion 唸 /ʃn/",
+  "redundant": "重音在第二音節：re-DUN-dant /rɪˈdʌndənt/，開頭 re- 輕讀成 /rɪ/，不要唸成 RE-dun-dant；-dun- 是 /dʌn/"
+ },
+ "reading": {
+  "title": "Changing Careers in Mid-Life",
+  "paras": [
+   [
+    "A",
+    "Not long ago, many people expected to stay in one occupation for their whole working life. Their parents may have joined a company at eighteen and stayed there until they retired with a pension. Today this pattern is much less common. Surveys in several countries suggest that a large number of workers in their thirties, forties and fifties are thinking about a complete change of direction, and many of them actually make the move. Some leave well-paid jobs in banking to become teachers, while others leave their offices to work as gardeners, chefs or nurses."
+   ],
+   [
+    "B",
+    "Why do people do it? The most common reason is a lack of satisfaction. Some workers feel that their job has become boring, or that it no longer matches their values. Others achieve their early ambition, such as a senior position or a high salary, and then discover that it does not make them happy. For some, however, the change is not a choice at all. When a factory closes or a company reorganises, staff may be made redundant and have to find a new kind of work."
+   ],
+   [
+    "C",
+    "Many career changers worry that they will have to start again from zero. In fact, this is rarely true. Experts point out that most people have transferable skills, which are abilities that can be used in many different jobs. A former shop manager, for example, already knows how to organise a team, deal with angry customers and manage money. These skills are just as useful in a hospital or a school as they are in a shop. Career advisers often suggest that people make a list of everything they do in a typical week, because this helps them to see how much they already know."
+   ],
+   [
+    "D",
+    "However, some careers do require new qualifications. Someone who wants to become a nurse or an electrician will usually need to retrain, and this can take between one and four years. Fortunately, there are now more ways to do this than in the past. Many colleges offer part-time and evening courses, and some employers will pay for training if the worker agrees to stay with them afterwards. Online courses can also be useful, although they are generally better for learning theory than for learning practical skills."
+   ],
+   [
+    "E",
+    "For most people, the biggest barrier is money. A person who resigns from a well-paid job may have to accept a much lower income for several years, and this is especially difficult for those with children or a large mortgage. For this reason, advisers recommend saving enough money to live on for at least six months before leaving a job. Some people also build a 'bridge': they keep their old job during the week and do part-time work in their new field at weekends. This allows them to test the new career without taking too much risk."
+   ],
+   [
+    "F",
+    "Another common worry is age. Many people in their forties believe that employers always prefer younger workers. While this is sometimes the case, older career changers often have important advantages. They tend to be more reliable, they have years of experience of dealing with people, and they usually know exactly why they want the new job. One training college in the north of England reports that its students over the age of forty are less likely than younger students to leave their courses early."
+   ],
+   [
+    "G",
+    "So is it worth it? Research suggests that most people who change careers do not regret their decision. In one study, nearly three-quarters of career changers said that they were happier in their new job, even though many of them were earning less money than before. Interestingly, the most satisfied people were not those who had made the fastest change. They were the ones who had planned carefully and talked to people already working in their new field before they made the final decision."
+   ]
+  ],
+  "glossary": [
+   [
+    "mortgage",
+    "money borrowed from a bank to buy a home"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "headings",
+    "start": 1,
+    "instructions": "The reading passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below. Write the correct number, i–viii.",
+    "headings": [
+     "Reasons for leaving a job",
+     "How employers choose new staff",
+     "Abilities that people already have",
+     "Getting the qualifications for a new career",
+     "The financial risks and how to reduce them",
+     "Possible strengths of older workers",
+     "Why some career changers regret their decision",
+     "The most popular jobs for career changers"
+    ],
+    "items": [
+     {
+      "para": "B",
+      "a": "i",
+      "why": "B 段整段在回答 Why do people do it?：缺乏滿足感、達成抱負卻不快樂，以及被裁員（made redundant）。"
+     },
+     {
+      "para": "C",
+      "a": "iii",
+      "why": "C 段：most people have transferable skills，以前店長已經會的帶人、處理客訴、管錢 ＝ abilities people already have。"
+     },
+     {
+      "para": "D",
+      "a": "iv",
+      "why": "D 段：some careers do require new qualifications，接著講 retrain、夜間課程、雇主出錢培訓、線上課程。"
+     },
+     {
+      "para": "E",
+      "a": "v",
+      "why": "E 段：the biggest barrier is money（financial risks），並建議存六個月生活費、先做 bridge 兼職降低風險（reduce them）。"
+     },
+     {
+      "para": "F",
+      "a": "vi",
+      "why": "F 段：older career changers often have important advantages（＝ strengths）：較可靠、有經驗、目標明確。"
+     }
+    ]
+   },
+   {
+    "type": "tfng",
+    "start": 6,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "Some people change careers because they have lost their previous job.",
+      "a": "TRUE",
+      "why": "B 段：staff may be made redundant and have to find a new kind of work。lost their job ＝ made redundant。"
+     },
+     {
+      "q": "Online courses are the best way to learn practical skills.",
+      "a": "FALSE",
+      "why": "D 段：online courses are generally better for learning theory than for learning practical skills，線上課程比較適合學理論，和題目相反。"
+     },
+     {
+      "q": "Evening courses at colleges are usually cheaper than daytime courses.",
+      "a": "NOT GIVEN",
+      "why": "D 段只說 Many colleges offer part-time and evening courses，完全沒有比較夜間與日間課程的費用。"
+     },
+     {
+      "q": "At one college, students over forty leave their courses early more often than younger students.",
+      "a": "FALSE",
+      "why": "F 段：students over the age of forty are less likely than younger students to leave their courses early，四十歲以上的學生比較「不會」提早退出。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 10,
+    "limit": "ONE WORD ONLY",
+    "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+    "items": [
+     {
+      "q": "Career advisers suggest writing a ______ of all the things you do in a normal week.",
+      "a": [
+       "list"
+      ],
+      "why": "C 段：make a list of everything they do in a typical week。normal ＝ typical。"
+     },
+     {
+      "q": "A person who wants to become an electrician will usually have to ______.",
+      "a": [
+       "retrain"
+      ],
+      "why": "D 段：Someone who wants to become a nurse or an electrician will usually need to retrain。"
+     },
+     {
+      "q": "Before leaving a job, people should save enough money to live on for at least six ______.",
+      "a": [
+       "months"
+      ],
+      "why": "E 段：saving enough money to live on for at least six months before leaving a job。"
+     },
+     {
+      "q": "In one study, the happiest career changers had ______ carefully before making their decision.",
+      "a": [
+       "planned"
+      ],
+      "why": "G 段：the most satisfied people … were the ones who had planned carefully。happiest ＝ most satisfied。"
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "part": 2,
+  "title": "An introduction to a careers fair",
+  "zh": "就業博覽會開場介紹",
+  "intro": "You will hear one of the organisers giving visitors some information about a careers fair.",
+  "roles": [
+   "Organiser"
+  ],
+  "script": [
+   [
+    0,
+    "Good morning, everyone, and welcome to the Westbridge Careers Fair. I'm Laura Bennett, and I'm one of the organisers. Before you start exploring, I'd like to give you some practical information, show you how the hall is laid out, and then tell you about today's talks."
+   ],
+   [
+    0,
+    "First of all, some numbers. This is our sixth fair, and it's our biggest so far. Last year we had forty-five employers here. This year we were hoping for seventy-five, and for a while it looked as if we'd get there, but several companies had to cancel at the last minute. So in the end there are sixty employers in the hall today, from banks and supermarkets to engineering firms and the local hospital."
+   ],
+   [
+    0,
+    "Now, the workshops. Last year you had to book them online in advance, and a lot of people told us that was too complicated. So we've changed the system. You don't need to book, and you don't need to pay either. Just get a token on the day from the information desk beside the café. Each token is for one workshop, and when the tokens are gone, that workshop is full, so don't leave it too late."
+   ],
+   [
+    0,
+    "Right, if you look at the plan of the hall in your programme, you'll see the main entrance at the bottom. North is at the top. The main aisle goes straight up from the entrance towards the stage, and about halfway along it crosses another aisle, which runs from west to east. The café and the main stage are already marked on the plan."
+   ],
+   [
+    0,
+    "Let's start with the CV advice desk. If you'd like someone to check your CV, this is the place to go, and it's very easy to find. As you walk in through the main entrance, it's immediately on your right. The area opposite it, on your left as you come in, is the cloakroom, where you can leave your coats and bags."
+   ],
+   [
+    0,
+    "Next, the college and university stands, which are useful if you're thinking of retraining. Walk up the main aisle to the point where the two aisles cross, and turn left. Go along to the west end of the aisle. You'll see the café on your left, and the college and university stands are on your right, directly opposite the café."
+   ],
+   [
+    0,
+    "Then there's the apprenticeship zone, where you can find out about earning money while you train. This time, when you reach the crossing point, turn right instead of left, and walk all the way to the east end. The apprenticeship zone is on your right, in the south-east corner of the hall."
+   ],
+   [
+    0,
+    "If you're interested in working in healthcare, that area is very close by. From the apprenticeship zone, just cross over the aisle. The healthcare careers area is directly opposite, in the north-east corner of the hall. Nurses, physiotherapists and pharmacists from the hospital are all there to answer your questions."
+   ],
+   [
+    0,
+    "And finally on the plan, the interview practice room, where you can do a short practice interview and get some feedback. From the entrance, go straight up the main aisle, past the crossing point. The interview practice room is on your right, just before you reach the stage. Please don't go into the room opposite it, on the left of the aisle. That's the organisers' office, and it's for staff only."
+   ],
+   [
+    0,
+    "OK, let me finish with three of today's talks, which all take place on the main stage. The first one is called Changing Careers after Forty. It's aimed at people who already have some work experience, rather than school leavers. It was going to start at eleven o'clock, but unfortunately the speaker's train has been delayed, so it has been moved to two o'clock this afternoon."
+   ],
+   [
+    0,
+    "The second talk is Using Social Media to Find Work. Some people think this one is only for teenagers, but it's for people of all ages. It's a very practical session, so please bring your phone or a laptop with you, because you'll be updating your own online profile during the talk."
+   ],
+   [
+    0,
+    "The last talk is Starting Your Own Business. It's always our most popular event, but the stage area has three hundred seats, so I don't think you need to worry about it filling up. And if you can't stay until the end of the day, don't worry. We're recording the talk, and it'll be on our website from next Monday."
+   ],
+   [
+    0,
+    "Right, that's everything from me. Enjoy the fair, and good luck!"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "mcq",
+    "start": 1,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "How many employers are at the fair this year?",
+      "opts": [
+       "45",
+       "60",
+       "75"
+      ],
+      "a": "60",
+      "why": "in the end there are sixty employers。45 是去年的數字，75 是原本希望的數字（干擾數字）。"
+     },
+     {
+      "q": "What should visitors do if they want to attend a workshop?",
+      "opts": [
+       "book online in advance",
+       "pay a small fee",
+       "get a token on the day"
+      ],
+      "a": "get a token on the day",
+      "why": "Just get a token on the day from the information desk。線上預約是去年的做法；you don't need to pay either。"
+     }
+    ]
+   },
+   {
+    "type": "map",
+    "start": 3,
+    "instructions": "Label the plan below. Write the correct letter, A–G, next to Questions 3–7.",
+    "map": {
+     "roads": [
+      [
+       50,
+       14,
+       50,
+       60
+      ],
+      [
+       6,
+       36,
+       94,
+       36
+      ]
+     ],
+     "places": [
+      {
+       "name": "Main stage",
+       "x": 36,
+       "y": 2,
+       "w": 28,
+       "h": 10
+      },
+      {
+       "name": "Café",
+       "x": 8,
+       "y": 44,
+       "w": 20,
+       "h": 12
+      }
+     ],
+     "entrance": {
+      "x": 50,
+      "y": 64,
+      "label": "Main entrance"
+     },
+     "letters": [
+      {
+       "l": "A",
+       "x": 40,
+       "y": 54
+      },
+      {
+       "l": "B",
+       "x": 60,
+       "y": 54
+      },
+      {
+       "l": "C",
+       "x": 88,
+       "y": 46
+      },
+      {
+       "l": "D",
+       "x": 88,
+       "y": 26
+      },
+      {
+       "l": "E",
+       "x": 18,
+       "y": 26
+      },
+      {
+       "l": "F",
+       "x": 40,
+       "y": 22
+      },
+      {
+       "l": "G",
+       "x": 60,
+       "y": 22
+      }
+     ]
+    },
+    "items": [
+     {
+      "q": "CV advice desk",
+      "a": "B",
+      "why": "一進大門就在右手邊（immediately on your right）。對面左手邊的 A 是衣帽間（cloakroom）。"
+     },
+     {
+      "q": "College and university stands",
+      "a": "E",
+      "why": "走到交叉口左轉往西走到底，咖啡廳在左手邊（南），攤位在右手邊（北），正對咖啡廳。"
+     },
+     {
+      "q": "Apprenticeship zone",
+      "a": "C",
+      "why": "交叉口右轉往東走到底，右手邊（南側），south-east corner。"
+     },
+     {
+      "q": "Healthcare careers area",
+      "a": "D",
+      "why": "從學徒區穿過走道，正對面的 north-east corner。"
+     },
+     {
+      "q": "Interview practice room",
+      "a": "G",
+      "why": "沿主走道直走過交叉口，舞台前右手邊（東側）。對面左側的 F 是主辦單位辦公室（干擾）。"
+     }
+    ]
+   },
+   {
+    "type": "matching",
+    "start": 8,
+    "instructions": "What does the speaker say about each of the following talks? Choose THREE answers from the box and write the correct letter, A–E, next to Questions 8–10.",
+    "options": [
+     [
+      "A",
+      "It has been moved to a later time."
+     ],
+     [
+      "B",
+      "It is aimed at school leavers."
+     ],
+     [
+      "C",
+      "Visitors need to bring something with them."
+     ],
+     [
+      "D",
+      "It is already full."
+     ],
+     [
+      "E",
+      "It will be available online."
+     ]
+    ],
+    "items": [
+     {
+      "q": "Changing Careers after Forty",
+      "a": "A",
+      "why": "原訂 11 點，講者火車誤點，改到下午 2 點。它是給有工作經驗的人，rather than school leavers（不是 B）。"
+     },
+     {
+      "q": "Using Social Media to Find Work",
+      "a": "C",
+      "why": "please bring your phone or a laptop with you。並非只給青少年（不是 B）。"
+     },
+     {
+      "q": "Starting Your Own Business",
+      "a": "E",
+      "why": "We're recording the talk, and it'll be on our website。有 300 個座位，不必擔心額滿（不是 D）。"
+     }
+    ]
+   }
+  ]
+ }
+}
