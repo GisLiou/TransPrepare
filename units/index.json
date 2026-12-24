@@ -633,5 +633,30 @@
     "id": "r"
    }
   ]
+ },
+ {
+  "n": 26,
+  "date": "2026-12-26",
+  "week": 4,
+  "theme": {
+   "en": "Work & Careers",
+   "zh": "工作與職涯"
+  },
+  "title": "Big Company or Small Business?",
+  "zh": "大公司還是小公司：該去哪裡工作？",
+  "band": 5.5,
+  "file": "unit-0026.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "w",
+    "part": 2
+   },
+   {
+    "id": "s"
+   }
+  ]
  }
 ]

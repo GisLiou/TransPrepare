@@ -1,0 +1,176 @@
+{
+ "n": 26,
+ "date": "2026-12-26",
+ "week": 4,
+ "band": 5.5,
+ "theme": {
+  "en": "Work & Careers",
+  "zh": "工作與職涯"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "w",
+   "part": 2
+  },
+  {
+   "id": "s"
+  }
+ ],
+ "title": "Big Company or Small Business?",
+ "zh": "大公司還是小公司：該去哪裡工作？",
+ "words": [
+  [
+   "stability",
+   "穩定（性）",
+   "a situation in which things do not change suddenly and you can depend on them",
+   "job stability",
+   "Many graduates choose a large company because they want job stability.",
+   "security"
+  ],
+  [
+   "hierarchy",
+   "階層；層級制度",
+   "a system in an organisation in which people have higher and lower ranks",
+   "a strict hierarchy",
+   "In a strict hierarchy, new staff rarely speak directly to the managing director.",
+   "chain of command"
+  ],
+  [
+   "entrepreneur",
+   "創業家",
+   "a person who starts their own business, often taking financial risks",
+   "a young entrepreneur",
+   "The young entrepreneur opened her first café at the age of twenty-four.",
+   "business founder"
+  ],
+  [
+   "opportunity",
+   "機會",
+   "a chance to do something that you want to do or that will help you",
+   "a great opportunity",
+   "A large company can offer more career opportunities in different departments.",
+   "chance"
+  ],
+  [
+   "benefit",
+   "（員工）福利；好處",
+   "an extra advantage that an employer gives workers, such as health insurance or paid leave",
+   "employee benefits",
+   "The bank offers generous benefits, including free health insurance.",
+   "perk"
+  ],
+  [
+   "variety",
+   "多樣性；變化",
+   "a number of different types of things, so that something is not boring",
+   "a variety of tasks",
+   "In a small team, each person usually does a variety of tasks.",
+   "range"
+  ],
+  [
+   "structured",
+   "有條理的；有制度的",
+   "organised in a clear way, with fixed rules and steps",
+   "a structured training programme",
+   "New employees join a structured training programme in their first month.",
+   "well-organised"
+  ],
+  [
+   "risk",
+   "風險",
+   "the possibility that something bad, such as losing money, will happen",
+   "take a risk",
+   "Starting a business means taking the risk of losing your savings.",
+   "danger"
+  ]
+ ],
+ "pron": [
+  "entrepreneur",
+  "hierarchy"
+ ],
+ "pronTips": {
+  "entrepreneur": "重音在最後一個音節：en-tre-pre-NEUR /ˌɒntrəprəˈnɜː/，開頭 en 唸 /ɒn/，不要唸成「en-ter-」",
+  "hierarchy": "四個音節：HI-er-ar-chy /ˈhaɪərɑːki/，重音在第一音節，ch 唸 /k/"
+ },
+ "writing": {
+  "task": 2,
+  "warmup": [
+   {
+    "kind": "Combine · 對比句",
+    "prompt": "Join the two sentences using <b>whereas</b>.",
+    "quote": "Large companies offer job stability. Small businesses often give employees more freedom.",
+    "must": [
+     "whereas",
+     "stability",
+     "freedom"
+    ],
+    "model": "Large companies offer job stability, whereas small businesses often give employees more freedom.",
+    "tip": "whereas 用來對比兩件事，前面通常加逗號。Discuss both views 題型很適合用它把兩方觀點放在同一句裡比較。"
+   },
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>opportunity</b>.",
+    "quote": "In a small company, young people can learn many different skills.",
+    "must": [
+     "opportunit",
+     "learn"
+    ],
+    "model": "A small company gives young people the opportunity to learn many different skills.",
+    "tip": "give someone the opportunity to＋動詞原形，把 can 改成名詞句型，語氣更正式。也可以寫 have the opportunity to learn。"
+   }
+  ],
+  "prompt": "Some people believe that it is better to work for a large company, while others think that working for a small business is a better choice. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "model": "When choosing their first job, many people have to decide between a large company and a small business. Both types of employer have clear advantages, and the best choice depends on what a person wants from their career. In my opinion, however, a small business is often the better place to start.\n\nOn the one hand, large companies offer stability. They are less likely to close suddenly, and they usually pay salaries on time and provide good benefits, such as health insurance and paid holidays. Large firms also tend to have structured training programmes, so new employees know exactly what they should learn. In addition, because these companies have many departments, there are more opportunities to move to a different role or to be promoted.\n\nOn the other hand, small businesses have their own strengths. Since there is usually no strict hierarchy, employees can speak directly to the owner and their ideas are more likely to be heard. Workers also do a wide variety of tasks. For example, a person working in a small online shop might deal with customers, write advertisements and check the accounts in the same week. This helps them to develop a range of skills quickly. Some people also work closely with an entrepreneur and later start their own business.\n\nPersonally, I believe that a small business is a better choice for young people at the beginning of their careers. Although there is a greater risk that the company might fail, the practical experience gained there is extremely valuable, and it can help them to find a good position in a larger company later.\n\nIn conclusion, large companies provide security and clear career paths, whereas small businesses offer freedom and a wider range of experience. While both have benefits, I think that young workers can learn more in a small business."
+ },
+ "speaking": {
+  "p1": [
+   {
+    "topic": "work or studies",
+    "qs": [
+     "Do you work or are you a student?",
+     "What do you like most about your job or your studies?",
+     "Would you like to change anything about your daily work or study routine?"
+    ]
+   },
+   {
+    "topic": "shops in your area",
+    "qs": [
+     "Are there many small shops near your home?",
+     "Do you prefer shopping in small shops or large supermarkets? Why?",
+     "Has any shop in your area closed recently?"
+    ]
+   }
+  ],
+  "cue": {
+   "title": "Describe a small business that you know well.",
+   "points": [
+    "what the business is",
+    "where it is",
+    "who works there"
+   ],
+   "end": "and explain why you think it is successful or not successful.",
+   "followup": "Would you like to run a business like this one day?"
+  },
+  "p3": [
+   [
+    "Why do some people prefer to start their own business instead of working for a company?",
+    "They want to be their own boss, choose their working hours and keep the profits, even though the risk is higher."
+   ],
+   [
+    "What are the main difficulties that small businesses face?",
+    "Rent and staff costs are high, it is hard to compete with large chains on price, and one bad year can force them to close."
+   ],
+   [
+    "Should governments help small businesses? How?",
+    "Yes — small businesses create many local jobs, so lower taxes, cheap loans and free business advice can help them survive."
+   ],
+   [
+    "Do you think large companies will become even more powerful in the future?",
+    "Possibly, because online shopping favours big firms, but the internet also lets small businesses reach customers all over the world."
+   ]
+  ]
+ }
+}
