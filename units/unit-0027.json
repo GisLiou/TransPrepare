@@ -1,0 +1,496 @@
+{
+ "n": 27,
+ "date": "2026-12-27",
+ "week": 4,
+ "band": 5.5,
+ "theme": {
+  "en": "Work & Careers",
+  "zh": "工作與職涯"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 3
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "title": "Four Days Instead of Five?",
+ "zh": "一週上班四天：少做一天，效率更好？",
+ "words": [
+  [
+   "trial",
+   "試驗；試行",
+   "a test of something for a limited period to find out how well it works",
+   "a six-month trial",
+   "The company ran a trial of the four-day week before deciding to keep it.",
+   "test period"
+  ],
+  [
+   "absence",
+   "缺勤；不在",
+   "a time when someone is not at work or school when they should be",
+   "absence from work",
+   "Her absence from work was caused by a bad cold.",
+   "time off"
+  ],
+  [
+   "output",
+   "產量；產出",
+   "the amount of work or goods that a person, company or machine produces",
+   "increase output",
+   "The factory managed to increase output without hiring more staff.",
+   "production"
+  ],
+  [
+   "leisure",
+   "休閒；空閒",
+   "the time when you are not working and can relax or do things you enjoy",
+   "leisure time",
+   "With an extra day off, he had more leisure time for sport and hobbies.",
+   "free time"
+  ],
+  [
+   "maintain",
+   "維持；保持",
+   "to keep something at the same level or in the same condition",
+   "maintain the same level",
+   "Staff promised to maintain the same level of work in fewer hours.",
+   "keep up"
+  ],
+  [
+   "earnings",
+   "收入；工資",
+   "the money that you receive for the work you do",
+   "weekly earnings",
+   "Most students spend their earnings on rent and food.",
+   "income"
+  ],
+  [
+   "shift",
+   "（輪）班",
+   "a fixed period of work, especially in a place that is open all day or all night",
+   "work a night shift",
+   "Nurses often work a night shift once or twice a week.",
+   "work period"
+  ],
+  [
+   "manageable",
+   "可應付的；可處理的",
+   "not too large or difficult to deal with",
+   "a manageable workload",
+   "After the change, most staff said their workload felt more manageable.",
+   "easy to handle"
+  ]
+ ],
+ "pron": [
+  "leisure",
+  "manageable"
+ ],
+ "pronTips": {
+  "leisure": "英式唸 /ˈleʒə/，重音在第一音節 LEI-sure；lei 唸短音 /e/（像 let），s 是 /ʒ/（像 measure 的 s），不要唸成美式 /ˈliːʒər/",
+  "manageable": "重音在第一音節 MAN-age-able /ˈmænɪdʒəbl/；中間的 age 唸輕輕的 /ɪdʒ/，不要唸成 age /eɪdʒ/，結尾 -able 輕讀成 /əbl/"
+ },
+ "reading": {
+  "title": "Four Days Instead of Five?",
+  "paras": [
+   [
+    "A",
+    "For about a hundred years, the five-day working week has been the normal pattern for office workers in many countries: Monday to Friday at work, with the weekend for rest and leisure. In the last few years, however, a growing number of companies have started to ask a simple question. What would happen if staff worked only four days a week, for the same pay? Supporters say that people would be happier and healthier and would still get just as much done. Critics are less sure."
+   ],
+   [
+    "B",
+    "The idea is not completely new. In the early twentieth century, many factory workers worked six long days a week. When some large employers reduced this to five days, they found that their workers were less tired and made fewer mistakes, and output did not fall. Some writers at the time even predicted that, thanks to new machines, people would one day need to work only fifteen hours a week. That prediction did not come true. In most countries, the length of the full-time working week has changed very little for decades."
+   ],
+   [
+    "C",
+    "Interest in a shorter week returned in the 2010s and grew quickly after 2020, when the way many people worked changed suddenly. In 2022, one of the largest trials so far took place in the United Kingdom. Around sixty companies, from small restaurants to financial companies, gave their staff one extra day off a week for six months. Pay stayed the same, but in return, staff agreed to maintain the same level of output. The companies were not told how to do this. Instead, each one designed its own system. Some closed on Fridays, while others gave staff different days off so that the office stayed open five days a week."
+   ],
+   [
+    "D",
+    "At the end of the trial, the great majority of the companies decided to continue with the four-day week, and some made it permanent. Most said that their income had stayed about the same. Staff reported that they slept better, felt less stressed and found their workload more manageable. Absence because of illness fell by about two thirds, and the number of people leaving their jobs fell by more than half. For employers, this second result may be the most valuable, because finding and training new staff takes a lot of time and money."
+   ],
+   [
+    "E",
+    "So how can people do five days of work in four? Most companies found that their staff did not need to work faster. Instead, they wasted less time. Meetings were made shorter, or they were replaced with a short written update. Some offices introduced 'focus time', a period each morning when nobody was allowed to send messages or make phone calls. Staff also said that, because they valued their extra day off so much, they were more careful not to waste time during the working day."
+   ],
+   [
+    "F",
+    "However, the four-day week does not suit every job. It is much easier to introduce in an office than in a hospital, a care home or a shop, where staff often work in shifts and someone must always be present. In these workplaces, giving everyone an extra day off may mean employing more people, which increases costs. Some workers in the trials also found that their four days became longer and more tiring, as they tried to fit the same work into less time. A few companies stopped the trial early for this reason. Critics also point out that the companies which chose to take part were probably the ones most likely to succeed."
+   ],
+   [
+    "G",
+    "It is too early to say whether the four-day week will one day become as normal as the five-day week. Researchers say that longer studies are needed, especially in industries such as manufacturing and health care. What the trials have already shown, however, is that the number of hours people spend at work is not always the best measure of how much they achieve."
+   ]
+  ],
+  "glossary": [
+   [
+    "financial company",
+    "a business that deals with money, such as a bank or an insurance company"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "matchinfo",
+    "start": 1,
+    "instructions": "The reading passage has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
+    "items": [
+     {
+      "q": "an example of a prediction that turned out to be wrong",
+      "a": "B",
+      "why": "B 段：predicted that … people would one day need to work only fifteen hours a week. That prediction did not come true；turned out to be wrong ＝ did not come true。"
+     },
+     {
+      "q": "a reason why some employers might find a shorter week too expensive",
+      "a": "F",
+      "why": "F 段：giving everyone an extra day off may mean employing more people, which increases costs；too expensive ＝ increases costs。"
+     },
+     {
+      "q": "a description of how meetings were changed",
+      "a": "E",
+      "why": "E 段：Meetings were made shorter, or they were replaced with a short written update。"
+     },
+     {
+      "q": "the reason why one particular result was very useful for employers",
+      "a": "D",
+      "why": "D 段：For employers, this second result may be the most valuable, because finding and training new staff takes a lot of time and money；very useful ＝ most valuable。"
+     }
+    ]
+   },
+   {
+    "type": "tfng",
+    "start": 5,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "The companies in the 2022 trial came from a range of different industries.",
+      "a": "TRUE",
+      "why": "C 段：from small restaurants to financial companies，從餐廳到金融公司，表示產業各不相同；a range of different industries ＝ from … to …。"
+     },
+     {
+      "q": "The companies were given clear instructions on how to organise the shorter week.",
+      "a": "FALSE",
+      "why": "C 段：The companies were not told how to do this. Instead, each one designed its own system；題目說有明確指示，和原文相反。"
+     },
+     {
+      "q": "Most of the companies in the trial had fewer than fifty employees.",
+      "a": "NOT GIVEN",
+      "why": "C 段只說大約六十家公司、從小餐廳到大型金融公司，完全沒提到各公司的員工人數。small restaurants 是陷阱，不能推論出大多數公司都很小。"
+     },
+     {
+      "q": "Most companies found that their staff had to work faster to complete their work.",
+      "a": "FALSE",
+      "why": "E 段：Most companies found that their staff did not need to work faster. Instead, they wasted less time；題目說要做得更快，和原文相反。"
+     },
+     {
+      "q": "Staff who had 'focus time' were more satisfied with the four-day week than other staff.",
+      "a": "NOT GIVEN",
+      "why": "E 段只說 Some offices introduced 'focus time' 以及它的做法，沒有比較有 focus time 和沒有的員工誰比較滿意。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 10,
+    "title": "Difficulties with the four-day week",
+    "limit": "ONE WORD ONLY",
+    "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+    "items": [
+     {
+      "q": "Harder to introduce in hospitals and shops, where staff often work in ______",
+      "a": [
+       "shifts"
+      ],
+      "why": "F 段：a hospital, a care home or a shop, where staff often work in shifts；harder ＝ 和 much easier to introduce in an office 對照。"
+     },
+     {
+      "q": "Some workers found their four days became longer and more ______",
+      "a": [
+       "tiring"
+      ],
+      "why": "F 段：their four days became longer and more tiring, as they tried to fit the same work into less time。"
+     },
+     {
+      "q": "Companies that joined the trials were probably the most likely to ______",
+      "a": [
+       "succeed"
+      ],
+      "why": "F 段：the companies which chose to take part were probably the ones most likely to succeed；joined ＝ chose to take part。"
+     },
+     {
+      "q": "Researchers want ______ studies, especially in manufacturing and health care",
+      "a": [
+       "longer"
+      ],
+      "why": "G 段：Researchers say that longer studies are needed, especially in industries such as manufacturing and health care。"
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "part": 3,
+  "title": "A student survey on part-time jobs",
+  "zh": "學生研究：大學生打工調查",
+  "intro": "You will hear two business students, Daniel and Mei, discussing the results of their survey on students who have part-time jobs.",
+  "roles": [
+   "Daniel",
+   "Mei"
+  ],
+  "script": [
+   [
+    0,
+    "Hi, Mei. Thanks for coming in early. Shall we go through the results of our survey before we see Dr Harris on Friday?"
+   ],
+   [
+    1,
+    "Sure. I've brought the printouts. It's funny, when we started, I thought this topic might be a bit boring."
+   ],
+   [
+    0,
+    "So why did you pick it, then? I always assumed it was because you work in that bookshop at weekends."
+   ],
+   [
+    1,
+    "Everyone thinks that, but no. And it wasn't one of the topics on Dr Harris's list, either. No, it was because of our seminar group. Last term, about a third of the chairs were empty every Monday morning, and when I asked people why, nearly all of them said they'd been working the night before. I wanted to find out how common that was."
+   ],
+   [
+    0,
+    "Right. Well, we certainly found out. We got a hundred and twenty replies to the questionnaire, which was far more than we expected."
+   ],
+   [
+    1,
+    "And people said it only took about five minutes to fill in, which is good. The one thing I'd change is question four."
+   ],
+   [
+    0,
+    "The one about hours?"
+   ],
+   [
+    1,
+    "Yes. We asked how many hours a week they worked, but some people included the time it took them to travel to work and some didn't. So the question wasn't clear, and I'm not sure we can really compare the answers."
+   ],
+   [
+    0,
+    "That's true. We should mention that in the presentation. So, what about the results? Sixty per cent of students have a job, which is almost exactly the national figure, so no surprise there. And the average was twelve hours a week, which is about what I'd guessed."
+   ],
+   [
+    1,
+    "Me too. What did you think of the reasons they gave?"
+   ],
+   [
+    0,
+    "That was the part I didn't expect at all. I was sure most people would say they worked to pay the rent. But the top answer was to get experience to put on their CV. Money only came second."
+   ],
+   [
+    1,
+    "I wasn't surprised by that, actually. Employers keep saying that graduates need work experience."
+   ],
+   [
+    0,
+    "Hmm, well, it surprised me. Now, the students who work more than fifteen hours a week. I think it's clear that their marks are lower."
+   ],
+   [
+    1,
+    "But we can't say that, Daniel. We didn't ask anyone about their marks."
+   ],
+   [
+    0,
+    "Oh, that's true. OK, but we did ask about attendance, and they missed far more lectures and seminars than everyone else."
+   ],
+   [
+    1,
+    "Yes, about twice as many. We can definitely say that. I also thought they'd have more money for leisure, for going out and so on, but most of them said their earnings went straight on rent and food."
+   ],
+   [
+    0,
+    "So they're not working for fun. Then there's Dr Harris's email. I thought she wanted us to compare our university with other universities."
+   ],
+   [
+    1,
+    "She mentioned that, but she said it isn't essential. What she really wants is a few suggestions about what our university could do to help students who work."
+   ],
+   [
+    0,
+    "Should we interview some local employers as well?"
+   ],
+   [
+    1,
+    "There isn't time, and she didn't ask for that. Let's just focus on the suggestions. But first, let's look at the comments about different jobs. The most common job in the survey was working in a café."
+   ],
+   [
+    0,
+    "Yes. And the pay isn't bad, actually. Most cafés pay a bit more than the minimum now. The complaint was about the hours. Lots of people said the manager tells them on Friday what hours they'll work the next week, and it's different every time."
+   ],
+   [
+    1,
+    "Which makes it really hard to plan your studying. Then there's private tutoring, teaching school children."
+   ],
+   [
+    0,
+    "The students who did that were very happy with it. Some of them charge twenty-five pounds an hour, so they only need to work a few hours a week."
+   ],
+   [
+    1,
+    "Next, jobs in the university library. Loads of students said they'd love one of those."
+   ],
+   [
+    0,
+    "Of course, because you don't have to travel anywhere. But the library only takes on about twelve students a year, and hundreds apply, so most people never get one."
+   ],
+   [
+    1,
+    "Then delivering food on a bike."
+   ],
+   [
+    0,
+    "The pay's about average, so that's not why people do it. They said the best thing is that you just switch on the app when you've got a free hour or two between lectures, and switch it off again when you need to study."
+   ],
+   [
+    1,
+    "And finally, night shifts in supermarkets, filling the shelves."
+   ],
+   [
+    0,
+    "I thought the money would be higher at night, but apparently it's the same as day work in most places. And the students who did them said they could hardly keep their eyes open in morning lectures. Several said they'd given up the job because they couldn't manage both."
+   ],
+   [
+    1,
+    "That fits with our attendance results. OK, shall we meet tomorrow afternoon and write the suggestions?"
+   ],
+   [
+    0,
+    "Good idea. Two o'clock in the library café?"
+   ],
+   [
+    1,
+    "Perfect. See you then."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "mcq",
+    "start": 1,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "Why did Mei choose the topic of part-time jobs?",
+      "opts": [
+       "She has a part-time job herself.",
+       "It was on a list of topics from their tutor.",
+       "She noticed something in her seminar group."
+      ],
+      "a": "She noticed something in her seminar group.",
+      "why": "Daniel 以為是因為她在書店打工（陷阱），Mei 說 Everyone thinks that, but no；也不在老師的清單上。真正原因是研討課週一早上常有三分之一的座位空著。"
+     },
+     {
+      "q": "What problem did the students have with their questionnaire?",
+      "opts": [
+       "Not enough students replied.",
+       "One of the questions was unclear.",
+       "It took too long to complete."
+      ],
+      "a": "One of the questions was unclear.",
+      "why": "回覆 120 份，比預期多；只要五分鐘就填完。問題是第四題的工時有人算通勤時間、有人沒算：the question wasn't clear。"
+     },
+     {
+      "q": "What surprised Daniel about the results?",
+      "opts": [
+       "the main reason students gave for working",
+       "the number of students who have a job",
+       "the average number of hours students work"
+      ],
+      "a": "the main reason students gave for working",
+      "why": "六成有工作 no surprise there，平均 12 小時 about what I'd guessed；他以為大家是為了付房租，結果第一名是累積履歷經驗：That was the part I didn't expect at all。"
+     },
+     {
+      "q": "What do the students agree about students who work more than fifteen hours a week?",
+      "opts": [
+       "Their marks are lower.",
+       "They miss more classes.",
+       "They have more money for leisure."
+      ],
+      "a": "They miss more classes.",
+      "why": "Daniel 說成績較低，Mei 糾正沒有問過成績；缺課大約是兩倍 We can definitely say that。賺的錢都花在房租和食物，所以不是更多休閒的錢。"
+     },
+     {
+      "q": "What does Dr Harris want the students to include in their presentation?",
+      "opts": [
+       "a comparison with other universities",
+       "interviews with local employers",
+       "suggestions for their own university"
+      ],
+      "a": "suggestions for their own university",
+      "why": "比較其他大學 isn't essential；訪問雇主 she didn't ask for that；What she really wants is a few suggestions about what our university could do。"
+     }
+    ]
+   },
+   {
+    "type": "matching",
+    "start": 6,
+    "instructions": "What do the students say about each of the following jobs? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 6–10.",
+    "options": [
+     [
+      "A",
+      "It is well paid."
+     ],
+     [
+      "B",
+      "It gives useful experience for a future career."
+     ],
+     [
+      "C",
+      "It is too tiring to combine with study."
+     ],
+     [
+      "D",
+      "It fits easily around classes."
+     ],
+     [
+      "E",
+      "There are very few of these jobs available."
+     ],
+     [
+      "F",
+      "The hours change too often."
+     ],
+     [
+      "G",
+      "It is badly paid."
+     ]
+    ],
+    "items": [
+     {
+      "q": "working in a café",
+      "a": "F",
+      "why": "the pay isn't bad（排除 G）；經理每週五才排下週班，而且 it's different every time。"
+     },
+     {
+      "q": "private tutoring",
+      "a": "A",
+      "why": "Some of them charge twenty-five pounds an hour ＝ 薪水高。"
+     },
+     {
+      "q": "working in the university library",
+      "a": "E",
+      "why": "只錄取約 12 人、數百人申請，most people never get one。"
+     },
+     {
+      "q": "delivering food",
+      "a": "D",
+      "why": "薪水 about average（不是 A 也不是 G）；空堂打開 App 就能接單 ＝ 好配合上課時間。"
+     },
+     {
+      "q": "night shifts in a supermarket",
+      "a": "C",
+      "why": "Daniel 以為夜班錢比較多（A 是陷阱），其實和白天一樣；學生早上上課張不開眼，couldn't manage both。"
+     }
+    ]
+   }
+  ]
+ }
+}
