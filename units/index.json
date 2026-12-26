@@ -683,5 +683,31 @@
     "id": "r"
    }
   ]
+ },
+ {
+  "n": 28,
+  "date": "2026-12-28",
+  "week": 4,
+  "theme": {
+   "en": "Work & Careers",
+   "zh": "工作與職涯"
+  },
+  "title": "Behind the Interview Door",
+  "zh": "面試桌的另一邊：雇主怎麼挑人",
+  "band": 5.5,
+  "file": "unit-0028.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 4
+   },
+   {
+    "id": "w",
+    "part": 1
+   }
+  ]
  }
 ]

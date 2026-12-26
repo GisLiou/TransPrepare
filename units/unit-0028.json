@@ -1,0 +1,316 @@
+{
+ "n": 28,
+ "date": "2026-12-28",
+ "week": 4,
+ "band": 5.5,
+ "theme": {
+  "en": "Work & Careers",
+  "zh": "工作與職涯"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 4
+  },
+  {
+   "id": "w",
+   "part": 1
+  }
+ ],
+ "title": "Behind the Interview Door",
+ "zh": "面試桌的另一邊：雇主怎麼挑人",
+ "words": [
+  [
+   "candidate",
+   "應徵者；候選人",
+   "a person who is applying for a job or taking part in a selection process",
+   "a strong candidate",
+   "She was the strongest candidate for the job.",
+   "applicant"
+  ],
+  [
+   "impression",
+   "印象",
+   "the opinion or feeling you have about someone or something, especially at first",
+   "make a good impression",
+   "He made a good impression by arriving early and smiling.",
+   "first opinion"
+  ],
+  [
+   "rehearse",
+   "預先練習；排練",
+   "to practise something, such as a speech or answers, before you do it for real",
+   "rehearse your answers",
+   "She rehearsed her answers with a friend the night before the interview.",
+   "practise"
+  ],
+  [
+   "reference",
+   "推薦函；工作推薦",
+   "a statement from a former employer or teacher about your character and abilities",
+   "a reference from a former employer",
+   "The company asked for a reference from her last manager.",
+   "recommendation"
+  ],
+  [
+   "panel",
+   "小組；評審團",
+   "a group of people who are chosen to discuss something or make a decision",
+   "an interview panel",
+   "The interview panel included three managers from different departments.",
+   "committee"
+  ],
+  [
+   "bias",
+   "偏見；不公平的偏好",
+   "a tendency to prefer one person or thing to another in an unfair way",
+   "reduce bias",
+   "Asking everyone the same questions helps to reduce bias.",
+   "unfairness"
+  ],
+  [
+   "outcome",
+   "結果",
+   "the final result of an activity or process",
+   "the outcome of the interview",
+   "Candidates should be told the outcome of the interview within a week.",
+   "result"
+  ],
+  [
+   "appearance",
+   "外表；外貌",
+   "the way that someone or something looks",
+   "pay attention to your appearance",
+   "Many candidates pay more attention to their appearance than to their answers.",
+   "looks"
+  ]
+ ],
+ "pron": [
+  "rehearse",
+  "bias"
+ ],
+ "pronTips": {
+  "rehearse": "重音在第二音節：re-HEARSE /rɪˈhɜːs/，hearse 唸 /hɜːs/（像 nurse 的母音），不要唸成 hear-se",
+  "bias": "兩個音節：BI-as /ˈbaɪəs/，前面唸 /baɪ/（像 buy），後面輕輕帶過，不要唸成 /ˈbiːəs/"
+ },
+ "listening": {
+  "part": 4,
+  "title": "A lecture on how employers choose new staff",
+  "zh": "講座：雇主如何透過面試挑選員工",
+  "intro": "You will hear part of a lecture for business studies students about job interviews and how employers choose new staff.",
+  "roles": [
+   "Lecturer"
+  ],
+  "script": [
+   [
+    0,
+    "Good afternoon, everyone. In today's lecture for this business studies course, we're going to look at job interviews, but not from the usual point of view. Instead of asking how to get the job, we'll ask how employers choose the right candidate, and what research tells us about whether interviews actually work. I'll start with first impressions, then compare two types of interview, and finally I'll talk about a newer method and a few common mistakes."
+   ],
+   [
+    0,
+    "Let's begin with first impressions. You may have read that interviewers make up their minds in the first thirty seconds. That's a popular idea, and you'll find it in many self-help books. However, when researchers actually timed real interviews, they found something different. On average, interviewers formed a clear opinion of a candidate within about four minutes. So it's quick, but not quite as quick as people think. And that first impression often had a strong effect on the final outcome of the interview."
+   ],
+   [
+    0,
+    "So what creates that impression? Most candidates worry a great deal about their appearance, and of course it's sensible to look neat and tidy. But in several studies, appearance turned out to matter less than people expected. Even the handshake, which many books talk about, had only a small effect. The factor that made the biggest difference was the candidate's voice. Interviewers responded well to people who spoke clearly, at a steady speed, and with some warmth."
+   ],
+   [
+    0,
+    "Now, let's compare two types of interview. The traditional kind is called an unstructured interview. It's rather like a friendly chat. The interviewer asks whatever questions come to mind, and different candidates may get completely different questions. Many managers like this style because it feels natural. The problem is bias. Without meaning to, interviewers tend to prefer candidates who remind them of themselves. For example, if a candidate shares their hobbies, the interviewer may like them more, even though this has nothing to do with the job."
+   ],
+   [
+    0,
+    "The alternative is a structured interview. Here, every candidate is asked the same questions, in the same order, and each answer is given a score. Some companies use a scale from one to ten, but most researchers recommend a scale from one to five, because it's simpler and interviewers use it more consistently. Another way to reduce bias is to use a panel. Instead of one person making the decision, three or four people interview the candidate together and compare their scores afterwards."
+   ],
+   [
+    0,
+    "Does all this make a difference? Yes, quite a big one. When researchers checked how well new employees later performed in their jobs, they found that structured interviews predicted job performance about twice as well as unstructured ones. That's why many large organisations now use them, even though some managers find them a little boring."
+   ],
+   [
+    0,
+    "What does this mean for candidates? If you know the interview will be structured, preparation becomes even more important. Reading about the company is useful, of course, but it isn't enough. The best preparation is to rehearse your answers with a friend. Some people practise alone in front of a mirror, but a friend can ask unexpected follow-up questions, which is much closer to the real thing."
+   ],
+   [
+    0,
+    "Let's move on to the newer method. More and more companies now hold the first interview by video. You might think the main reason is to save money on travel, and that is one advantage. But when companies were asked, most said the main benefit was speed: they could see far more candidates in a much shorter time, and then invite only the strongest few to a face-to-face interview."
+   ],
+   [
+    0,
+    "I'd also like to mention one question that almost every interviewer seems to ask: 'What is your greatest weakness?' Personally, I don't think it's a useful question. Candidates know it's coming, so they prepare a safe answer in advance, such as 'I work too hard.' As a result, the interviewer learns very little about the real person."
+   ],
+   [
+    0,
+    "Finally, a word about references. Many students imagine that a former employer will write a long, detailed letter about them, and that this letter could decide whether they get the job. In practice, this is rare. These days, many employers will only confirm basic facts, such as your job title and the dates when you worked there. So although you should still choose your referees carefully, don't expect a reference to make up for a weak interview. Next week, we'll look at what happens after the job offer, when new staff join an organisation."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "complete",
+    "start": 1,
+    "limit": "ONE WORD AND/OR A NUMBER",
+    "title": "How employers choose candidates",
+    "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "items": [
+     {
+      "q": "First impressions: interviewers form a clear opinion within about ______ minutes",
+      "a": [
+       "four",
+       "4"
+      ],
+      "why": "陷阱：thirty seconds 是自我成長書的說法；However 之後研究實際計時的結果是 within about four minutes。"
+     },
+     {
+      "q": "Biggest factor in first impressions: the candidate's ______",
+      "a": [
+       "voice"
+      ],
+      "why": "The factor that made the biggest difference was the candidate's voice。appearance、handshake 都被說影響較小，是干擾。"
+     },
+     {
+      "q": "Unstructured interviews: interviewers may prefer candidates who share their ______",
+      "a": [
+       "hobbies"
+      ],
+      "why": "if a candidate shares their hobbies, the interviewer may like them more（remind them of themselves＝和自己相似）"
+     },
+     {
+      "q": "Structured interviews: recommended scoring scale from 1 to ______",
+      "a": [
+       "five",
+       "5"
+      ],
+      "why": "陷阱：one to ten 是部分公司的做法；most researchers recommend a scale from one to five。"
+     },
+     {
+      "q": "Bias can also be reduced by using a ______ of three or four interviewers",
+      "a": [
+       "panel"
+      ],
+      "why": "Another way to reduce bias is to use a panel … three or four people interview the candidate together"
+     },
+     {
+      "q": "Structured interviews predict job performance about ______ as well as unstructured ones",
+      "a": [
+       "twice"
+      ],
+      "why": "structured interviews predicted job performance about twice as well as unstructured ones"
+     },
+     {
+      "q": "Advice for candidates: rehearse answers with a ______",
+      "a": [
+       "friend"
+      ],
+      "why": "The best preparation is to rehearse your answers with a friend。對著鏡子（mirror）練習是被比較下去的做法。"
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "start": 8,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "According to the lecturer, what do most companies say is the main benefit of video interviews?",
+      "opts": [
+       "They reduce travel costs.",
+       "They allow companies to see more candidates quickly.",
+       "They test candidates' computer skills."
+      ],
+      "a": "They allow companies to see more candidates quickly.",
+      "why": "陷阱：save money on travel 只是 one advantage；most said the main benefit was speed: they could see far more candidates in a much shorter time。"
+     },
+     {
+      "q": "What is the lecturer's opinion of the question 'What is your greatest weakness?'",
+      "opts": [
+       "It tells the interviewer little because answers are prepared.",
+       "It shows how honest a candidate is.",
+       "It should be asked at the start of the interview."
+      ],
+      "a": "It tells the interviewer little because answers are prepared.",
+      "why": "I don't think it's a useful question … they prepare a safe answer in advance … the interviewer learns very little（learns very little＝tells little）"
+     },
+     {
+      "q": "What does the lecturer say about references?",
+      "opts": [
+       "They often decide who gets the job.",
+       "Most employers no longer ask for them.",
+       "Many employers now give only basic information."
+      ],
+      "a": "Many employers now give only basic information.",
+      "why": "many employers will only confirm basic facts, such as your job title and the dates。「決定錄取」是學生的想像（In practice, this is rare）；講者仍建議慎選推薦人，所以「不再要求」錯。"
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task": 1,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子合併",
+    "prompt": "Combine the two sentences using <b>whereas</b>.",
+    "quote": "Workers aged 18–29 mostly used online job websites. Workers aged 50 and over mostly found jobs through friends and family.",
+    "must": [
+     "\\bwhereas\\b"
+    ],
+    "model": "Workers aged 18–29 mostly used online job websites, whereas those aged 50 and over mostly found jobs through friends and family.",
+    "tip": "whereas 連接兩個互相對比的子句，前面通常加逗號；第二個主詞可用 those 代替重複的 workers。"
+   },
+   {
+    "kind": "Rewrite · 倍數比較",
+    "prompt": "Rewrite the sentences using <b>twice as high as</b>.",
+    "quote": "34% of workers aged 30–49 found their job on online job websites. The figure for workers aged 50 and over was 17%.",
+    "must": [
+     "twice as high as"
+    ],
+    "model": "The figure for workers aged 30–49 (34%) was twice as high as that for workers aged 50 and over (17%).",
+    "tip": "比較百分比或數字時用 twice / three times as high as；後面用 that for 代替重複的 the figure。"
+   }
+  ],
+  "prompt": "The chart below shows the main method that employees in three age groups in one country used to find their current job in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "kind": "bar",
+   "title": "Main method used to find current job, by age group, 2025",
+   "unit": "%",
+   "labels": [
+    "Online job websites",
+    "Friends and family",
+    "Recruitment agencies",
+    "Company websites"
+   ],
+   "series": [
+    {
+     "name": "18–29",
+     "values": [
+      46,
+      28,
+      9,
+      12
+     ]
+    },
+    {
+     "name": "30–49",
+     "values": [
+      34,
+      25,
+      18,
+      15
+     ]
+    },
+    {
+     "name": "50 and over",
+     "values": [
+      17,
+      38,
+      24,
+      8
+     ]
+    }
+   ]
+  },
+  "model": "The chart shows the main method that employees in three age groups in one country used to find their current job in 2025.\n\nOverall, younger workers relied most on online job websites, while the oldest group most often found work through friends and family. The use of recruitment agencies increased with age, and company websites were the least common method for two of the three groups.\n\nOnline job websites were the most popular method among workers aged 18–29, at 46%. This figure fell to 34% for those aged 30–49 and to only 17% for those aged 50 and over. Friends and family were the second most common method for the two younger groups, at 28% and 25%, but they were the top method for the oldest group, at 38%.\n\nRecruitment agencies showed the opposite pattern to online websites. Only 9% of the youngest workers used them, compared with 18% of those aged 30–49 and 24% of those aged 50 and over. Company websites were used by between 8% and 15% of workers in each group, with the highest figure among those aged 30–49."
+ }
+}
