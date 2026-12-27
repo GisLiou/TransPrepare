@@ -1,0 +1,176 @@
+{
+ "n": 29,
+ "date": "2026-12-29",
+ "week": 4,
+ "band": 5.5,
+ "theme": {
+  "en": "Work & Careers",
+  "zh": "工作與職涯"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "w",
+   "part": 2
+  },
+  {
+   "id": "s"
+  }
+ ],
+ "title": "Earning While Learning: Part-Time Jobs for Students",
+ "zh": "邊讀書邊打工：學生兼職利大於弊？",
+ "words": [
+  [
+   "income",
+   "收入",
+   "money that a person receives regularly from work",
+   "a steady income",
+   "A part-time job gives many students a small but regular income.",
+   "earnings from work"
+  ],
+  [
+   "wage",
+   "工資；時薪",
+   "the amount of money a worker is paid, usually for each hour or week",
+   "an hourly wage",
+   "The café pays students an hourly wage that is a little above the minimum.",
+   "pay"
+  ],
+  [
+   "juggle",
+   "同時兼顧（多件事）",
+   "to try to deal with several activities or responsibilities at the same time",
+   "juggle work and study",
+   "It is not easy to juggle a part-time job and a full timetable of lectures.",
+   "balance"
+  ],
+  [
+   "debt",
+   "債務；欠款",
+   "money that you owe to a person, bank or organisation",
+   "get into debt",
+   "Some students work at weekends so that they do not get into debt.",
+   "money owed"
+  ],
+  [
+   "commitment",
+   "投入；（時間上的）承諾、負擔",
+   "something that takes up your time because you have promised to do it",
+   "a time commitment",
+   "Working twenty hours a week is a big time commitment for a full-time student.",
+   "obligation"
+  ],
+  [
+   "discipline",
+   "自律；紀律",
+   "the ability to control yourself and do what you should do, even when it is difficult",
+   "self-discipline",
+   "Students with good self-discipline plan their study time around their shifts.",
+   "self-control"
+  ],
+  [
+   "sacrifice",
+   "犧牲；放棄",
+   "to give up something that is important or enjoyable in order to get something else",
+   "sacrifice free time",
+   "Many working students have to sacrifice their free time at weekends.",
+   "give up"
+  ],
+  [
+   "employability",
+   "就業能力；受雇條件",
+   "the skills and qualities that make a person likely to get and keep a job",
+   "improve employability",
+   "Universities say that work experience can improve a graduate's employability.",
+   "job prospects"
+  ]
+ ],
+ "pron": [
+  "debt",
+  "employability"
+ ],
+ "pronTips": {
+  "debt": "b 不發音，唸 /det/，和 bet、get 押韻；不要唸成「deb-t」",
+  "employability": "六個音節：em-ploy-a-BIL-i-ty /ɪmˌplɔɪəˈbɪləti/，重音在 bil，不在 ploy"
+ },
+ "writing": {
+  "task": 2,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>Although</b> at the beginning.",
+    "quote": "Part-time jobs give students useful experience. They can also take time away from studying.",
+    "must": [
+     "^although",
+     "experience",
+     "time"
+    ],
+    "model": "Although part-time jobs give students useful experience, they can also take time away from studying.",
+    "tip": "Although 開頭的讓步句，一句話就把優點和缺點放在一起，很適合 advantages and disadvantages 題型的開頭或結論。注意 Although 和 but 不能同時用。"
+   },
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>outweigh</b>.",
+    "quote": "The benefits of working part-time are greater than the problems.",
+    "must": [
+     "outweigh",
+     "benefits|advantages"
+    ],
+    "model": "The benefits of working part-time outweigh the problems it causes.",
+    "tip": "A outweigh B＝A 比 B 更重要、更多。題目問 Do the advantages outweigh the disadvantages? 時，在開頭和結論直接用 outweigh 回答，立場會很清楚。"
+   }
+  ],
+  "prompt": "Nowadays, many university students have part-time jobs while they are studying. Do the advantages of this outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "model": "It is now common for university students to work in cafés, shops or offices while they are still studying. Although this can cause some problems, I believe that the advantages of having a part-time job outweigh the disadvantages, as long as the student does not work too many hours.\n\nThe main disadvantage is that a job takes time away from studying. A student who works twenty hours a week has a large time commitment, and it can be difficult to juggle work, lectures and assignments. As a result, some students feel tired in class, miss deadlines or get lower grades. In addition, they often have to sacrifice their free time, so they have fewer chances to join university clubs or rest at weekends.\n\nHowever, the benefits are more important. Firstly, a part-time job gives students an income. Even a small hourly wage can help to pay for rent, food and books, which means that students are less likely to get into debt. Secondly, working teaches skills that are not learned in the classroom. For example, a student who works in a busy restaurant learns how to deal with difficult customers and work as part of a team. Employers value this kind of experience, so a part-time job can improve a graduate's employability. Finally, students who work have to plan their time carefully, and this helps them to develop self-discipline, which is useful in their studies as well.\n\nIn conclusion, part-time jobs can make student life busier and more tiring. Nevertheless, I think the money, practical skills and self-discipline that students gain are more valuable, provided that they limit their working hours to a reasonable level, such as ten to fifteen hours a week."
+ },
+ "speaking": {
+  "p1": [
+   {
+    "topic": "jobs and part-time work",
+    "qs": [
+     "Have you ever had a part-time job?",
+     "What kind of part-time jobs are popular with young people in your country?",
+     "Would you like to have a part-time job in the future? Why or why not?"
+    ]
+   },
+   {
+    "topic": "weekends",
+    "qs": [
+     "What do you usually do at weekends?",
+     "Do you prefer to stay at home or go out at weekends?",
+     "Are your weekends different now from when you were a child?"
+    ]
+   }
+  ],
+  "cue": {
+   "title": "Describe a job you did, or would like to do, while you were a student.",
+   "points": [
+    "what the job is or was",
+    "where you did it, or would do it",
+    "what you did, or would do, in this job"
+   ],
+   "end": "and explain how you feel about this job.",
+   "followup": "Do you think this job would be suitable for most students?"
+  },
+  "p3": [
+   [
+    "Why do many students choose to work while they are studying?",
+    "Mainly to earn money for living costs and avoid debt, but some also want work experience to put on their CV."
+   ],
+   [
+    "Should parents pay for everything while their children are at university?",
+    "Not necessarily — some financial support helps, but earning their own money teaches young people independence and the value of money."
+   ],
+   [
+    "What skills can young people learn from a part-time job that they cannot learn at school?",
+    "Practical skills such as dealing with customers, working in a team, being on time and solving problems quickly."
+   ],
+   [
+    "Do you think employers will care more about work experience or qualifications in the future?",
+    "Probably both, but as more people have degrees, experience may become the thing that makes one applicant stand out."
+   ]
+  ]
+ }
+}
