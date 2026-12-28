@@ -734,5 +734,30 @@
     "id": "s"
    }
   ]
+ },
+ {
+  "n": 30,
+  "date": "2026-12-30",
+  "week": 5,
+  "theme": {
+   "en": "Environment",
+   "zh": "環境保護"
+  },
+  "title": "Greener Streets, Less Waste",
+  "zh": "綠化街道與減少垃圾",
+  "band": 5.5,
+  "file": "unit-0030.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "l",
+    "part": 1
+   },
+   {
+    "id": "r"
+   }
+  ]
  }
 ]

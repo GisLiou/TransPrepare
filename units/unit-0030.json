@@ -1,0 +1,503 @@
+{
+ "n": 30,
+ "date": "2026-12-30",
+ "week": 5,
+ "band": 5.5,
+ "theme": {
+  "en": "Environment",
+  "zh": "環境保護"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 1
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "title": "Greener Streets, Less Waste",
+ "zh": "綠化街道與減少垃圾",
+ "words": [
+  [
+   "pollution",
+   "污染",
+   "harmful substances in the air, water or soil",
+   "air pollution",
+   "Traffic is the main cause of air pollution in the city.",
+   "contamination"
+  ],
+  [
+   "emission",
+   "排放；排放物",
+   "a gas or other substance that is sent out into the air",
+   "carbon emissions",
+   "The factory has cut its carbon emissions by half.",
+   "discharge"
+  ],
+  [
+   "absorb",
+   "吸收",
+   "to take in a liquid, gas or other substance",
+   "absorb carbon dioxide",
+   "Plants absorb water through their roots.",
+   "take in"
+  ],
+  [
+   "shade",
+   "陰涼處；遮蔭",
+   "an area that is darker and cooler because the light of the sun is blocked",
+   "in the shade",
+   "We sat in the shade of a large tree.",
+   "shelter from the sun"
+  ],
+  [
+   "habitat",
+   "棲息地",
+   "the natural place where an animal or plant lives",
+   "natural habitat",
+   "The river is an important habitat for many birds.",
+   "home"
+  ],
+  [
+   "landfill",
+   "垃圾掩埋場",
+   "a place where rubbish is buried under the ground",
+   "go to landfill",
+   "Most of our rubbish still goes to landfill.",
+   "rubbish dump"
+  ],
+  [
+   "compost",
+   "堆肥",
+   "a mixture of decayed plants and food waste that is added to soil to help plants grow",
+   "make compost",
+   "She uses compost from her garden to grow vegetables.",
+   "natural fertiliser"
+  ],
+  [
+   "conserve",
+   "節約；保存",
+   "to use something carefully so that it is not wasted",
+   "conserve water",
+   "We should conserve water during dry summers.",
+   "save"
+  ]
+ ],
+ "pron": [
+  "habitat",
+  "emission"
+ ],
+ "pronTips": {
+  "habitat": "重音在第一音節：HAB-i-tat /ˈhæbɪtæt/，三個音節，第一個 a 是嘴巴張大的 /æ/，中間 i 輕讀成 /ɪ/，不要唸成 ha-BI-tat",
+  "emission": "重音在第二音節：e-MI-ssion /iˈmɪʃn/，開頭 e 輕讀 /i/，-ssion 唸 /ʃn/（像「遜」很輕），不要唸成 E-mi-ssion"
+ },
+ "listening": {
+  "part": 1,
+  "title": "Ordering a compost bin from the council",
+  "zh": "打電話向市政府訂購堆肥桶",
+  "intro": "You will hear a woman phoning her local council to order a compost bin.",
+  "roles": [
+   "Council officer",
+   "Resident"
+  ],
+  "script": [
+   [
+    0,
+    "Good morning, Riverside Council recycling team. This is Daniel. How can I help you?"
+   ],
+   [
+    1,
+    "Hello. I saw a leaflet about cheap compost bins for residents, and I'd like to order one, please."
+   ],
+   [
+    0,
+    "Of course. The scheme's very popular at the moment. Can I take your name first?"
+   ],
+   [
+    1,
+    "Yes, it's Helen Fairbrook."
+   ],
+   [
+    0,
+    "Could you spell your surname for me?"
+   ],
+   [
+    1,
+    "Sure. F, A, I, R, B, R, O, O, K."
+   ],
+   [
+    0,
+    "Thank you. And what's your address?"
+   ],
+   [
+    1,
+    "It's forty-six Larch Road."
+   ],
+   [
+    0,
+    "Larch Road. Is that L, A, R, C, H?"
+   ],
+   [
+    1,
+    "That's right."
+   ],
+   [
+    0,
+    "Lovely. Now, we have two sizes of bin. There's a small one, which holds two hundred and twenty litres, and a large one, which holds three hundred and thirty litres."
+   ],
+   [
+    1,
+    "I was going to ask for the small one. But actually, we've got quite a big garden, and there are a lot of leaves in the autumn. Maybe I should get the large one."
+   ],
+   [
+    0,
+    "Most people with a big garden choose the large one, yes."
+   ],
+   [
+    1,
+    "OK, the three hundred and thirty litre bin, then. How much is it?"
+   ],
+   [
+    0,
+    "In the shops, a bin that size costs about thirty-five pounds. But because you live in the borough, you only pay eighteen pounds. The council pays the rest."
+   ],
+   [
+    1,
+    "Eighteen pounds. That's very reasonable. And when could you deliver it?"
+   ],
+   [
+    0,
+    "Our van is in your area next Tuesday."
+   ],
+   [
+    1,
+    "Oh, I'm at work all day on Tuesday. Is there another day?"
+   ],
+   [
+    0,
+    "Let me check. Yes, we can also do Friday morning."
+   ],
+   [
+    1,
+    "Friday is perfect. I work from home on Fridays."
+   ],
+   [
+    0,
+    "Great. If you're busy, the driver can just leave the bin outside. Where would you like it? Most people say by the front door."
+   ],
+   [
+    1,
+    "Hmm, I'd prefer it next to the garage, if that's OK. It's at the side of the house, and it's closer to the garden."
+   ],
+   [
+    0,
+    "No problem. I'll write next to the garage. And with every bin, you also get a small bucket for the kitchen, free of charge. It has a lid, so it doesn't smell, and you can keep your food waste in it until you take it outside."
+   ],
+   [
+    1,
+    "That sounds useful. So what can I put in the bin? Is it just garden waste?"
+   ],
+   [
+    0,
+    "Garden waste, like grass cuttings and leaves, and most kitchen waste too, such as fruit peel, vegetables, teabags and eggshells."
+   ],
+   [
+    1,
+    "What about leftovers from dinner?"
+   ],
+   [
+    0,
+    "Well, not cooked meat or fish, please. They attract rats, and they don't break down well. Everything else from the vegetable drawer is fine."
+   ],
+   [
+    1,
+    "OK. And how long does it take before I can use the compost in the garden?"
+   ],
+   [
+    0,
+    "People often expect it to be ready in a few weeks, but it takes longer than that. In a hot summer it can be quicker, but usually it takes between nine months and a year."
+   ],
+   [
+    1,
+    "Oh, I see. I'll need to be patient, then."
+   ],
+   [
+    0,
+    "You will. But it's worth it. About a third of what's in an average household bin could be composted instead of going to landfill, so you'll be throwing away a lot less."
+   ],
+   [
+    1,
+    "That's a good reason to do it. Is there any help for beginners? I've never made compost before."
+   ],
+   [
+    0,
+    "Yes. We used to send a garden expert to people's homes, but we stopped doing that last year because there wasn't enough money. Instead, we run a free workshop at the central library on the first Saturday of every month. It lasts about an hour and covers all the basics."
+   ],
+   [
+    1,
+    "I'll try to go to the next one. Do I need to book?"
+   ],
+   [
+    0,
+    "No, just turn up. So, that's one large bin, eighteen pounds, delivered on Friday morning. You can pay the driver by card when the bin arrives."
+   ],
+   [
+    1,
+    "Perfect. Thank you very much for your help."
+   ],
+   [
+    0,
+    "You're welcome, Mrs Fairbrook. Enjoy your composting. Goodbye."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "complete",
+    "start": 1,
+    "title": "Riverside Council · Compost bin order",
+    "limit": "ONE WORD AND/OR A NUMBER",
+    "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+    "items": [
+     {
+      "q": "Name: Helen ______",
+      "a": [
+       "Fairbrook"
+      ]
+     },
+     {
+      "q": "Address: ______ Larch Road",
+      "a": [
+       "46",
+       "forty-six",
+       "forty six"
+      ]
+     },
+     {
+      "q": "Size of bin: ______ litres",
+      "a": [
+       "330",
+       "three hundred and thirty"
+      ],
+      "why": "她原本想要 220 公升的小桶，但院子大、落葉多，改成 330 公升的大桶。"
+     },
+     {
+      "q": "Price for residents: £ ______",
+      "a": [
+       "18",
+       "eighteen",
+       "18.00"
+      ],
+      "why": "£35 是店裡的價格；住在本區的居民只要付 £18。"
+     },
+     {
+      "q": "Delivery day: ______ morning",
+      "a": [
+       "Friday"
+      ],
+      "why": "先說星期二，但她星期二整天上班，改成星期五早上。"
+     },
+     {
+      "q": "Bin to be left next to the ______",
+      "a": [
+       "garage"
+      ],
+      "why": "大部分人選前門（front door），她要放在車庫旁邊。"
+     },
+     {
+      "q": "Free item: a small ______ for the kitchen",
+      "a": [
+       "bucket"
+      ]
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "start": 8,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "Which of these should NOT be put in the compost bin?",
+      "opts": [
+       "fruit peel",
+       "cooked meat",
+       "grass cuttings"
+      ],
+      "a": "cooked meat",
+      "why": "果皮、草屑都可以；熟的肉和魚會引來老鼠，不能放。"
+     },
+     {
+      "q": "How long does compost usually take to be ready?",
+      "opts": [
+       "a few weeks",
+       "between nine months and a year",
+       "about two years"
+      ],
+      "a": "between nine months and a year",
+      "why": "一般人以為幾週就好（干擾），其實通常要九個月到一年。"
+     },
+     {
+      "q": "What help does the council offer beginners now?",
+      "opts": [
+       "a home visit from a garden expert",
+       "a free monthly workshop",
+       "a booklet sent by post"
+      ],
+      "a": "a free monthly workshop",
+      "why": "到府指導去年已經停辦（干擾）；現在是每月第一個星期六在圖書館的免費工作坊。"
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "title": "The Hidden Value of City Trees",
+  "paras": [
+   [
+    "A",
+    "For a long time, trees in cities were planted mainly because they made streets look attractive. Town planners saw them as decoration, like flowers in a park, and when money was short they were often the first thing to be cut from a budget. Today, however, scientists who study urban environments are telling a different story. They argue that trees are not a luxury but a basic part of a healthy city, and that they bring benefits which are much easier to measure than people once believed."
+   ],
+   [
+    "B",
+    "The first of these benefits is cleaner air. City streets are full of pollution from cars, buses and lorries. The leaves of trees catch tiny particles of dust and smoke from traffic, and when it rains, these particles are washed down to the ground instead of being breathed in by people walking past. Trees also absorb carbon dioxide, one of the main gases responsible for climate change, and store the carbon in their wood. A single tree cannot clean the air of a whole street, but hundreds of trees working together can make a real difference."
+   ],
+   [
+    "C",
+    "Trees also help to keep cities cool. Concrete, glass and dark roads take in heat from the sun during the day and release it slowly at night, so city centres are often much warmer than the countryside around them. Trees provide shade for pavements and buildings, and they also cool the air by releasing water through their leaves. In one study, streets with many trees were up to five degrees cooler on summer afternoons than nearby streets with none. When buildings stay cooler, people use less air conditioning, which means lower energy use and fewer emissions from power stations."
+   ],
+   [
+    "D",
+    "A third benefit is protection from flooding. In a forest, most rain soaks slowly into the soil. In a city, on the other hand, rain falls onto concrete and tarmac and cannot soak into the ground, so it runs straight into the drains. During a heavy storm, the drains may not be able to carry all the water away. Trees reduce this problem in two ways: their leaves hold some of the rain for a while, and their roots create small spaces in the soil through which water can pass. In dry weather, the shade under a tree also slows down evaporation, which helps to conserve water in the soil."
+   ],
+   [
+    "E",
+    "City trees are also important for wildlife. Birds build their nests in them, bats rest in old trees during the day, and many insects feed on their leaves and flowers. For these animals, a city without trees is like a desert. Some cities are now planting lines of trees along roads and rivers to join their parks together. These green corridors allow animals to move safely from one habitat to another, rather than living in small groups that are cut off from each other."
+   ],
+   [
+    "F",
+    "There is also growing evidence that trees are good for people's minds and bodies. Residents of leafy streets tend to walk more, partly because walking in the shade is more pleasant on a hot day. Surveys suggest that people who live near trees report lower levels of stress, and one well-known study found that hospital patients whose windows looked out onto trees recovered more quickly after an operation than patients who could only see a brick wall."
+   ],
+   [
+    "G",
+    "Of course, city trees also bring problems. They cost money to plant and look after, and the roots of large trees can damage pavements and pipes. Falling leaves can block drains in autumn, and the pollen from some species can make life difficult for people who suffer from allergies. For this reason, experts advise councils to choose carefully and to plant the right tree in the right place. They also point out that young trees are most likely to die in their first three years, and that residents can help by watering young trees outside their homes during dry summers."
+   ]
+  ],
+  "glossary": [
+   [
+    "green corridor",
+    "a line of trees or plants that connects two natural areas so that animals can move between them"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "headings",
+    "start": 1,
+    "instructions": "The reading passage has seven paragraphs, A–G. Choose the correct heading for paragraphs B–F from the list of headings below.",
+    "headings": [
+     "Cleaner air for people in the city",
+     "Why trees cost more than parks",
+     "Keeping streets cool",
+     "Help when heavy rain falls",
+     "Somewhere for animals to live and travel",
+     "The history of tree planting in cities",
+     "Good for health and well-being",
+     "Deciding which old trees to cut down"
+    ],
+    "items": [
+     {
+      "para": "B",
+      "a": "i",
+      "why": "B 段講樹葉攔住廢氣中的灰塵、煙塵，並吸收二氧化碳，主旨是空氣變乾淨。"
+     },
+     {
+      "para": "C",
+      "a": "iii",
+      "why": "C 段講遮蔭、葉子釋放水分讓空氣降溫，有樹的街道最多涼五度，主旨是降溫。"
+     },
+     {
+      "para": "D",
+      "a": "iv",
+      "why": "D 段講水泥地讓雨水直接流進排水溝，樹葉留住雨水、樹根讓水滲入土壤，主旨是防洪。heavy rain ＝ heavy storm。"
+     },
+     {
+      "para": "E",
+      "a": "v",
+      "why": "E 段講鳥、蝙蝠、昆蟲住在樹上，以及 green corridors 讓動物在棲息地之間移動，對應 live and travel。"
+     },
+     {
+      "para": "F",
+      "a": "vii",
+      "why": "F 段講多走路、壓力較低、病人恢復較快，對應 minds and bodies ＝ health and well-being。"
+     }
+    ]
+   },
+   {
+    "type": "tfng",
+    "start": 6,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "In the past, city trees were planted mostly for their appearance.",
+      "a": "TRUE",
+      "why": "A 段：trees in cities were planted mainly because they made streets look attractive。mostly ＝ mainly；appearance ＝ look attractive。"
+     },
+     {
+      "q": "Trees absorb more carbon dioxide in winter than in summer.",
+      "a": "NOT GIVEN",
+      "why": "B 段只說樹會吸收二氧化碳並把碳存在木頭裡，沒有比較冬天和夏天。"
+     },
+     {
+      "q": "Rain that falls on concrete soaks into the ground quickly.",
+      "a": "FALSE",
+      "why": "D 段：rain falls onto concrete and tarmac and cannot soak into the ground，雨水滲不進地面，和題目相反。"
+     },
+     {
+      "q": "Some kinds of tree can cause problems for people with allergies.",
+      "a": "TRUE",
+      "why": "G 段：the pollen from some species can make life difficult for people who suffer from allergies。kinds of tree ＝ species。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 10,
+    "limit": "ONE WORD ONLY",
+    "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+    "items": [
+     {
+      "q": "Leaves catch very small particles of dust and ______ that come from traffic.",
+      "a": [
+       "smoke"
+      ],
+      "why": "B 段：The leaves of trees catch tiny particles of dust and smoke from traffic。tiny ＝ very small。"
+     },
+     {
+      "q": "If buildings stay cooler, power stations produce fewer ______ because less air conditioning is used.",
+      "a": [
+       "emissions"
+      ],
+      "why": "C 段：people use less air conditioning, which means lower energy use and fewer emissions from power stations。"
+     },
+     {
+      "q": "Lines of trees that join parks together are known as green ______.",
+      "a": [
+       "corridors"
+      ],
+      "why": "E 段：planting lines of trees along roads and rivers to join their parks together. These green corridors…"
+     },
+     {
+      "q": "Local people can help young trees survive by ______ them in dry summers.",
+      "a": [
+       "watering"
+      ],
+      "why": "G 段：residents can help by watering young trees outside their homes during dry summers。local people ＝ residents。"
+     }
+    ]
+   }
+  ]
+ }
+}
