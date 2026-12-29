@@ -759,5 +759,30 @@
     "id": "r"
    }
   ]
+ },
+ {
+  "n": 31,
+  "date": "2026-12-31",
+  "week": 5,
+  "theme": {
+   "en": "Environment",
+   "zh": "環境保護"
+  },
+  "title": "Cleaner Power for Every Home",
+  "zh": "家家戶戶的乾淨電力",
+  "band": 5.5,
+  "file": "unit-0031.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "w",
+    "part": 1
+   },
+   {
+    "id": "s"
+   }
+  ]
  }
 ]
