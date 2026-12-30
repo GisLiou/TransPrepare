@@ -1,0 +1,488 @@
+{
+ "n": 32,
+ "date": "2027-01-01",
+ "week": 5,
+ "band": 5.5,
+ "theme": {
+  "en": "Environment",
+  "zh": "環境保護"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 2
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "title": "Every Drop Counts: Saving Water",
+ "zh": "點滴珍惜：節約用水",
+ "words": [
+  [
+   "drought",
+   "乾旱；旱災",
+   "a long period of time with little or no rain",
+   "a severe drought",
+   "The severe drought destroyed most of the farmers' crops last summer.",
+   "dry spell"
+  ],
+  [
+   "shortage",
+   "短缺；不足",
+   "a situation in which there is not enough of something that people need",
+   "a water shortage",
+   "The city faced a serious water shortage after three months without rain.",
+   "lack"
+  ],
+  [
+   "irrigation",
+   "灌溉",
+   "the supply of water to land or crops through pipes, channels or ditches",
+   "an irrigation system",
+   "Without irrigation, nothing would grow on this dry land.",
+   "watering of crops"
+  ],
+  [
+   "leak",
+   "漏水；裂縫；滲漏",
+   "a small hole or crack that lets liquid or gas escape; to escape through such a hole",
+   "fix a leak",
+   "A small leak in the kitchen tap can waste thousands of litres of water a year.",
+   "drip"
+  ],
+  [
+   "reservoir",
+   "水庫；蓄水池",
+   "a large natural or artificial lake used to store water for a town or city",
+   "fill a reservoir",
+   "After the heavy rain, the reservoir was full again.",
+   "artificial lake"
+  ],
+  [
+   "wildlife",
+   "野生動植物",
+   "animals, birds and plants that live in natural conditions",
+   "protect wildlife",
+   "The wetland is home to a wide variety of wildlife, including rare birds.",
+   "wild animals and plants"
+  ],
+  [
+   "rainfall",
+   "降雨量；降雨",
+   "the amount of rain that falls in a place during a particular period",
+   "annual rainfall",
+   "The region's rainfall has dropped by almost a third in ten years.",
+   "precipitation"
+  ],
+  [
+   "contaminate",
+   "污染；弄髒",
+   "to make something dirty or harmful by adding a dangerous substance",
+   "contaminate drinking water",
+   "Chemicals from the old factory contaminated the river.",
+   "pollute"
+  ]
+ ],
+ "pron": [
+  "drought",
+  "reservoir"
+ ],
+ "pronTips": {
+  "drought": "只有一個音節 /draʊt/，-ough- 唸 /aʊ/（同 out），不要唸成 /drɔːt/ 或 /drʌft/；結尾的 t 要輕輕收",
+  "reservoir": "重音在第一音節：RES-er-voir /ˈrezəvwɑː/，中間 -er- 弱讀成 /ə/，結尾 -voir 唸 /vwɑː/（像法文），英式不捲舌"
+ },
+ "reading": {
+  "title": "Why Fresh Water Is Running Short",
+  "paras": [
+   [
+    "A",
+    "Water covers more than two-thirds of the Earth's surface, so it is easy to believe that there is plenty for everyone. However, most of this water is salty sea water, which people cannot drink or use on farms without expensive treatment. Much of the fresh water that remains is frozen in ice or lies deep underground. As a result, only a small amount is easy for humans to reach, and in many parts of the world this supply is under growing pressure. Experts warn that water shortages are likely to become more common in the coming decades."
+   ],
+   [
+    "B",
+    "There are several reasons for this. The first is simple: there are more people on the planet than ever before, and every one of them needs water to drink, cook and wash. Cities are growing especially fast, and when a city doubles in size, its demand for water usually more than doubles, because richer residents tend to use more. Climate change is also playing a part. In some regions, rainfall has become less predictable, and long droughts that used to happen once in a generation now occur every few years."
+   ],
+   [
+    "C",
+    "The biggest user of fresh water, however, is not households but farming. Around 70 per cent of the fresh water that people take from rivers, lakes and underground sources is used for agriculture. Much of this is wasted. In traditional irrigation, farmers simply flood their fields, and a large part of the water evaporates in the sun or runs away before the plants can use it. A newer method, called drip irrigation, delivers small amounts of water directly to the roots of each plant through narrow pipes. Farms that switch to this system can often cut their water use by a third or more, although the equipment is expensive to buy and install."
+   ],
+   [
+    "D",
+    "In towns and cities, one of the largest problems is hidden from view. Many water pipes were laid more than a hundred years ago, and they have cracked as they have aged. In some cities, as much as a quarter of the clean water that leaves the treatment works is lost through leaks before it ever reaches a tap. Finding these leaks is difficult because most pipes are buried under busy roads. Some water companies now use listening devices that can pick up the sound of escaping water, and a few have even trained dogs to smell water underground."
+   ],
+   [
+    "E",
+    "Even when there is enough water, it is not always safe to use. Rivers and lakes can be contaminated by chemicals from factories, by fertilisers washed off farmland and by untreated waste from homes. Once a river is polluted, cleaning it is slow and costly. Polluted water also harms wildlife. Fish may die when there is too little oxygen in the water, and birds that feed on them then lose an important source of food."
+   ],
+   [
+    "F",
+    "Governments have tried several large-scale solutions. One traditional approach is to build new reservoirs, which store rain in wet months so that it can be used in dry ones. However, reservoirs flood large areas of land, and in hot weather a lot of their water evaporates. Another option is desalination, which removes the salt from sea water. This produces a reliable supply that does not depend on rainfall, but it uses a great deal of energy and is too expensive for many poorer countries."
+   ],
+   [
+    "G",
+    "Experts agree that large projects alone cannot solve the problem, and that ordinary people also have a role to play. Simple actions, such as taking shorter showers, turning off the tap while brushing your teeth and repairing a dripping tap, can save a surprising amount of water. Some cities have introduced water meters, so that households pay for the exact amount they use, and studies suggest that families with meters typically use about ten to fifteen per cent less water than those without. Other households collect rainwater from their roofs in large tanks and use it in the garden. None of these steps is dramatic on its own, but when millions of people take them, the effect can be significant."
+   ]
+  ],
+  "glossary": [
+   [
+    "desalination",
+    "the process of removing salt from sea water so that it can be used"
+   ],
+   [
+    "treatment works",
+    "a place where water is cleaned before it is sent to homes"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "matchinfo",
+    "start": 1,
+    "instructions": "The reading passage has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G. NB You may use any letter more than once.",
+    "items": [
+     {
+      "q": "a description of a method that sends water straight to the part of the plant that needs it",
+      "a": "C",
+      "why": "C 段：drip irrigation delivers small amounts of water directly to the roots of each plant。straight to ＝ directly to，the part of the plant ＝ the roots。"
+     },
+     {
+      "q": "an explanation of why most of the water on Earth cannot easily be used by people",
+      "a": "A",
+      "why": "A 段：大部分是海水（salty sea water），淡水又多半結冰或在地底深處，所以 only a small amount is easy for humans to reach。"
+     },
+     {
+      "q": "a reference to the use of animals to find a problem",
+      "a": "D",
+      "why": "D 段：a few have even trained dogs to smell water underground，用狗找出地下漏水（leaks）。"
+     },
+     {
+      "q": "the effect of dirty water on creatures that live in or near rivers",
+      "a": "E",
+      "why": "E 段：Polluted water also harms wildlife，魚因缺氧死亡、吃魚的鳥失去食物來源。dirty water ＝ polluted water。"
+     }
+    ]
+   },
+   {
+    "type": "tfng",
+    "start": 5,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "When a city's population doubles, its need for water usually grows by the same amount.",
+      "a": "FALSE",
+      "why": "B 段：when a city doubles in size, its demand for water usually more than doubles，需求增加得比人口多，不是相同幅度。"
+     },
+     {
+      "q": "Drip irrigation is now used on most farms around the world.",
+      "a": "NOT GIVEN",
+      "why": "C 段只說改用滴灌的農場可省下三分之一以上的水、設備很貴，沒有提到全世界有多少農場在用。"
+     },
+     {
+      "q": "In some cities, up to 25 per cent of treated water is lost before it reaches people's homes.",
+      "a": "TRUE",
+      "why": "D 段：as much as a quarter of the clean water that leaves the treatment works is lost through leaks before it ever reaches a tap。a quarter ＝ 25 per cent。"
+     },
+     {
+      "q": "Reservoirs can lose water when the weather is hot.",
+      "a": "TRUE",
+      "why": "F 段：in hot weather a lot of their water evaporates。"
+     },
+     {
+      "q": "Families with water meters generally use more water than families without them.",
+      "a": "FALSE",
+      "why": "G 段：families with meters typically use about ten to fifteen per cent less water than those without，是用得比較少。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 10,
+    "limit": "ONE WORD ONLY",
+    "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+    "items": [
+     {
+      "q": "In some regions, long ______ now happen every few years instead of once in a generation.",
+      "a": [
+       "droughts"
+      ],
+      "why": "B 段：long droughts that used to happen once in a generation now occur every few years。occur ＝ happen。"
+     },
+     {
+      "q": "Many old water pipes have ______, which allows clean water to escape.",
+      "a": [
+       "cracked"
+      ],
+      "why": "D 段：they have cracked as they have aged，接著說水從漏洞流失。"
+     },
+     {
+      "q": "Fish may die if there is not enough ______ in the water.",
+      "a": [
+       "oxygen"
+      ],
+      "why": "E 段：Fish may die when there is too little oxygen in the water。not enough ＝ too little。"
+     },
+     {
+      "q": "Some households collect ______ from their roofs and use it in the garden.",
+      "a": [
+       "rainwater",
+       "rain water"
+      ],
+      "why": "G 段：Other households collect rainwater from their roofs in large tanks and use it in the garden。"
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "part": 2,
+  "title": "A welcome talk at a wetland centre",
+  "zh": "濕地中心導覽介紹",
+  "intro": "You will hear a volunteer guide giving a group of visitors some information about a wetland nature reserve.",
+  "roles": [
+   "Guide"
+  ],
+  "script": [
+   [
+    0,
+    "Good morning, everyone, and welcome to Marshfield Wetland Centre. My name's Helen, and I'm one of the volunteer guides here. Before you set off around the reserve, I'd like to tell you a little about its history, give you a few rules, and then explain where everything is."
+   ],
+   [
+    0,
+    "First, a bit of history. Because of the big lake, a lot of visitors assume this place used to be a reservoir. In fact it was never used to store drinking water. Many years ago this land was farmland, but for about forty years before the reserve opened, it was a sand and gravel quarry. When the quarry closed, the deep holes slowly filled with water, and wildlife started to move in."
+   ],
+   [
+    0,
+    "People often ask where the water in the lake comes from. Rainfall helps, of course, but it isn't the main source. Most of the water comes from natural springs under the ground. The river just north of the reserve doesn't feed the lake at all, because there's a high bank between them. That's why the lake stayed quite full even during last year's drought."
+   ],
+   [
+    0,
+    "Now, a few rules. Dogs are welcome, as long as they're kept on a lead. You can feed the ducks, but please use the bird food from our shop rather than bread. The one thing we really must ask is that you stay on the paths at all times. The ground near the water is very soft, and it's easy to damage the nests of birds that live there."
+   ],
+   [
+    0,
+    "Right, please look at the map in your leaflet. You'll see the visitor centre at the bottom, where we are now, with the lake in the middle of the map. North is at the top. A main path goes all the way round the lake, so you can't get lost."
+   ],
+   [
+    0,
+    "When you go out through the back door of the visitor centre, you'll be facing the lake. Walk straight ahead and cross the main path, and you'll come to the viewing platform, right at the edge of the water. It's the best place for taking photos."
+   ],
+   [
+    0,
+    "If you've brought lunch, the picnic area is in the south-west corner of the reserve, to the left of the visitor centre as you face the lake. Please don't go into the area in the south-east corner, on the other side of the visitor centre. That's our staff area, and it isn't open to the public."
+   ],
+   [
+    0,
+    "Children usually love the pond-dipping area, where they can catch small water creatures in nets and look at them before putting them back. To get there, turn left along the main path and then follow it as it turns north along the west side of the lake. About halfway along, you'll see the pond-dipping area on your left."
+   ],
+   [
+    0,
+    "On the other side of the lake, there's the wildflower meadow. Turn right when you reach the main path and walk north along the east side of the lake. The meadow is about halfway up, on your right."
+   ],
+   [
+    0,
+    "Finally, the bird hide. Keep going up the east side of the lake to the north-east corner, where the path turns left. The bird hide is just after the corner, on your right, so it's between the path and the river. Further along the same path, near the north-west corner and on the same side, you'll see the old pump house. That's closed at the moment while we repair a leak in the roof."
+   ],
+   [
+    0,
+    "Just two more things. Our free guided walk starts at two o'clock this afternoon. It was advertised as a bird-watching walk, but unfortunately our bird expert is ill today, so instead one of our plant specialists will lead a walk about water plants and how they keep the lake clean. And if you'd like to support the reserve, you'll see donation boxes in the visitor centre. The repairs to the pump house are already being paid for by the local council, so all the money we're collecting this year will go towards building a new boardwalk through the reed beds."
+   ],
+   [
+    0,
+    "OK, that's everything from me. Enjoy your visit!"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "mcq",
+    "start": 1,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "What was the site used for just before it became a nature reserve?",
+      "opts": [
+       "a farm",
+       "a quarry",
+       "a reservoir"
+      ],
+      "a": "a quarry",
+      "why": "for about forty years before the reserve opened, it was a sand and gravel quarry。很久以前是農地（farmland），而 reservoir 是遊客的誤解（干擾）。"
+     },
+     {
+      "q": "Where does most of the water in the lake come from?",
+      "opts": [
+       "rainfall",
+       "a nearby river",
+       "underground springs"
+      ],
+      "a": "underground springs",
+      "why": "Most of the water comes from natural springs under the ground。雨水 isn't the main source；北邊的河 doesn't feed the lake at all。"
+     },
+     {
+      "q": "What does the guide ask all visitors to do?",
+      "opts": [
+       "keep their dogs at home",
+       "avoid feeding the birds",
+       "stay on the paths"
+      ],
+      "a": "stay on the paths",
+      "why": "The one thing we really must ask is that you stay on the paths at all times。狗可以帶（要牽繩），鴨子可以餵（用商店的飼料）。"
+     }
+    ]
+   },
+   {
+    "type": "map",
+    "start": 4,
+    "instructions": "Label the map below. Write the correct letter, A–G, next to Questions 4–8.",
+    "map": {
+     "roads": [
+      [
+       25,
+       12,
+       75,
+       12
+      ],
+      [
+       25,
+       12,
+       25,
+       44
+      ],
+      [
+       75,
+       12,
+       75,
+       44
+      ],
+      [
+       25,
+       44,
+       75,
+       44
+      ],
+      [
+       50,
+       44,
+       50,
+       52
+      ]
+     ],
+     "places": [
+      {
+       "name": "Lake",
+       "x": 33,
+       "y": 17,
+       "w": 34,
+       "h": 19
+      },
+      {
+       "name": "Visitor centre",
+       "x": 38,
+       "y": 52,
+       "w": 24,
+       "h": 10
+      }
+     ],
+     "entrance": {
+      "x": 50,
+      "y": 66,
+      "label": "Entrance"
+     },
+     "letters": [
+      {
+       "l": "A",
+       "x": 14,
+       "y": 54
+      },
+      {
+       "l": "B",
+       "x": 86,
+       "y": 54
+      },
+      {
+       "l": "C",
+       "x": 14,
+       "y": 28
+      },
+      {
+       "l": "D",
+       "x": 86,
+       "y": 28
+      },
+      {
+       "l": "E",
+       "x": 30,
+       "y": 5
+      },
+      {
+       "l": "F",
+       "x": 70,
+       "y": 5
+      },
+      {
+       "l": "G",
+       "x": 50,
+       "y": 40
+      }
+     ]
+    },
+    "items": [
+     {
+      "q": "Viewing platform",
+      "a": "G",
+      "why": "從遊客中心後門出來面向湖，直走穿過環湖步道，就在水邊（步道和湖之間）。"
+     },
+     {
+      "q": "Picnic area",
+      "a": "A",
+      "why": "in the south-west corner，面向湖時在遊客中心左邊。另一邊東南角的 B 是員工區（干擾）。"
+     },
+     {
+      "q": "Pond-dipping area",
+      "a": "C",
+      "why": "步道左轉後沿湖的西側往北走，大約一半的地方在左手邊（西側）。"
+     },
+     {
+      "q": "Wildflower meadow",
+      "a": "D",
+      "why": "步道右轉沿湖的東側往北走，大約一半的地方在右手邊（東側）。"
+     },
+     {
+      "q": "Bird hide",
+      "a": "F",
+      "why": "走到東北角步道左轉（往西），轉角後馬上在右手邊（北側，介於步道和河之間）。同一側靠西北角的 E 是關閉中的舊抽水站（干擾）。"
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "start": 9,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "What will the guided walk this afternoon be about?",
+      "opts": [
+       "birds",
+       "water plants",
+       "pond creatures"
+      ],
+      "a": "water plants",
+      "why": "原本宣傳是賞鳥（bird-watching walk），但鳥類專家生病，改成植物專家帶 a walk about water plants（改口題）。"
+     },
+     {
+      "q": "What will the money from the donation boxes be used for?",
+      "opts": [
+       "repairing the pump house",
+       "building a new boardwalk",
+       "building a new bird hide"
+      ],
+      "a": "building a new boardwalk",
+      "why": "all the money we're collecting this year will go towards building a new boardwalk。抽水站的修繕由地方議會出錢（干擾）。"
+     }
+    ]
+   }
+  ]
+ }
+}
