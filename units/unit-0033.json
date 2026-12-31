@@ -1,0 +1,175 @@
+{
+ "n": 33,
+ "date": "2027-01-02",
+ "week": 5,
+ "band": 5.5,
+ "theme": {
+  "en": "Environment",
+  "zh": "環境保護"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "w",
+   "part": 2
+  },
+  {
+   "id": "s"
+  }
+ ],
+ "title": "Fast Fashion and Clothing Waste",
+ "zh": "快時尚與衣物浪費",
+ "words": [
+  [
+   "garment",
+   "衣物；一件衣服",
+   "a piece of clothing, such as a shirt, a dress or a coat",
+   "a cheap garment",
+   "Many people buy a cheap garment, wear it a few times and then throw it away.",
+   "item of clothing"
+  ],
+  [
+   "trend",
+   "潮流；趨勢",
+   "a new fashion or a general change in what people do or like",
+   "follow the latest trends",
+   "Young people often feel they must follow the latest trends on social media.",
+   "fashion"
+  ],
+  [
+   "discard",
+   "丟棄",
+   "to throw something away because you no longer want it",
+   "discard old clothes",
+   "Every year, families discard tonnes of old clothes that could still be worn.",
+   "throw away"
+  ],
+  [
+   "textile",
+   "紡織品；布料",
+   "cloth or fabric, or the industry that makes it",
+   "textile waste",
+   "Textile waste is now one of the fastest-growing types of rubbish in many cities.",
+   "fabric"
+  ],
+  [
+   "synthetic",
+   "合成的；人造的",
+   "made from chemicals rather than from natural materials such as cotton or wool",
+   "synthetic fibres",
+   "Most cheap clothes are made from synthetic fibres such as polyester, which do not break down easily.",
+   "man-made"
+  ],
+  [
+   "durable",
+   "耐用的",
+   "able to last for a long time without breaking or becoming damaged",
+   "durable materials",
+   "A durable winter coat may cost more, but it can be worn for many years.",
+   "long-lasting"
+  ],
+  [
+   "repair",
+   "修補；修理",
+   "to fix something that is broken or damaged so that it can be used again",
+   "repair a torn jacket",
+   "Instead of buying a new one, she learnt how to repair her torn jacket.",
+   "mend"
+  ],
+  [
+   "donate",
+   "捐贈",
+   "to give something, such as money or goods, to a charity or to people who need it",
+   "donate clothes to charity",
+   "You can donate clothes to charity shops instead of putting them in the bin.",
+   "give away"
+  ]
+ ],
+ "pron": [
+  "garment",
+  "synthetic"
+ ],
+ "pronTips": {
+  "garment": "重音在第一音節：GAR-ment /ˈɡɑːmənt/，英式發音 r 不捲舌，第二音節弱讀成 /mənt/",
+  "synthetic": "重音在第二音節：syn-THET-ic /sɪnˈθetɪk/，th 要咬舌唸 /θ/，不要唸成 /s/ 或 /t/"
+ },
+ "writing": {
+  "task": 2,
+  "warmup": [
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>result in</b>.",
+    "quote": "People buy too many cheap clothes, so a huge amount of textile waste is produced.",
+    "must": [
+     "result(s|ed)? in",
+     "waste"
+    ],
+    "model": "Buying too many cheap clothes results in a huge amount of textile waste.",
+    "tip": "result in＋名詞／動名詞表示「導致」，比 so 更正式。Problem and solution 題型描述問題的後果時很好用；注意主詞改成動名詞 Buying。"
+   },
+   {
+    "kind": "Rewrite · 句子改寫",
+    "prompt": "Rewrite the sentence using <b>One way to</b>.",
+    "quote": "Governments could reduce clothing waste by encouraging people to repair their clothes.",
+    "must": [
+     "[Oo]ne way to",
+     "repair"
+    ],
+    "model": "One way to reduce clothing waste is to encourage people to repair their clothes.",
+    "tip": "One way to＋動詞原形＋is to＋動詞原形，是提出解決方法的常用句型。寫解決方法段落時可以接著用 Another way is to … 介紹第二個方法。"
+   }
+  ],
+  "prompt": "In many countries, people now buy large amounts of cheap clothing and throw it away after only a short time. What problems does this cause? What can be done to solve these problems? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "model": "Clothes have become much cheaper in recent years, and many people now buy new outfits every month. As a result, a large number of garments are worn only a few times before they are thrown away. This habit causes serious environmental problems, but there are several practical ways to deal with them.\n\nThe first problem is the amount of waste. When people discard old clothes, most of them end up in rubbish dumps or are burnt, because only a small proportion of textile waste is recycled. In addition, many cheap clothes are made from synthetic fibres such as polyester, which can take hundreds of years to break down. The second problem is the damage caused during production. Making clothes uses huge amounts of water and energy, and the chemicals used to colour fabric often pollute rivers. Finally, cheap fashion encourages people to follow every new trend, so the cycle of buying and throwing away never stops.\n\nThere are, however, a number of solutions. One way to reduce waste is to make clothes last longer. Shoppers can choose durable items made from better materials, and local councils could offer free classes that teach people how to repair a broken zip or a torn shirt. Another solution is to keep clothes in use. Instead of putting unwanted items in the bin, people can donate them to charity shops or sell them online, so that someone else can wear them. Governments could also require clothing companies to collect and recycle old products, which would encourage these firms to design clothes that are easier to recycle.\n\nIn conclusion, buying and discarding cheap clothes creates a great deal of waste and pollution. However, if individuals buy fewer but better clothes, and if governments and companies support repairing, reusing and recycling, this problem can be greatly reduced."
+ },
+ "speaking": {
+  "p1": [
+   {
+    "topic": "clothes",
+    "qs": [
+     "What kind of clothes do you usually wear?",
+     "How often do you buy new clothes?",
+     "Do you prefer shopping for clothes in shops or online? Why?"
+    ]
+   },
+   {
+    "topic": "old things",
+    "qs": [
+     "Do you keep old things that you no longer use?",
+     "What do you usually do with things you don't need any more?",
+     "Have you ever bought something second-hand?"
+    ]
+   }
+  ],
+  "cue": {
+   "title": "Describe a piece of clothing that you have had for a long time.",
+   "points": [
+    "what it is",
+    "when and how you got it",
+    "how often you wear it"
+   ],
+   "end": "and explain why you have kept it for so long.",
+   "followup": "Do you think you will still have it in five years?"
+  },
+  "p3": [
+   [
+    "Why do many people buy more clothes than they need?",
+    "Clothes are cheap now, shops and social media show new trends all the time, and shopping can make people feel happy for a short time."
+   ],
+   [
+    "Is it better to buy a few expensive clothes or many cheap ones?",
+    "A few good-quality clothes are usually better because they last longer and create less waste, although not everyone can afford them."
+   ],
+   [
+    "Why do fewer people repair their clothes than in the past?",
+    "New clothes are often cheaper than repairing old ones, and many young people were never taught simple skills such as sewing."
+   ],
+   [
+    "Do you think second-hand clothes will become more popular in the future?",
+    "Probably, because online second-hand shops make buying easy and more young people care about the environment."
+   ]
+  ]
+ }
+}

@@ -809,5 +809,30 @@
     "id": "r"
    }
   ]
+ },
+ {
+  "n": 33,
+  "date": "2027-01-02",
+  "week": 5,
+  "theme": {
+   "en": "Environment",
+   "zh": "環境保護"
+  },
+  "title": "Fast Fashion and Clothing Waste",
+  "zh": "快時尚與衣物浪費",
+  "band": 5.5,
+  "file": "unit-0033.json",
+  "plan": [
+   {
+    "id": "v"
+   },
+   {
+    "id": "w",
+    "part": 2
+   },
+   {
+    "id": "s"
+   }
+  ]
  }
 ]
