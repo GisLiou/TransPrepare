@@ -1,0 +1,533 @@
+{
+ "n": 34,
+ "date": "2027-01-03",
+ "week": 5,
+ "band": 5.5,
+ "theme": {
+  "en": "Environment",
+  "zh": "環境保護"
+ },
+ "plan": [
+  {
+   "id": "v"
+  },
+  {
+   "id": "l",
+   "part": 3
+  },
+  {
+   "id": "r"
+  }
+ ],
+ "title": "Small Wings, Big Jobs: Saving Pollinators",
+ "zh": "小翅膀的大工作：拯救授粉昆蟲",
+ "words": [
+  [
+   "pollinate",
+   "授粉",
+   "to move pollen from one flower to another so that the plant can produce seeds or fruit",
+   "pollinate flowers",
+   "Bees pollinate the flowers of apple trees every spring.",
+   "fertilise plants"
+  ],
+  [
+   "species",
+   "（生物的）物種",
+   "a group of animals or plants of the same kind that can produce young together",
+   "a species of bee",
+   "Scientists have found a new species of butterfly in the forest.",
+   "type of animal"
+  ],
+  [
+   "pesticide",
+   "殺蟲劑；農藥",
+   "a chemical used to kill insects or other small animals that damage crops",
+   "use pesticides",
+   "Some farmers use fewer pesticides so that bees are not harmed.",
+   "insect-killing chemical"
+  ],
+  [
+   "biodiversity",
+   "生物多樣性",
+   "the number and variety of plants and animals that live in a particular place",
+   "protect biodiversity",
+   "Planting wild flowers in parks helps to protect biodiversity in cities.",
+   "variety of life"
+  ],
+  [
+   "crop",
+   "農作物",
+   "a plant such as wheat or fruit that is grown in large amounts by farmers",
+   "grow a crop",
+   "Strawberries are an important crop in this part of the country.",
+   "farm plant"
+  ],
+  [
+   "native",
+   "本地原生的",
+   "growing or living naturally in a place, and not brought there from another country",
+   "native plants",
+   "Native plants usually need less water because they suit the local climate.",
+   "local"
+  ],
+  [
+   "restore",
+   "恢復；修復",
+   "to bring something back to its earlier good condition",
+   "restore a meadow",
+   "The council plans to restore the old meadow by planting wild flowers.",
+   "bring back"
+  ],
+  [
+   "extinct",
+   "滅絕的",
+   "no longer existing because all the animals or plants of that kind have died",
+   "become extinct",
+   "Several kinds of bumblebee have become extinct in some countries.",
+   "died out"
+  ]
+ ],
+ "pron": [
+  "biodiversity",
+  "extinct"
+ ],
+ "pronTips": {
+  "biodiversity": "重音在第四音節 bio-di-VER-si-ty /ˌbaɪəʊdaɪˈvɜːsəti/；開頭 bio 唸 /baɪəʊ/（像 buy-oh），di 唸 /daɪ/，英式 ver 不捲舌",
+  "extinct": "重音在第二音節 ex-TINCT /ɪkˈstɪŋkt/；結尾 -nct 要唸出 /ŋkt/ 三個音，不要只唸成 extin 或 extint"
+ },
+ "reading": {
+  "title": "Small Wings, Big Jobs",
+  "paras": [
+   [
+    "A",
+    "Many people think of bees only as makers of honey. But bees, together with butterflies, moths, some birds and even bats, do a far more important job: they pollinate plants. When an insect visits a flower to drink its sweet liquid, called nectar, tiny grains of pollen stick to its body. When it flies to the next flower of the same species, some of this pollen is left behind, and this allows the plant to produce fruit and seeds. Without this help, many wild plants could not survive, and biodiversity, the variety of life on Earth, would be much poorer."
+   ],
+   [
+    "B",
+    "Pollinators are also vital for farming. Around three quarters of the main types of food crop, including apples, strawberries, coffee and almonds, depend at least partly on animals for pollination. Some of the world's most important foods, such as rice, wheat and maize, are pollinated by the wind, so they would not disappear if insects did. However, a diet based only on these crops would be much less healthy, because many of the fruits and vegetables that give us vitamins need insects."
+   ],
+   [
+    "C",
+    "Over the past fifty years, scientists in many parts of the world have recorded a fall in the number of wild bees and butterflies. In some regions, several kinds of bumblebee have become extinct, and others are now found in only a small part of the area where they once lived. There is no single cause. Instead, a number of problems seem to work together. The biggest is probably the loss of habitat. As towns grow and farms get larger, meadows and hedges full of wild flowers are replaced by roads, buildings and huge fields containing only one crop. When that crop has finished flowering, there is little food left for insects."
+   ],
+   [
+    "D",
+    "Chemicals are another problem. Farmers use pesticides to kill insects that damage their crops, but some of these chemicals also harm bees. Even small amounts can make it harder for a bee to find its way back to its nest. Some countries have now banned certain pesticides, although farmers' groups argue that without them, harvests will be smaller. Diseases, some of which are carried by insects brought in from other countries, add to the pressure. So do changes in the climate, which can mean that flowers open before the insects that feed on them are active."
+   ],
+   [
+    "E",
+    "It is worth remembering that the honeybee, the insect most people picture when they think of bees, is not the one in greatest danger. Honeybees are kept by beekeepers, who look after them and can replace colonies that die. In fact, there are more managed honeybee colonies in the world today than there were fifty years ago. Most of the roughly 20,000 bee species, however, are wild, and many of them live alone rather than in large groups. Nobody looks after these bees, and some of them are better at pollinating certain crops than honeybees are."
+   ],
+   [
+    "F",
+    "The good news is that pollinators can recover quickly when they are given the right conditions. Some farmers now leave strips of land at the edges of their fields where wild flowers can grow, and studies suggest that these can increase both insect numbers and the size of the harvest in nearby fields. Cities can help too. Many local councils have stopped cutting the grass in parks and along roads so often, which gives flowers time to bloom. Some are trying to restore old meadows by planting native flowers, which local insects have fed on for thousands of years."
+   ],
+   [
+    "G",
+    "Ordinary people can also make a difference. Even a small garden or a window box can provide food if it contains the right plants. Experts advise choosing a mix of flowers that bloom at different times from spring to autumn, avoiding chemical sprays, and leaving a corner of the garden a little untidy, because many wild bees make their nests in bare soil or in old plant stems. Each of these actions is small, but together they can help to protect creatures whose work is worth billions of pounds to farmers every year."
+   ]
+  ],
+  "glossary": [
+   [
+    "nectar",
+    "a sweet liquid inside flowers that bees and other insects drink"
+   ]
+  ],
+  "groups": [
+   {
+    "type": "tfng",
+    "start": 1,
+    "instructions": "Do the following statements agree with the information given in the reading passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+    "items": [
+     {
+      "q": "Bats are among the animals that can pollinate plants.",
+      "a": "TRUE",
+      "why": "A 段：bees, together with butterflies, moths, some birds and even bats … pollinate plants；among the animals ＝ together with … even bats。"
+     },
+     {
+      "q": "Rice would disappear if there were no insect pollinators.",
+      "a": "FALSE",
+      "why": "B 段：rice, wheat and maize, are pollinated by the wind, so they would not disappear if insects did；題目說會消失，和原文相反。"
+     },
+     {
+      "q": "Bumblebees are disappearing more quickly than butterflies.",
+      "a": "NOT GIVEN",
+      "why": "C 段同時提到 wild bees and butterflies 減少，也說某些 bumblebee 已滅絕，但沒有比較兩者減少的速度。看似有提到，其實沒有比較。"
+     },
+     {
+      "q": "Scientists believe that one main cause explains the fall in pollinator numbers.",
+      "a": "FALSE",
+      "why": "C 段：There is no single cause. Instead, a number of problems seem to work together；題目說單一主因，和原文相反。"
+     },
+     {
+      "q": "Some pesticides can affect a bee's ability to return to its nest.",
+      "a": "TRUE",
+      "why": "D 段：Even small amounts can make it harder for a bee to find its way back to its nest；return to its nest ＝ find its way back to its nest。"
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "start": 6,
+    "instructions": "Choose the correct letter, A, B, C or D.",
+    "items": [
+     {
+      "q": "According to the writer, why is the loss of habitat a problem for insects?",
+      "opts": [
+       "Roads make it difficult for insects to fly between flowers.",
+       "Large fields of one crop provide food for only a short time.",
+       "New buildings are too hot for most insects.",
+       "Hedges are often sprayed with chemicals."
+      ],
+      "a": "Large fields of one crop provide food for only a short time.",
+      "why": "C 段：huge fields containing only one crop. When that crop has finished flowering, there is little food left for insects；只在開花期有食物 ＝ food for only a short time。其他選項原文沒提到。"
+     },
+     {
+      "q": "What does the writer say is one effect of climate change on pollinators?",
+      "opts": [
+       "Flowers may open before insects are active.",
+       "Insects bring new diseases from other countries.",
+       "Some flowers stop producing nectar.",
+       "Bees have to fly further to find food."
+      ],
+      "a": "Flowers may open before insects are active.",
+      "why": "D 段：changes in the climate, which can mean that flowers open before the insects that feed on them are active。B 是陷阱：外來昆蟲帶來疾病是另一個原因，不是氣候變遷的影響。"
+     },
+     {
+      "q": "What does the writer say about honeybees?",
+      "opts": [
+       "They are the pollinators in the greatest danger.",
+       "The number of managed colonies has increased.",
+       "They pollinate all crops better than wild bees.",
+       "Most of them live alone."
+      ],
+      "a": "The number of managed colonies has increased.",
+      "why": "E 段：there are more managed honeybee colonies in the world today than there were fifty years ago。A 與原文 not the one in greatest danger 相反；C 相反（野生蜂對某些作物更好）；D 說的是野生蜂。"
+     }
+    ]
+   },
+   {
+    "type": "complete",
+    "start": 9,
+    "title": "How to help pollinators",
+    "limit": "ONE WORD ONLY",
+    "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+    "items": [
+     {
+      "q": "Farmers: leave ______ of land at the edges of fields for wild flowers",
+      "a": [
+       "strips"
+      ],
+      "why": "F 段：Some farmers now leave strips of land at the edges of their fields where wild flowers can grow。"
+     },
+     {
+      "q": "Councils: cut the ______ less often so that flowers can bloom",
+      "a": [
+       "grass"
+      ],
+      "why": "F 段：stopped cutting the grass in parks and along roads so often, which gives flowers time to bloom；less often ＝ stopped … so often。"
+     },
+     {
+      "q": "Councils: plant ______ flowers to bring back old meadows",
+      "a": [
+       "native"
+      ],
+      "why": "F 段：restore old meadows by planting native flowers；bring back ＝ restore。"
+     },
+     {
+      "q": "Gardeners: do not use chemical ______",
+      "a": [
+       "sprays"
+      ],
+      "why": "G 段：avoiding chemical sprays；do not use ＝ avoiding。"
+     },
+     {
+      "q": "Gardeners: many wild bees nest in bare soil or old plant ______",
+      "a": [
+       "stems"
+      ],
+      "why": "G 段：many wild bees make their nests in bare soil or in old plant stems。"
+     }
+    ]
+   }
+  ]
+ },
+ "listening": {
+  "part": 3,
+  "title": "A student project on a campus wildflower area",
+  "zh": "學生研究：校園野花區的授粉昆蟲",
+  "intro": "You will hear two environmental science students, Ella and Tom, talking to their tutor, Dr Price, about their project on a wildflower area on their university campus.",
+  "roles": [
+   "Dr Price",
+   "Ella",
+   "Tom"
+  ],
+  "script": [
+   [
+    0,
+    "Come in, both of you. So, I hear you've changed the topic of your project?"
+   ],
+   [
+    1,
+    "Yes. We were going to look at recycling on campus, but when we checked the list, five other groups had already chosen it. We wanted to do something different."
+   ],
+   [
+    0,
+    "Well, I'd have been happy for you to do recycling, you know. There's plenty of information on it. But go on."
+   ],
+   [
+    2,
+    "We've decided to study the wildflower area behind the science building. The university planted it last spring, and we want to find out whether it's actually helping pollinators."
+   ],
+   [
+    0,
+    "Interesting. And what exactly are you going to compare?"
+   ],
+   [
+    2,
+    "My first idea was to compare this summer with last summer. I walk past it every day, and last year it seemed to be full of bees."
+   ],
+   [
+    1,
+    "But then we realised that nobody counted anything last year, so we've got no numbers to compare with. So instead, we'll compare the wildflower area with the lawn next to the library. They're about the same size, and they get the same amount of sun."
+   ],
+   [
+    0,
+    "Good, that's a much fairer test. Did you think about comparing the different kinds of flowers as well?"
+   ],
+   [
+    1,
+    "We did, but there are over thirty kinds, so that would be far too much for a six-week project."
+   ],
+   [
+    0,
+    "Sensible. Now, how will you identify what you see? There are hundreds of insect species in this area."
+   ],
+   [
+    2,
+    "I was hoping we could identify every bee to species level. That would make the project much more impressive."
+   ],
+   [
+    1,
+    "But honestly, Tom, neither of us knows enough to do that. I think we should just put them into groups: honeybees, bumblebees, other bees, butterflies and hoverflies."
+   ],
+   [
+    0,
+    "I agree with Ella. Groups are perfectly acceptable at this level. I'd suggest asking the museum's insect expert to help, but I'm afraid she's away all summer."
+   ],
+   [
+    2,
+    "OK, groups it is."
+   ],
+   [
+    0,
+    "And when are you planning to do your counts?"
+   ],
+   [
+    1,
+    "I thought early in the morning, about seven o'clock, before lectures start."
+   ],
+   [
+    0,
+    "Hmm. At seven it's often too cool, and you'd see very few insects. Honestly, the exact time matters less than counting both places at the same time of day, one straight after the other. Otherwise, a change in temperature could affect your results."
+   ],
+   [
+    2,
+    "Right, so always the lawn and the wildflower area together, on the same morning or the same afternoon."
+   ],
+   [
+    0,
+    "Exactly. Before we talk about methods, what will you do with your results when you've finished?"
+   ],
+   [
+    2,
+    "I'd quite like to put them on a website."
+   ],
+   [
+    1,
+    "We talked about that, but we'd need permission from the university, and that takes months. What we've agreed is to send a short report to the grounds team. They're the people who decide where to plant flowers next year, so it could actually be useful to them."
+   ],
+   [
+    0,
+    "They'd like that. I don't think a student conference would accept a project of this size, so the grounds team is a good choice. Now, methods. What have you looked at?"
+   ],
+   [
+    1,
+    "First, sticky traps. They're yellow cards covered in glue. Insects land on them and get stuck."
+   ],
+   [
+    2,
+    "They're cheap, and you don't need to stand there watching. But the insects die, and it seems wrong to kill the very creatures we're trying to protect."
+   ],
+   [
+    0,
+    "I agree. I wouldn't use those in a wildflower area."
+   ],
+   [
+    2,
+    "Then there's catching insects with nets, putting each one in a small pot, identifying it and then letting it go."
+   ],
+   [
+    1,
+    "It's very accurate, but it takes ages. With only two of us, we'd manage a handful of insects an hour."
+   ],
+   [
+    0,
+    "Yes, it's slow. What else?"
+   ],
+   [
+    1,
+    "Taking photos. My phone camera is good enough, so we wouldn't need to buy anything. And the best thing is that if we're not sure what something is, we can look at the picture again later, or show it to someone who knows more."
+   ],
+   [
+    0,
+    "That's a good idea, especially for anything unusual."
+   ],
+   [
+    2,
+    "I also tried an identification app. You point your phone at the insect and it tells you what it is. And it's free, which is great."
+   ],
+   [
+    1,
+    "But when we tested it, it kept calling hoverflies bees. They look very similar, I know, but we can't trust the results if it makes mistakes like that."
+   ],
+   [
+    0,
+    "Those apps are getting better, but I'd use them with care. And the last method?"
+   ],
+   [
+    2,
+    "A timed count. You stand at one spot for ten minutes and write down every pollinator that lands on a flower."
+   ],
+   [
+    1,
+    "Some friends have offered to help us, and this is the one they could pick up in a few minutes, even if they've never done anything like it before."
+   ],
+   [
+    0,
+    "Excellent. Then I'd make the timed count your main method, and use photos to check anything unusual. Send me your plan by Friday."
+   ]
+  ],
+  "groups": [
+   {
+    "type": "mcq",
+    "start": 1,
+    "instructions": "Choose the correct letter, A, B or C.",
+    "items": [
+     {
+      "q": "Why did the students decide not to study recycling?",
+      "opts": [
+       "It had already been chosen by several other groups.",
+       "There was not enough information about it.",
+       "Their tutor advised them against it."
+      ],
+      "a": "It had already been chosen by several other groups.",
+      "why": "Ella：five other groups had already chosen it。老師說 There's plenty of information on it（排除 B），也說 I'd have been happy for you to do recycling（排除 C）。"
+     },
+     {
+      "q": "What will the students compare in their project?",
+      "opts": [
+       "this summer and last summer",
+       "the wildflower area and a lawn",
+       "different kinds of flowers"
+      ],
+      "a": "the wildflower area and a lawn",
+      "why": "Tom 原本想比較今年和去年（陷阱），但去年沒人計數；不同花種有三十多種太多。最後決定 compare the wildflower area with the lawn next to the library。"
+     },
+     {
+      "q": "How will the students identify the insects?",
+      "opts": [
+       "by putting them into groups",
+       "by naming each species",
+       "with help from a museum expert"
+      ],
+      "a": "by putting them into groups",
+      "why": "Tom 想辨識到物種，Ella 反對，老師同意 Groups are perfectly acceptable；博物館專家整個夏天不在（排除 C）。"
+     },
+     {
+      "q": "What does the tutor say about the timing of the counts?",
+      "opts": [
+       "They should be done early in the morning.",
+       "Both areas should be counted at the same time of day.",
+       "They should be spread across the whole day."
+      ],
+      "a": "Both areas should be counted at the same time of day.",
+      "why": "Ella 提議早上七點，老師說太冷、昆蟲少（排除 A）；重點是 counting both places at the same time of day, one straight after the other。"
+     },
+     {
+      "q": "What will the students do with their results?",
+      "opts": [
+       "put them on a website",
+       "present them at a student conference",
+       "send them to the grounds team"
+      ],
+      "a": "send them to the grounds team",
+      "why": "網站要學校許可、要好幾個月（排除 A）；老師認為學生研討會不會接受這種規模（排除 B）；What we've agreed is to send a short report to the grounds team。"
+     }
+    ]
+   },
+   {
+    "type": "matching",
+    "start": 6,
+    "instructions": "What comment do the students make about each of the following methods? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 6–10.",
+    "options": [
+     [
+      "A",
+      "It could harm the insects."
+     ],
+     [
+      "B",
+      "It costs too much."
+     ],
+     [
+      "C",
+      "It takes too long."
+     ],
+     [
+      "D",
+      "It is not accurate enough."
+     ],
+     [
+      "E",
+      "It allows them to check later."
+     ],
+     [
+      "F",
+      "It is easy for helpers to learn."
+     ],
+     [
+      "G",
+      "It only works in warm weather."
+     ]
+    ],
+    "items": [
+     {
+      "q": "sticky traps",
+      "a": "A",
+      "why": "便宜（排除 B），但 the insects die … kill the very creatures we're trying to protect。"
+     },
+     {
+      "q": "catching insects with nets",
+      "a": "C",
+      "why": "It's very accurate（排除 D）, but it takes ages，一小時只能處理幾隻。"
+     },
+     {
+      "q": "taking photos",
+      "a": "E",
+      "why": "手機就夠、不用買（排除 B）；we can look at the picture again later。"
+     },
+     {
+      "q": "an identification app",
+      "a": "D",
+      "why": "免費（排除 B）；把 hoverflies 認成 bees，we can't trust the results if it makes mistakes like that ＝ 不夠準確。"
+     },
+     {
+      "q": "a timed count",
+      "a": "F",
+      "why": "朋友要幫忙，this is the one they could pick up in a few minutes ＝ easy for helpers to learn。"
+     }
+    ]
+   }
+  ]
+ }
+}
